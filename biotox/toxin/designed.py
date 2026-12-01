@@ -10,7 +10,7 @@ Selection (fixed in code; the date and the entry counts of a run are written to 
   clusters: MMseqs2 easy-cluster at 30% and 90% identity, coverage 0.8 (needs MMseqs2 on PATH)
 
     python -m biotox.toxin.designed build --out DIR
-    PTOX_TOKEN=... python -m biotox.toxin.designed score --dir DIR --base https://ptox-toxin.onpod.ai
+    PTOX_TOKEN=... python -m biotox.toxin.designed score --dir DIR --base https://<your-service>
 """
 from __future__ import annotations
 
