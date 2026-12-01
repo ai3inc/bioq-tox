@@ -11,6 +11,7 @@ import numpy as np
 from scipy.stats import rankdata
 from sklearn.metrics import average_precision_score
 
+from .grids import ECDF, apply_knots, ecdf_map, knots_of  # noqa: F401  (re-exported)
 from .homology import BAND_EDGES, BAND_NAMES, band_index
 
 
@@ -114,32 +115,12 @@ def band_table(y, scores: dict, ident, clusters, thresholds: dict | None = None,
     return out
 
 
-class ECDF:
-    """Empirical CDF of a reference sample with mid-rank ties; a plain object so that it can be pickled."""
-
-    def __init__(self, reference_scores):
-        self.ref = np.sort(np.asarray(reference_scores, float))
-
-    def __call__(self, v):
-        v = np.asarray(v, float)
-        lo = np.searchsorted(self.ref, v, side="left"); hi = np.searchsorted(self.ref, v, side="right")
-        return (lo + hi) / (2.0 * len(self.ref))
-
-
-def ecdf_map(reference_scores):
-    return ECDF(reference_scores)
-
-
-def knots_of(reference_scores, k: int = 2001):
-    """A compact, serialisable ECDF: quantiles of the reference sample. `apply_knots` interpolates them."""
-    return np.quantile(np.asarray(reference_scores, float), np.linspace(0.0, 1.0, k))
-
-
-def apply_knots(knots, v):
-    knots = np.asarray(knots, float)
-    # ties at the ends (many exact zeros) must not jump: searchsorted on the sorted knots gives the mid-rank of the plateau
-    lo = np.searchsorted(knots, v, side="left"); hi = np.searchsorted(knots, v, side="right")
-    inner = np.interp(v, knots, np.linspace(0.0, 1.0, len(knots)))
-    plateau = hi - lo > 1
-    mid = (lo + hi - 1) / (2.0 * (len(knots) - 1))
-    return np.where(plateau, mid, inner)
+def within_group_macro(y, scores: dict, groups, min_each: int = 10) -> dict:
+    """Macro-average AUROC over the taxon groups that have at least `min_each` positives and negatives: how well an arm separates inside one kind
+    of organism, where a taxonomy shortcut cannot help (taxonomy alone is not constant inside a group, so it is reported too)."""
+    y = np.asarray(y, int); groups = np.asarray(groups)
+    used = [g for g in sorted(set(groups)) if y[groups == g].sum() >= min_each and (1 - y[groups == g]).sum() >= min_each]
+    if not used:
+        return {"groups": [], "macro_auroc": {}}
+    return {"groups": [{"group": g, "n": int((groups == g).sum()), "positives": int(y[groups == g].sum())} for g in used],
+            "macro_auroc": {arm: float(np.mean([auroc(y[groups == g], np.asarray(sc)[groups == g]) for g in used])) for arm, sc in scores.items()}}

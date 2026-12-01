@@ -82,12 +82,31 @@ def cmd_embed(a):
     print("embeddings", E.shape, E.dtype)
 
 
+def cmd_probes(a):
+    import numpy as np
+    from . import probes as P
+    from .embed import ProteinEmbedder, embed_to_file
+    from ..esm import ESM_MODEL
+    _, _, background = load_tables(a.data)
+    sets = P.make(background)
+    rows = [(f"probe_{k}_{i}", s, k) for k, v in sets.items() for i, s in enumerate(v)]
+    with open(os.path.join(a.work, "probes.tsv"), "w") as f:
+        f.write("id\tkind\tseq\n")
+        for i, s, k in rows:
+            f.write(f"{i}\t{k}\t{s}\n")
+    emb = ProteinEmbedder(model=a.esm_dir or ESM_MODEL)
+    E = embed_to_file([s for _, s, _ in rows], os.path.join(a.work, "probes_embeddings.npy"), emb)
+    print("probe embeddings", E.shape)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="biotox.toxin.pipeline")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("build-data"); p.add_argument("--raw", required=True); p.add_argument("--out", required=True)
     p = sub.add_parser("split"); p.add_argument("--data", required=True); p.add_argument("--work", required=True)
     p.add_argument("--mmseqs", default=None); p.add_argument("--threads", type=int, default=8)
+    p = sub.add_parser("probes"); p.add_argument("--data", required=True); p.add_argument("--work", required=True)
+    p.add_argument("--esm-dir", default=None)
     p = sub.add_parser("embed"); p.add_argument("--data", required=True); p.add_argument("--work", required=True)
     p.add_argument("--token-budget", type=int, default=24000); p.add_argument("--esm-dir", default=None, help="a local copy of the pinned ESM-2 files (verified by hash)")
     a = ap.parse_args(argv)
@@ -97,6 +116,8 @@ def main(argv=None):
         cmd_split(a)
     elif a.cmd == "embed":
         cmd_embed(a)
+    elif a.cmd == "probes":
+        cmd_probes(a)
 
 
 if __name__ == "__main__":

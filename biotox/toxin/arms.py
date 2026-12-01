@@ -143,3 +143,18 @@ def mahalanobis_fit(X):
 def mahalanobis(X, mu, P):
     d = np.asarray(X, np.float64) - mu
     return np.sqrt(np.maximum((d @ P * d).sum(1), 0.0))
+
+
+def group_balanced_weights(t: Table):
+    """Sample weights that give the two classes the same taxon-group composition: the negatives of a group weigh as much, in total, as its positives.
+    Groups with only one class keep their positives and lose their negatives. Used for the `LR_group_balanced` arm (post-hoc)."""
+    groups = np.array([r["group"] for r in t.rows])
+    w = np.ones(len(t.y))
+    for g in set(groups):
+        m = groups == g
+        p, n = int((t.y[m] == 1).sum()), int((t.y[m] == 0).sum())
+        if p and n:
+            w[m & (t.y == 0)] = p / n
+        elif n:
+            w[m] = 0.0
+    return w

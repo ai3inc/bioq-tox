@@ -1,0 +1,11 @@
+{
+ "files": {
+  "config.json": "de79181de23098a7f142f04c59c2ea0b0c443cb9462ec7ca21fc2943e088b476",
+  "grids.npz": "a5bc0372ea9ae0e71e42a4c90f827b3e25f2853db696bdba207204cf031b4d46",
+  "lr_head.npz": "7f43199dfedfbaaf95ce8df653e0b43733eb844a5f6d6e50f19f3d08bcc8ef22",
+  "ood.npz": "fc7c5b9260b135323bf6aa97fc537d6b29d7ae477640a0159b1b8856b34eee5f",
+  "ref_all.fasta.gz": "cb585c91a8563698eb5c07e92b6f5565252ce910b6cd1412827793d8e923bcc9",
+  "ref_meta.tsv.gz": "bdf6f368512d1f4f0013f7ff8879c9d8a782fbcbf20d55c2f5b72726195e53a6"
+ },
+ "format": 1
+}

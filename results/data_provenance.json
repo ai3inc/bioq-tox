@@ -1,0 +1,104 @@
+{
+ "source": "UniProtKB/Swiss-Prot via https://rest.uniprot.org",
+ "license": "CC BY 4.0",
+ "query": "(reviewed:true)",
+ "fields": "accession,id,reviewed,protein_name,organism_name,organism_id,lineage,lineage_ids,length,sequence,date_created,date_modified,keyword,keywordid,fragment,sequence_version,version",
+ "url": "https://rest.uniprot.org/uniprotkb/stream?query=%28reviewed%3Atrue%29&format=tsv&compressed=true&fields=accession,id,reviewed,protein_name,organism_name,organism_id,lineage,lineage_ids,length,sequence,date_created,date_modified,keyword,keywordid,fragment,sequence_version,version",
+ "uniprot_release": "2026_04",
+ "uniprot_release_date": "04-November-2026",
+ "api_deployment_date": "10-November-2026",
+ "download_utc": "2026-12-01T11:52:54Z",
+ "file": "swissprot_reviewed.tsv.gz",
+ "sha256": "b1a9166966e429b25c1249f69b5a7bd6031a24fe20645fbbefbdc099f125b67e",
+ "bytes": 186168682,
+ "selection": {
+  "entries_read": 576073,
+  "dropped_rule1": {
+   "length_outside_36_1000": 24035,
+   "fragment": 9309,
+   "non_standard_residues": 1715
+  },
+  "after_rule1": 541014,
+  "dropped_rule2": {
+   "exact_duplicate_sequence": 86169,
+   "non_toxin_sequence_equals_a_toxin": 11
+  },
+  "after_rule2": 454834,
+  "positives": 5509,
+  "negatives_selected": 50381,
+  "negatives_per_positive_target": 10,
+  "seed": 20261201,
+  "created_cutoff": "2022-12-31",
+  "matched_by_period": {
+   "pre": {
+    "positives": 5231,
+    "negatives": 48957,
+    "tier1": 7089,
+    "tier2": 16715,
+    "tier3": 25153,
+    "shortfall": 3353,
+    "negatives_per_positive": 9.36
+   },
+   "post": {
+    "positives": 278,
+    "negatives": 1424,
+    "tier1": 314,
+    "tier2": 495,
+    "tier3": 615,
+    "shortfall": 1356,
+    "negatives_per_positive": 5.12
+   }
+  },
+  "supergroup_mix": {
+   "positives": {
+    "Metazoa": 5009,
+    "Bacteria": 283,
+    "Viridiplantae": 123,
+    "Viruses": 56,
+    "Fungi": 37,
+    "Archaea": 1
+   },
+   "negatives": {
+    "Bacteria": 20494,
+    "Metazoa": 19653,
+    "Viridiplantae": 3492,
+    "Viruses": 2344,
+    "Archaea": 1797,
+    "Fungi": 1594,
+    "Eukaryota-other": 1007
+   }
+  },
+  "natural_post": {
+   "positives": 278,
+   "negatives": 6097
+  },
+  "background_non_toxins": 5000,
+  "positive_families": {
+   "Toxin": 1035,
+   "Hemostasis impairing toxin": 712,
+   "Voltage-gated sodium channel impairing toxin": 689,
+   "Ion channel impairing toxin": 487,
+   "Neurotoxin": 445,
+   "Acetylcholine receptor inhibiting toxin": 381,
+   "Voltage-gated potassium channel impairing toxin": 346,
+   "Cytolysis": 231,
+   "Voltage-gated calcium channel impairing toxin": 172,
+   "Virulence": 133,
+   "Potassium channel impairing toxin": 109,
+   "G protein-coupled receptor impairing toxin": 107,
+   "Postsynaptic neurotoxin": 99,
+   "Enterotoxin": 86,
+   "Myotoxin": 84,
+   "Cardiotoxin": 82,
+   "Presynaptic neurotoxin": 77,
+   "Protein synthesis inhibitor": 65,
+   "Antimicrobial": 50,
+   "Calcium channel impairing toxin": 45,
+   "Plant defense": 35,
+   "Dermonecrotic toxin": 28,
+   "Chloride channel impairing toxin": 10,
+   "Bacteriocin": 1
+  }
+ },
+ "format": 2
+}

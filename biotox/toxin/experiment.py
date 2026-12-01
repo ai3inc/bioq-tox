@@ -153,66 +153,74 @@ def cmd_final(a):
     log_path = os.path.join(a.work, "final_run.json")
     if not os.path.exists(sel_path):
         raise SystemExit("selected.json is missing: run `validate` first")
-    if os.path.exists(log_path) and not a.allow_rerun:
-        raise SystemExit("the final test was already run (final_run.json): this is a once-only test; --allow-rerun is logged")
+    if not a.dry_run:
+        if os.path.exists(log_path) and not a.allow_rerun:
+            raise SystemExit("the final test was already run (final_run.json): this is a once-only test; --allow-rerun is logged")
+        with open(log_path, "w") as f:
+            json.dump({"started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "selected_sha256": hashlib.sha256(open(sel_path, "rb").read()).hexdigest(),
+                       "rerun": bool(a.allow_rerun)}, f)
     sel = json.load(open(sel_path))
-    with open(log_path, "w") as f:
-        json.dump({"started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "selected_sha256": hashlib.sha256(open(sel_path, "rb").read()).hexdigest(),
-                   "rerun": bool(a.allow_rerun)}, f)
     sets, emb_index, E_, best, _ = load_state(a.data, a.work)
     T = tables(sets, emb_index, E_, best)
+    if a.dry_run:                       # debugging of the report code on VALIDATION rows: never writes the final files
+        for k in ("test_time", "test_cluster"):
+            T[k] = T["val"]
+            for r in T[k].rows:
+                r["matched"] = 1
     pack = pickle.load(open(os.path.join(a.work, "protocol_models.pkl"), "rb"))
     rule, thr = sel["rule"], sel["thresholds"]
     mu, P = pack["mahalanobis"]
-    results = {"rule": rule}
+    results = {"rule": rule, "dry_run": bool(a.dry_run)}
     rng = np.random.default_rng(7)
+    cLR = sel["candidates"]["LR"]["params"]["C"]
+    cL, wL = sel["candidates"]["B_H_LR"]["params"]["C"], sel["candidates"]["B_H_LR"]["params"]["w"]
+    wR = sel["candidates"]["B_H_RF"]["params"]["w"]
+    # post-hoc arm: logistic regression with group-balanced sample weights (training set only, same C as the selected rule)
+    tr = T["train"]
+    lr_gb = A.LogisticHead.fit(tr.X, tr.y, sample_weight=A.group_balanced_weights(tr), C=cLR)
 
     def arms_for(tab):
         learned = A.score_learned(pack["learned"], tab)
-        out = {"H": tab.h_score(), "NN": tab.nn_score(), "LR": learned[f"lr_{sel['candidates']['LR']['params']['C']}"], "RF": learned["rf"]}
-        cL, wL = sel["candidates"]["B_H_LR"]["params"]["C"], sel["candidates"]["B_H_LR"]["params"]["w"]
+        out = {"H": tab.h_score(), "NN": tab.nn_score(), "LR": learned[f"lr_{cLR}"], "RF": learned["rf"]}
         out["B_H_LR"] = blend_scores(out["H"], learned[f"lr_{cL}"], pack["g_h"], pack["g_l"]["B_H_LR"][str(cL)], wL)
-        out["B_H_RF"] = blend_scores(out["H"], learned["rf"], pack["g_h"], pack["g_l"]["B_H_RF"]["rf"], sel["candidates"]["B_H_RF"]["params"]["w"])
+        out["B_H_RF"] = blend_scores(out["H"], learned["rf"], pack["g_h"], pack["g_l"]["B_H_RF"]["rf"], wR)
         out.update(A.score_baselines(pack["baselines"], tab))
+        out["LR_group_balanced_posthoc"] = lr_gb.score(tab.X)
         out["random"] = rng.uniform(size=len(tab.y))
-        out["SELECTED"] = raw_rule_scores(rule, tab, None, pack)
+        out["SELECTED"] = out["LR"] if rule["family"] == "LR" else raw_rule_scores(rule, tab, None, pack)
         return out
 
-    thresholds = {k: v for k, v in pack["thresholds"].items()}
-    thresholds["LR"] = thresholds[f"lr_{sel['candidates']['LR']['params']['C']}"]; thresholds["RF"] = thresholds["rf"]
+    va = T["val"]; vneg = va.y == 0
+    vs = arms_for(va)
+    thresholds = {k: dict(v) for k, v in pack["thresholds"].items()}
+    thresholds["LR"] = thresholds[f"lr_{cLR}"]; thresholds["RF"] = thresholds["rf"]
     thresholds["SELECTED"] = {"fpr1": thr["flag_raw"], "fpr5": thr["unsure_raw"]}
+    for k in ("B_H_LR", "B_H_RF", "LR_group_balanced_posthoc"):
+        thresholds[k] = {"fpr1": E.threshold_at_fpr(vs[k][vneg], 0.01), "fpr5": E.threshold_at_fpr(vs[k][vneg], 0.05)}
+    results["thresholds_from_validation_negatives"] = thresholds
     for name in ("test_time", "test_cluster"):
         tab = T[name]
         scores = arms_for(tab)
-        # thresholds of the blends come from the validation negatives too (recomputed from the stored grids on `val`)
-        va = T["val"]; vneg = va.y == 0
-        vs = arms_for(va)
-        for k in ("B_H_LR", "B_H_RF"):
-            thresholds[k] = {"fpr1": E.threshold_at_fpr(vs[k][vneg], 0.01), "fpr5": E.threshold_at_fpr(vs[k][vneg], 0.05)}
         res = {"all_rows": E.band_table(tab.y, scores, tab.ident(), tab.cluster, thresholds, B=a.boot, reference="H")}
+        res["within_group"] = E.within_group_macro(tab.y, {k: v for k, v in scores.items() if k != "random"}, [r["group"] for r in tab.rows])
         if name == "test_time":
-            m = np.array([r["matched"] for r in tab.rows], bool)
+            m = np.array([int(r["matched"]) for r in tab.rows], bool)
             res["matched_subset"] = E.band_table(tab.y[m], {k: v[m] for k, v in scores.items()}, tab.ident()[m], tab.cluster[m], thresholds, B=a.boot, reference="H")
             res["natural_prevalence"] = float(tab.y.mean())
         else:
             m = np.ones(len(tab.y), bool)
-        # tier-1 negatives only (matched rows): positives vs the hardest negatives
-        tiers = np.array([r.get("tier", "") for r in tab.rows])
+        tiers = np.array([str(r.get("tier", "")) for r in tab.rows])
         keep = m & ((tab.y == 1) | (tiers == "1"))
         if keep.sum():
-            res["tier1_negatives_only"] = E.band_table(tab.y[keep], {k: v[keep] for k, v in scores.items() if k in ("H", "NN", "SELECTED", "taxonomy", "length")},
-                                                       tab.ident()[keep], tab.cluster[keep], thresholds, B=a.boot // 2, reference="H")["all"]
-        # by length bin, selected rule and H
+            res["tier1_negatives_only"] = E.band_table(tab.y[keep], {k: v[keep] for k, v in scores.items() if k in ("H", "NN", "SELECTED", "taxonomy", "length", "composition_forest")},
+                                                       tab.ident()[keep], tab.cluster[keep], thresholds, B=max(a.boot // 2, 200), reference="H")["all"]
         lb = {}
-        for i, (lo, hi) in enumerate(((36, 50), (51, 100), (101, 200), (201, 400), (401, 1000))):
+        for lo, hi in ((36, 50), (51, 100), (101, 200), (201, 400), (401, 1000)):
             mm = (tab.length >= lo) & (tab.length <= hi)
             ys = tab.y[mm]
             if ys.sum() >= 5 and (1 - ys).sum() >= 5:
-                lb[f"{lo}-{hi}"] = {"n": int(mm.sum()), "positives": int(ys.sum()), "auroc_selected": E.auroc(ys, scores["SELECTED"][mm]),
-                                    "auroc_H": E.auroc(ys, scores["H"][mm]), "auroc_length": E.auroc(ys, scores["length"][mm]),
-                                    "auroc_taxonomy": E.auroc(ys, scores["taxonomy"][mm])}
+                lb[f"{lo}-{hi}"] = {"n": int(mm.sum()), "positives": int(ys.sum()), **{f"auroc_{k}": E.auroc(ys, scores[k][mm]) for k in ("SELECTED", "H", "length", "taxonomy", "composition_forest")}}
         res["by_length"] = lb
-        # calls
         d = A.mahalanobis(tab.X, mu, P)
         sraw = scores["SELECTED"]
         call = np.where(d > thr["ood_distance"], "out_of_domain", np.where(sraw >= thr["flag_raw"], "flag", np.where(sraw >= thr["unsure_raw"], "unsure", "clear")))
@@ -225,14 +233,24 @@ def cmd_final(a):
                       **{f"nontoxin_called_{c}": int((call[neg_] == c).sum()) for c in ("flag", "unsure", "clear", "out_of_domain")}}
         res["calls_selected"] = cc
         results[name] = res
-    # typical proteins and probes
     bg = T["background"]
     bsc = arms_for(bg)["SELECTED"]
     dbg = A.mahalanobis(bg.X, mu, P)
     results["background"] = {"n": len(bsc), "flag_rate": float((bsc >= thr["flag_raw"]).mean()), "flag_or_unsure_rate": float((bsc >= thr["unsure_raw"]).mean()),
                              "ood_rate": float((dbg > thr["ood_distance"]).mean())}
-    json.dump(results, open(os.path.join(a.work, "final_results.json"), "w"), indent=1, default=float)
-    print("final test done")
+    ppath = os.path.join(a.work, "probes.tsv")
+    if os.path.exists(ppath):
+        kinds = [ln.split("\t")[1] for ln in open(ppath).read().split("\n")[1:] if ln]
+        PE = np.load(os.path.join(a.work, "probes_embeddings.npy"))
+        lrm = pack["learned"][f"lr_{cLR}"]
+        ps = lrm.score(PE); pd_ = A.mahalanobis(PE, mu, P)
+        results["probes"] = {k: {"n": int(sum(x == k for x in kinds)),
+                                 "flag_rate": float((ps[np.array(kinds) == k] >= thr["flag_raw"]).mean()),
+                                 "flag_or_unsure_rate": float((ps[np.array(kinds) == k] >= thr["unsure_raw"]).mean()),
+                                 "out_of_domain_rate": float((pd_[np.array(kinds) == k] > thr["ood_distance"]).mean())} for k in sorted(set(kinds))}
+    out = os.path.join(a.work, "final_results_dryrun.json" if a.dry_run else "final_results.json")
+    json.dump(results, open(out, "w"), indent=1, default=float)
+    print("done ->", out)
 
 
 def main(argv=None):
@@ -241,7 +259,7 @@ def main(argv=None):
     for n in ("validate", "final"):
         p = sub.add_parser(n); p.add_argument("--data", required=True); p.add_argument("--work", required=True)
         if n == "final":
-            p.add_argument("--boot", type=int, default=2000); p.add_argument("--allow-rerun", action="store_true")
+            p.add_argument("--boot", type=int, default=2000); p.add_argument("--allow-rerun", action="store_true"); p.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     {"validate": cmd_validate, "final": cmd_final}[a.cmd](a)
 

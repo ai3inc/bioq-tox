@@ -24,7 +24,7 @@ from ..heads import FlatForest, LogisticHead
 from . import homology as H
 from .arms import mahalanobis
 from .data import valid_sequence
-from .evaluate import apply_knots
+from .grids import apply_knots
 
 CALLS = ("flag", "unsure", "clear", "out_of_domain")
 APPLICABILITY = (("in", 0.60), ("near", 0.30), ("out", 0.0))
