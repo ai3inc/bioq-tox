@@ -18,6 +18,7 @@ sequence ──► composition features (26) ──► logistic head ──┐
                                                                    quantile grids ─► 0.2 · comp + 0.8 · esm  ─► score in 0..1, flag at the top ~20%
 ```
 
+* Peptides are the intended input: 98% of the service model's training sequences are 50 residues or shorter (median 17, longest 115). Input is accepted from 5 to 200 residues, but anything over about 50 residues is outside what the model has seen: read its scores as hints.
 * The score is a **rank score** for ordering candidates, not a probability. A flag marks the clearly risky end (the top 19.63% of a reference population by default); no flag does not mean safe.
 * A score is a property of the sequence: it is the same alone or in a batch of a thousand, because each arm's raw score goes through a stored quantile grid of a fixed, label-free reference population.
 * Model files are plain `.npz` arrays and one JSON file. Nothing is pickled, nothing runs code when it is loaded.

@@ -2,7 +2,7 @@
 
 **Model.** Two arms on a peptide sequence: (1) logistic regression on 26 composition features, (2) five random forests (500 trees each, `min_samples_leaf=3`, class-balanced) on ESM-2 650M layer-33 mean embeddings; blended 0.2 / 0.8 after each arm's score is mapped through a 999-knot quantile grid of a fixed reference population. Output: a rank score in 0..1 and a flag at the top 19.63% of that reference.
 
-**Task.** Peptide hemolysis, as "median HC50 ≤ 100 µM" among peptides that have an HC50. Peptides of 5-200 standard residues. Not proteins, antibodies, nucleic acids, or peptides with non-standard residues. (The BioQ service also has a human-cell cytotoxicity head on the same embeddings, a logistic regression; it is not part of this first release.)
+**Task.** Peptide hemolysis, as "median HC50 ≤ 100 µM" among peptides that have an HC50. Peptides of 5-200 standard residues are accepted, but the model is only checked on short ones: 98% of the service model's 4,411 training sequences are 50 residues or shorter (median 17, longest 115), so scores above about 50 residues are hints, not results. Not proteins, antibodies, nucleic acids, or peptides with non-standard residues. (The BioQ service also has a human-cell cytotoxicity head on the same embeddings, a logistic regression; it is not part of this first release.)
 
 **What is released.** Code, recipe and evaluation tool (Apache-2.0). **Not** the service's trained weights: see [DATA_PROVENANCE.md](DATA_PROVENANCE.md).
 
