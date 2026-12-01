@@ -8,7 +8,7 @@ BioTox is the peptide model behind the toxicity check in [BioQ](https://bioq.bio
 
 ## Why it exists
 
-Of 45 published peptide and protein toxicity or hemolysis predictors we reviewed in December 2026 (our reading of their repositories, corrections welcome), 33 state no licence, 5 are GPL-3.0, and 5 carry a permissive licence on their code (two more permissively licensed entries are benchmark datasets). We found none with independent evidence on sequences unlike its training data. For a company that wants to use such a model in a product, that is a thin shelf. So we built one we could vouch for the licence of, measured how it behaves on new sequences, and published both.
+Of 45 published peptide and protein toxicity or hemolysis predictors and benchmarks we reviewed in December 2026 (our reading of their repositories, corrections welcome), 33 state no licence, 5 are GPL-3.0, and 5 prediction models carry a permissive licence on their code (two more permissively licensed entries are benchmark datasets). Among the models we could actually serve, we found none with independent evidence on sequences unlike its training data. For a company that wants to use such a model in a product, that is a thin shelf. So we built one we could vouch for the licence of, measured how it behaves on new sequences, and published both.
 
 ## What it does
 
