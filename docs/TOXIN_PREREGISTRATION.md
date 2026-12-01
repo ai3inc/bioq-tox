@@ -101,3 +101,13 @@ Because of this, the following are ADDED to the test report (post hoc, labelled 
 (same C, fitted on the training set only), and out-of-domain / flag rates on three probe sets that no toxin was used to build
 (uniform-random sequences, composition-preserving shuffles of non-toxins, synthetic heptad-repeat helical sequences that stand in for designed-like inputs).
 None of them changes the rule, the thresholds or the test sets.
+
+## Final test run (2026-12-01 12:21 UTC, `results/final_run.json`, `results/final.log`, `results/final_results.json`)
+Run once, with `selected.json` (sha256 `41b2038d2d4887b5f10009b715277c80f8df941336f074629e1ec88eea66fd5c`), 2000 cluster-bootstrap resamples. A dry run of the same report code on VALIDATION rows (never the test sets) preceded it to find bugs.
+Results are in MODEL_CARD_TOXIN.md. Two outcomes the protocol had anticipated were reported as found: the forest arm scored higher than the selected logistic arm on the time test (0.978 against 0.961; the rule is not changed), and the learned arm adds over homology only in the band below 0.30.
+
+## Analyses added AFTER the final test (post hoc, same test data, no change to the rule or thresholds)
+* paired AUROC differences of the selected arm against taxonomy-only, the composition forest and the forest arm (`results/extra_paired.json`);
+* regrouping of the four bands into the service's three applicability bands (`results/service_bands.json`);
+* flag rates by organism super-group (`results/by_super.json`);
+* the ToxinPred 3.0 comparison on peptides of 10-35 residues and on the 36-200 residue part of the time test (`results/tp3_comparison.json`), which the protocol had listed as secondary.
