@@ -3,14 +3,20 @@ Copyright 2026 AI3 Discovery
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
-Trained weights in models/biotox-dbaasp-v1 were fitted only on data from DBAASP (https://dbaasp.org), an open-access
-antimicrobial-peptide data resource ("Data were obtained from the DBAASP (https://dbaasp.org) which is an open-access AMP
-data resource"; see https://dbaasp.org/terms-and-conditions for the full acknowledgement text, which also credits the
-I. Beritashvili Center of Experimental Biomedicine, Tbilisi, Georgia, and the NIAID Office of Cyber Infrastructure and
-Computational Biology, Bethesda, MD). DBAASP asks to be acknowledged in software and data that use its data, and to be cited:
-  Pirtskhalava M. et al., DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides,
-  Nucleic Acids Res. 49, D288 (2021), doi:10.1093/nar/gkaa991.
-The weights carry that acknowledgement whether they are used as they are or modified, combined or redistributed.
+Trained weights in models/biotox-dbaasp-v1 were fitted only on data from DBAASP (https://dbaasp.org). DBAASP asks that its
+use be acknowledged in software and data, whether used as it is or modified, combined or redistributed. Acknowledgement, in
+the words DBAASP suggests (https://dbaasp.org/terms-and-conditions):
+
+  "Data were obtained from the DBAASP (https://dbaasp.org) which is an open-access AMP data resource supported by
+  I. Beritashvili Center of Experimental Biomedicine (IBCEB), Tbilisi, Georgia and the National Institute of Allergy and
+  Infectious Diseases (NIAID) Office of Cyber Infrastructure and Computational Biology (OCICB) in Bethesda, MD. These data
+  were collected and submitted by members of the DBAASP team."
+
+Citation requested by DBAASP:
+  Pirtskhalava M, Amstrong AA, Grigolava M, Chubinidze M, Alimbarashvili E, Vishnepolsky B, Gabrielian A, Rosenthal A,
+  Hurt DE, Tartakovsky M. DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides as a resource
+  for development of new therapeutics. Nucleic Acids Research 49(D1), D288-D297 (2021), doi:10.1093/nar/gkaa991.
+
 This repository contains no DBAASP data; see DATA_PROVENANCE.md for the exact rule and the data description.
 
 Third-party components (not included in this repository):

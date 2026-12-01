@@ -2,7 +2,7 @@
 
 Peptide **hemolysis** scoring from the amino-acid sequence alone: a composition head and an ESM-2 forest, blended on fixed quantile grids. Apache-2.0.
 
-BioTox is the peptide model behind the toxicity check in [BioQ](https://bioq.bio/toxicity-guide), where it sits next to the best published model for each other question (small-molecule liver, heart and interaction calls, peptide toxin-likeness). This repository is the model's code: feature extraction, embedding, training, scoring and a way to measure it honestly.
+BioTox is the peptide model behind the toxicity check in [BioQ](https://bioq.bio/toxicity-guide), where it sits next to the models we vetted for each other question (small-molecule liver, heart and interaction calls, peptide toxin-likeness). This repository is the model's code: feature extraction, embedding, training, scoring and a way to measure it honestly.
 
 > **Status, read first.** Version 0.2.0 ships **weights**: `models/biotox-dbaasp-v1`, fitted on **DBAASP only** (free to use without restriction, with attribution, see [NOTICE](NOTICE)), so they can be released under Apache-2.0. They are **not** the weights behind the BioQ service, which were fitted on a larger pool that includes datasets whose licences are unclear or conflicting ([DATA_PROVENANCE.md](DATA_PROVENANCE.md)); those stay private until the providers confirm. The two models are measured side by side in [MODEL_CARD.md](MODEL_CARD.md): on peptides like DBAASP ones the released model ranks well, on peptides unlike its training data it shows little, and it is not shown to match the pooled model. Hemolysis AUROC on 408 untouched held-out clusters: 0.79 (95% CI 0.72-0.87).
 
