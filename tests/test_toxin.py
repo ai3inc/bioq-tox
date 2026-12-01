@@ -243,3 +243,40 @@ def test_model_files_hold_no_pickles(tmp_path):
 @pytest.mark.parametrize("x,band", [(1.0, "in"), (0.6, "in"), (0.59, "near"), (0.3, "near"), (0.29, "out"), (0.0, "out")])
 def test_applicability_bands(x, band):
     assert applicability(x) == band
+
+
+# ---------------------------------------------------------------- designed-protein set (offline parts)
+def _gq_entry(i, seqs, kw="DE NOVO PROTEIN", org=("synthetic construct", 32630), typ="Protein", date="2024-05-01T00:00:00Z"):
+    return {"rcsb_id": f"{i:04d}", "rcsb_accession_info": {"initial_release_date": date}, "struct_keywords": {"pdbx_keywords": kw, "text": ""},
+            "polymer_entities": [{"rcsb_id": f"{i:04d}_{k + 1}", "entity_poly": {"pdbx_seq_one_letter_code_can": s, "rcsb_entity_polymer_type": typ},
+                                  "rcsb_entity_source_organism": [{"ncbi_scientific_name": org[0], "ncbi_taxonomy_id": org[1]}], "rcsb_polymer_entity": {"pdbx_description": "x"}}
+                                 for k, s in enumerate(seqs)]}
+
+
+def test_designed_selection_rules():
+    from biotox.toxin import designed as Dz
+    a, b = "A" * 50, "C" * 60
+    entries = [_gq_entry(1, [a, "A" * 30]),                                       # one fine chain, one too short
+               _gq_entry(2, [a], date="2020-01-01T00:00:00Z"),                  # identical sequence, earlier release: this one is kept
+               _gq_entry(3, ["G" * 40 + "X"]),                                   # non-standard residue
+               _gq_entry(4, [b], org=("Homo sapiens", 9606)),                    # a natural partner chain
+               _gq_entry(5, ["ACGT" * 5], typ="DNA"),                            # not a protein
+               _gq_entry(6, ["W" * 1001]),                                       # too long
+               _gq_entry(7, ["Y" * 36]), _gq_entry(8, ["Y" * 1000])]             # the two edges
+    rows = Dz.entities(entries, q1_ids=["0001", "0002"])
+    uniq, drop = Dz.select(rows)
+    assert sorted(r["len"] for r in uniq) == [36, 50, 1000]
+    keep = next(r for r in uniq if r["seq"] == a)
+    assert keep["entry"] == "0002" and keep["also"] == ["0001_1"] and keep["q1"] is True
+    assert drop == {"not_synthetic_construct": 1, "length_outside_36_1000": 2, "non_standard_residues": 1, "identical_sequence": 1}
+    assert sorted(r["id"] for r in uniq) == ["d00000", "d00001", "d00002"]
+
+
+def test_designed_batches_respect_both_caps():
+    from biotox.toxin import designed as Dz
+    rows = [{"len": 100, "id": i} for i in range(20)]
+    bs = list(Dz.batches(rows))
+    assert all(len(b) <= 8 and sum(r["len"] for r in b) <= 4500 for b in bs) and sum(len(b) for b in bs) == 20
+    big = [{"len": 1000, "id": i} for i in range(9)]
+    bs = list(Dz.batches(big))
+    assert all(sum(r["len"] for r in b) <= 4500 for b in bs) and [len(b) for b in bs] == [4, 4, 1]
