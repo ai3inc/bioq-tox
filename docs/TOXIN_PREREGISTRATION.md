@@ -86,3 +86,18 @@ Data build, clustering, folds and the MMseqs2 searches of validation, test and b
   best_hits_train.json `d45f8610b0f308f6df11ff9d2f804f36d9305f80d1e8b2091ab19cf893e00aed`.
 * MMseqs2 release 20-ae60e (`mmseqs-linux-avx2.tar.gz` sha256 `170e3e73e73449c43619ef9ee3de1401bc653df9ec3fe1761d00ee042846cc9d`); ESM-2 safetensors sha256 `a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0`
   at revision `08e4846e537177426273712802403f7ba8261b6c` (matches the Hugging Face LFS record).
+
+## Validation result and the rule frozen for the test (2026-12-01 12:15 UTC; `results/selected.json`, `results/validate.log`)
+Criterion C (mean validation AUROC in the bands < 0.30 and 0.30-0.60): H 0.804, LR (C=0.01) 0.9838, RF 0.980, B(H,LR) (C=0.01, w=0.25) 0.9838, B(H,RF) (w=0.25) 0.980.
+B(H,LR) is within 0.005 of LR, so the simpler candidate is chosen by the rule: **the learned arm alone, logistic regression on the ESM-2 embedding, C = 0.01.**
+Thresholds from the validation negatives: flag at raw score 2.509 (99th percentile), unsure from -0.149 (95th percentile), out_of_domain above Mahalanobis distance 44.67.
+
+## Looked at after the validation run, before the test (disclosed, validation data only)
+The validation table showed a taxonomy-only baseline at AUROC 0.96-0.997 per band, as high as the learned arm: the matched sample is strongly separable by organism.
+Diagnostics on validation (not used to change the frozen rule): positives against tier-1 negatives only (same taxon group and length bin): LR 0.968, RF 0.972, taxonomy 0.948;
+macro-average AUROC inside the six taxon groups that have at least 10 positives and 10 negatives: LR 0.936, RF 0.948, composition forest 0.919, taxonomy 0.806, homology 0.791.
+A logistic regression trained with sample weights that equalise the taxon-group composition of the two classes reaches 0.942 overall.
+Because of this, the following are ADDED to the test report (post hoc, labelled as such): the within-group macro AUROC, the group-balanced logistic regression as an extra arm
+(same C, fitted on the training set only), and out-of-domain / flag rates on three probe sets that no toxin was used to build
+(uniform-random sequences, composition-preserving shuffles of non-toxins, synthetic heptad-repeat helical sequences that stand in for designed-like inputs).
+None of them changes the rule, the thresholds or the test sets.
