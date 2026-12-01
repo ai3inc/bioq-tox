@@ -1,0 +1,104 @@
+{
+ "test_time": {
+  "Archaea": {
+   "toxins": 0,
+   "non_toxins": 224,
+   "non_toxin_flag_rate": 0.0
+  },
+  "Bacteria": {
+   "toxins": 4,
+   "non_toxins": 1541,
+   "toxin_flag_rate": 0.75,
+   "toxin_flag_or_unsure_rate": 1.0,
+   "toxin_homology_hit_ge_0.3": 0.5,
+   "non_toxin_flag_rate": 0.0136275146009085
+  },
+  "Eukaryota-other": {
+   "toxins": 0,
+   "non_toxins": 333,
+   "non_toxin_flag_rate": 0.015015015015015015
+  },
+  "Fungi": {
+   "toxins": 0,
+   "non_toxins": 1987,
+   "non_toxin_flag_rate": 0.009562154001006542
+  },
+  "Metazoa": {
+   "toxins": 267,
+   "non_toxins": 1057,
+   "toxin_flag_rate": 0.49063670411985016,
+   "toxin_flag_or_unsure_rate": 0.8539325842696629,
+   "toxin_homology_hit_ge_0.3": 0.46441947565543074,
+   "non_toxin_flag_rate": 0.02554399243140965,
+   "auroc": 0.9370630609562077
+  },
+  "Viridiplantae": {
+   "toxins": 7,
+   "non_toxins": 588,
+   "toxin_flag_rate": 0.5714285714285714,
+   "toxin_flag_or_unsure_rate": 0.7142857142857143,
+   "toxin_homology_hit_ge_0.3": 0.0,
+   "non_toxin_flag_rate": 0.0
+  },
+  "Viruses": {
+   "toxins": 0,
+   "non_toxins": 367,
+   "non_toxin_flag_rate": 0.005449591280653951
+  }
+ },
+ "test_cluster": {
+  "Archaea": {
+   "toxins": 1,
+   "non_toxins": 405,
+   "toxin_flag_rate": 0.0,
+   "toxin_flag_or_unsure_rate": 0.0,
+   "toxin_homology_hit_ge_0.3": 0.0,
+   "non_toxin_flag_rate": 0.0
+  },
+  "Bacteria": {
+   "toxins": 59,
+   "non_toxins": 3629,
+   "toxin_flag_rate": 0.559322033898305,
+   "toxin_flag_or_unsure_rate": 0.847457627118644,
+   "toxin_homology_hit_ge_0.3": 0.11864406779661017,
+   "non_toxin_flag_rate": 0.0,
+   "auroc": 0.9900098547015334
+  },
+  "Eukaryota-other": {
+   "toxins": 0,
+   "non_toxins": 168,
+   "non_toxin_flag_rate": 0.005952380952380952
+  },
+  "Fungi": {
+   "toxins": 0,
+   "non_toxins": 274,
+   "non_toxin_flag_rate": 0.0036496350364963502
+  },
+  "Metazoa": {
+   "toxins": 294,
+   "non_toxins": 2718,
+   "toxin_flag_rate": 0.7755102040816326,
+   "toxin_flag_or_unsure_rate": 0.9693877551020408,
+   "toxin_homology_hit_ge_0.3": 0.5068027210884354,
+   "non_toxin_flag_rate": 0.013612950699043414,
+   "auroc": 0.9862030905077263
+  },
+  "Viridiplantae": {
+   "toxins": 46,
+   "non_toxins": 685,
+   "toxin_flag_rate": 0.10869565217391304,
+   "toxin_flag_or_unsure_rate": 0.6304347826086957,
+   "toxin_homology_hit_ge_0.3": 0.41304347826086957,
+   "non_toxin_flag_rate": 0.0072992700729927005,
+   "auroc": 0.9562043795620438
+  },
+  "Viruses": {
+   "toxins": 2,
+   "non_toxins": 269,
+   "toxin_flag_rate": 1.0,
+   "toxin_flag_or_unsure_rate": 1.0,
+   "toxin_homology_hit_ge_0.3": 0.0,
+   "non_toxin_flag_rate": 0.0037174721189591076
+  }
+ }
+}

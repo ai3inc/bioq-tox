@@ -1,0 +1,126 @@
+"""Evaluation by novelty band with cluster-bootstrap confidence intervals. NumPy + scikit-learn only.
+
+Everything that is reported on a test set goes through `band_table`: one row per (arm, band) with n, positives, AUROC, AUPRC (and the prevalence, which is
+the AUPRC of a random score) and, at fixed thresholds, recall and the realised false-positive rate. Intervals are 95% percentile intervals of a bootstrap
+that resamples whole 30%-identity CLUSTERS inside the band (near-identical members of one family are not independent test points).
+The same resamples are used for every arm, so differences between arms are paired.
+"""
+from __future__ import annotations
+
+import numpy as np
+from scipy.stats import rankdata
+from sklearn.metrics import average_precision_score
+
+from .grids import ECDF, apply_knots, ecdf_map, knots_of  # noqa: F401  (re-exported)
+from .homology import BAND_EDGES, BAND_NAMES, band_index
+
+
+def auroc(y, s) -> float:
+    y = np.asarray(y, int)
+    n1 = int(y.sum()); n0 = len(y) - n1
+    if n1 == 0 or n0 == 0:
+        return float("nan")
+    r = rankdata(s)
+    return float((r[y == 1].sum() - n1 * (n1 + 1) / 2.0) / (n1 * n0))
+
+
+def auprc(y, s) -> float:
+    y = np.asarray(y, int)
+    return float(average_precision_score(y, s)) if 0 < y.sum() < len(y) else float("nan")
+
+
+def recall_fpr(y, s, thr):
+    """(recall, false-positive rate) of the call `s >= thr`."""
+    y = np.asarray(y, int); s = np.asarray(s)
+    hit = s >= thr
+    p, n = (y == 1), (y == 0)
+    return (float(hit[p].mean()) if p.any() else float("nan")), (float(hit[n].mean()) if n.any() else float("nan"))
+
+
+def threshold_at_fpr(neg_scores, fpr: float) -> float:
+    """The smallest threshold whose false-positive rate on `neg_scores` is at most `fpr` (calls are `score >= thr`)."""
+    s = np.sort(np.asarray(neg_scores))
+    k = int(np.floor(fpr * len(s)))
+    return float(np.nextafter(s[-k - 1], np.inf)) if k < len(s) else float(s[0])
+
+
+class Bootstrap:
+    """Cluster bootstrap draws for one subset: `idx[b]` are the row indices of resample b."""
+
+    def __init__(self, clusters, B: int = 2000, seed: int = 20261201):
+        clusters = np.asarray(clusters)
+        uniq, inv = np.unique(clusters, return_inverse=True)
+        members = [np.flatnonzero(inv == k) for k in range(len(uniq))]
+        rng = np.random.default_rng(seed)
+        self.idx = [np.concatenate([members[k] for k in rng.integers(0, len(uniq), len(uniq))]) for _ in range(B)]
+        self.n_clusters = len(uniq)
+
+    def ci(self, fn, *arrays, level=0.95):
+        vals = []
+        for ix in self.idx:
+            v = fn(*[a[ix] for a in arrays])
+            if v == v:
+                vals.append(v)
+        if len(vals) < 20:
+            return (float("nan"), float("nan"))
+        a = (1 - level) / 2
+        lo, hi = np.quantile(vals, [a, 1 - a])
+        return (float(lo), float(hi))
+
+
+def band_of_ident(ident) -> np.ndarray:
+    return np.array([band_index(x) for x in ident])
+
+
+MIN_N = 10
+
+
+def band_table(y, scores: dict, ident, clusters, thresholds: dict | None = None, B: int = 2000, reference: str | None = None, seed: int = 20261201):
+    """y: labels; scores: arm -> score array; ident: ident_q to the nearest training sequence; clusters: 30% cluster id per row.
+    thresholds: arm -> {"fpr1": thr, "fpr5": thr} (chosen on the validation negatives). reference: arm for the paired AUROC difference.
+    Returns {band name or 'all': {"n", "positives", "negatives", "prevalence", "interval_claim": bool, arm: {...}}}."""
+    y = np.asarray(y, int); ident = np.asarray(ident, float); clusters = np.asarray(clusters)
+    bands = band_of_ident(ident)
+    out = {}
+    subsets = [("all", np.ones(len(y), bool))] + [(BAND_NAMES[b], bands == b) for b in range(len(BAND_NAMES))]
+    for name, m in subsets:
+        ys = y[m]
+        row = {"n": int(m.sum()), "positives": int(ys.sum()), "negatives": int((1 - ys).sum()),
+               "prevalence": float(ys.mean()) if m.any() else float("nan")}
+        row["interval_claim"] = bool(row["positives"] >= MIN_N and row["negatives"] >= MIN_N)
+        boot = Bootstrap(clusters[m], B, seed) if row["interval_claim"] else None
+        ref = None
+        for arm, s in scores.items():
+            ss = np.asarray(s, float)[m]
+            r = {"auroc": auroc(ys, ss), "auprc": auprc(ys, ss)}
+            if boot is not None:
+                r["auroc_ci"] = boot.ci(auroc, ys, ss)
+                r["auprc_ci"] = boot.ci(auprc, ys, ss)
+            for key, thr in (thresholds or {}).get(arm, {}).items():
+                rec, fp = recall_fpr(ys, ss, thr)
+                r[f"recall_{key}"], r[f"fpr_{key}"] = rec, fp
+                if boot is not None:
+                    r[f"recall_{key}_ci"] = boot.ci(lambda a, b, t=thr: recall_fpr(a, b, t)[0], ys, ss)
+            row[arm] = r
+        if boot is not None and reference in scores:
+            sref = np.asarray(scores[reference], float)[m]
+            for arm, s in scores.items():
+                if arm == reference:
+                    continue
+                ss = np.asarray(s, float)[m]
+                d = auroc(ys, ss) - auroc(ys, sref)
+                lo, hi = boot.ci(lambda a, b, c: auroc(a, b) - auroc(a, c), ys, ss, sref)
+                row[arm]["auroc_minus_" + reference] = {"diff": d, "ci": (lo, hi), "excludes_zero": bool(lo > 0 or hi < 0)}
+        out[name] = row
+    return out
+
+
+def within_group_macro(y, scores: dict, groups, min_each: int = 10) -> dict:
+    """Macro-average AUROC over the taxon groups that have at least `min_each` positives and negatives: how well an arm separates inside one kind
+    of organism, where a taxonomy shortcut cannot help (taxonomy alone is not constant inside a group, so it is reported too)."""
+    y = np.asarray(y, int); groups = np.asarray(groups)
+    used = [g for g in sorted(set(groups)) if y[groups == g].sum() >= min_each and (1 - y[groups == g]).sum() >= min_each]
+    if not used:
+        return {"groups": [], "macro_auroc": {}}
+    return {"groups": [{"group": g, "n": int((groups == g).sum()), "positives": int(y[groups == g].sum())} for g in used],
+            "macro_auroc": {arm: float(np.mean([auroc(y[groups == g], np.asarray(sc)[groups == g]) for g in used])) for arm, sc in scores.items()}}

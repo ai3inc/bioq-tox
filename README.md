@@ -4,7 +4,7 @@ Peptide **hemolysis** scoring from the amino-acid sequence alone: a composition 
 
 BioTox is the peptide model behind the toxicity check in [BioQ](https://bioq.bio/toxicity-guide), where it sits next to the models we vetted for each other question (small-molecule liver, heart and interaction calls, peptide toxin-likeness). This repository is the model's code: feature extraction, embedding, training, scoring and a way to measure it honestly.
 
-> **Status, read first.** Version 0.2.0 ships **weights**: `models/biotox-dbaasp-v1`, fitted on **DBAASP only** (free to use without restriction, with attribution, see [NOTICE](NOTICE)), so they can be released under Apache-2.0. They are **not** the weights behind the BioQ service, which were fitted on a larger pool that includes datasets whose licences are unclear or conflicting ([DATA_PROVENANCE.md](DATA_PROVENANCE.md)); those stay private until the providers confirm. The two models are measured side by side in [MODEL_CARD.md](MODEL_CARD.md): on peptides like DBAASP ones the released model ranks well, on peptides unlike its training data it shows little, and it is not shown to match the pooled model. Hemolysis AUROC on 408 untouched held-out clusters: 0.79 (95% CI 0.72-0.87).
+> **Status, read first.** Version 0.2.0 shipped **weights**: `models/biotox-dbaasp-v1`, fitted on **DBAASP only** (free to use without restriction, with attribution, see [NOTICE](NOTICE)), so they can be released under Apache-2.0. They are **not** the weights behind the BioQ service, which were fitted on a larger pool that includes datasets whose licences are unclear or conflicting ([DATA_PROVENANCE.md](DATA_PROVENANCE.md)); those stay private until the providers confirm. The two models are measured side by side in [MODEL_CARD.md](MODEL_CARD.md): on peptides like DBAASP ones the released model ranks well, on peptides unlike its training data it shows little, and it is not shown to match the pooled model. Hemolysis AUROC on 408 untouched held-out clusters: 0.79 (95% CI 0.72-0.87).
 
 ## Why it exists
 
@@ -75,3 +75,18 @@ They pin the feature definition, the start/end-token exclusion in pooling, that 
 ## Licence
 
 Apache-2.0 for this code (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The released weights were fitted on DBAASP data, which asks for attribution (see [NOTICE](NOTICE)). ESM-2 is MIT-licensed and downloaded from Hugging Face at run time. Research use: these are predictions to help choose what to test first, not a substitute for an assay.
+
+
+## Protein toxin-likeness (`biotox.toxin`, new in 0.3.0)
+
+A second model in the same package: **does a protein of 36 to 1000 residues look like a known natural toxin?** (UniProtKB/Swiss-Prot keyword KW-0800, CC BY 4.0.) A homology arm (MMseqs2 best hit to a known toxin) and a learned arm (ESM-2 650M embedding, logistic regression), trained, tested and documented by novelty band, with the trained arrays (`weights/toxin-0.1/`, plain `.npz`, 11 MB) and the reference toxin FASTA with UniProt accessions.
+
+* Read first: [MODEL_CARD_TOXIN.md](MODEL_CARD_TOXIN.md) (results by identity band on a time test and a cluster test, next to taxonomy-only, composition, length and homology baselines; including the finding that a taxonomy-only baseline is as high as the learned arm on the time test), [DATA_PROVENANCE_TOXIN.md](DATA_PROVENANCE_TOXIN.md), and the protocol written before the first score: [docs/TOXIN_PREREGISTRATION.md](docs/TOXIN_PREREGISTRATION.md).
+* It is a screening signal. `clear` is not "safe", `flag` is not "toxic". It has not been measured on designed proteins.
+* Score a sequence (needs MMseqs2 on PATH, which is GPL-3.0 and not included, and `pip install -e ".[esm]"`):
+
+```bash
+python -m biotox.toxin score --model weights/toxin-0.1 --seq MKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQAPILSRVGDGTQDNLSGAEKAVQVKVKALPDAQFEVV
+```
+
+* Rebuild everything (data, clusters, folds, embeddings, validation, the once-only test, deployment fit): the commands are at the end of the model card.

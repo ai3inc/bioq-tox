@@ -1,0 +1,23 @@
+{
+ "train": {
+  "n": 38083,
+  "positives": 3882
+ },
+ "val": {
+  "n": 7555,
+  "positives": 947
+ },
+ "test_cluster": {
+  "n": 8550,
+  "positives": 402
+ },
+ "test_time": {
+  "n": 6375,
+  "positives": 278
+ },
+ "background": {
+  "n": 5000,
+  "positives": 0
+ },
+ "clusters": 19556
+}

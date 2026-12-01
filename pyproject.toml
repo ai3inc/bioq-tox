@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "biotox"
-version = "0.2.0"
-description = "Peptide hemolysis and cytotoxicity scoring: a composition head and an ESM-2 forest, blended on fixed quantile grids"
+version = "0.3.0"
+description = "Peptide hemolysis and cytotoxicity scoring (composition head + ESM-2 forest) and protein toxin-likeness (UniProt KW-0800: homology arm + ESM-2 head), with evaluation by novelty"
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
@@ -13,10 +13,11 @@ dependencies = ["numpy>=1.26", "scikit-learn>=1.4"]
 
 [project.optional-dependencies]
 esm = ["torch>=2.2", "transformers>=4.40"]
-test = ["pytest"]
+toxin = ["scipy>=1.11"]
+test = ["pytest", "scipy>=1.11"]
 
 [project.scripts]
 biotox = "biotox.cli:main"
 
 [tool.setuptools]
-packages = ["biotox"]
+packages = ["biotox", "biotox.toxin"]

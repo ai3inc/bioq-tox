@@ -26,3 +26,9 @@ Third-party components (not included in this repository):
 
 The weights of the BioQ service's own model, which was fitted on a pool that also contains datasets whose licences are unclear
 or conflicting (Hemolytik 2, HemoPI 2, others), are NOT part of this release. See DATA_PROVENANCE.md.
+
+Protein toxin-likeness (biotox/toxin):
+- UniProtKB/Swiss-Prot data (training sequences, toxin reference set, accessions), CC BY 4.0, https://www.uniprot.org/help/license.
+  The UniProt Consortium, UniProt: the Universal Protein Knowledgebase, Nucleic Acids Res. 53, D609-D617 (2025). See DATA_PROVENANCE_TOXIN.md.
+- MMseqs2 (GPL-3.0) is run as an external program that the user installs (https://github.com/soedinglab/MMseqs2); it is not distributed with
+  this repository and none of its code is included. Steinegger M, Soding J, Nat Biotechnol 35, 1026 (2017).

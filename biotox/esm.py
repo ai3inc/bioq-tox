@@ -28,14 +28,14 @@ def pool_mean_excluding_special(hidden, attention_mask):
 class EsmEmbedder:
     """Loads the pinned ESM-2 model once. Needs `pip install biotox[esm]`."""
 
-    def __init__(self, model=ESM_MODEL, revision=ESM_REVISION, layer=ESM_LAYER, device=None, batch=16):
+    def __init__(self, model=ESM_MODEL, revision=ESM_REVISION, layer=ESM_LAYER, device=None, batch=16, half=None):
         import torch
         from transformers import AutoTokenizer, EsmModel
         self.torch, self.layer, self.batch = torch, layer, batch
         self.dev = device or ("cuda" if torch.cuda.is_available() else "cpu")
         self.tok = AutoTokenizer.from_pretrained(model, revision=revision)
         self.model = EsmModel.from_pretrained(model, revision=revision, output_hidden_states=True).eval().to(self.dev)
-        if self.dev == "cuda":
+        if half if half is not None else self.dev == "cuda":      # default: half precision on a GPU (the peptide service); `half=False` keeps float32
             self.model = self.model.half()
 
     def __call__(self, seqs):
