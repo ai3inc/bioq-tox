@@ -56,14 +56,10 @@ def band_of(v, edges=(0.60, 0.99)):
 
 
 def _rank(x):
+    """1-based ranks, ties share the average rank."""
     x = np.asarray(x, float)
-    order = np.argsort(x, kind="mergesort")
-    r = np.empty(len(x)); r[order] = np.arange(1, len(x) + 1)
-    for v in np.unique(x):
-        m = x == v
-        if m.sum() > 1:
-            r[m] = r[m].mean()
-    return r
+    u, inv, cnt = np.unique(x, return_inverse=True, return_counts=True)
+    return (np.cumsum(cnt) - (cnt - 1) / 2.0)[inv]
 
 
 def spearman(a, b):

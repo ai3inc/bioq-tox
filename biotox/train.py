@@ -47,7 +47,7 @@ def read_reference(path):
 
 
 def train(seqs, y, weights, reference, embed, out_dir=None, trees=500, leaf=3, seeds=SEEDS, flag_rate=0.1963, w_comp=0.2,
-          esm_model=ESM_MODEL, esm_revision=ESM_REVISION, esm_layer=ESM_LAYER):
+          esm_model=ESM_MODEL, esm_revision=ESM_REVISION, esm_layer=ESM_LAYER, extra_config=None):
     from sklearn.ensemble import RandomForestClassifier
     if set(seqs) & set(reference):
         raise ValueError("the reference population must not contain training sequences")
@@ -62,8 +62,17 @@ def train(seqs, y, weights, reference, embed, out_dir=None, trees=500, leaf=3, s
     b = blend(s_comp, s_esm, g_comp, g_esm, w_comp)
     cfg = {"esm_model": esm_model, "esm_revision": esm_revision, "esm_layer": esm_layer, "w_comp": w_comp,
            "flag_rate": flag_rate, "threshold": float(np.quantile(b, 1.0 - flag_rate)), "n_train": len(seqs),
-           "n_reference": len(reference), "trees": trees * len(seeds), "format": 1}
+           "n_reference": len(reference), "trees": trees * len(seeds), "format": 1, **(extra_config or {})}
     m = BioToxModel(comp, forest, g_comp, g_esm, cfg, embed)
     if out_dir:
         m.save(out_dir)
     return m
+
+
+def train_cytotoxicity(seqs, y, weights, reference, embed, C=0.1):
+    """Human-cell cytotoxicity head: standardised ESM-2 vectors -> logistic regression (C=0.1, class-balanced). Returns
+    (LogisticHead, quantile grid of its scores on the label-free reference). The reference must not contain training rows."""
+    if set(seqs) & set(reference):
+        raise ValueError("the reference population must not contain training sequences")
+    head = LogisticHead.fit(embed(seqs), y, weights, C=C)
+    return head, quantile_grid(head.score(embed(reference)))

@@ -93,7 +93,7 @@ class FlatForest:
         return acc / max(len(off) - 1, 1)
 
     def save(self, path):
-        np.savez(path, **self.t)
+        np.savez_compressed(path, **self.t)            # same arrays; about a third of the size on disk
 
     @classmethod
     def load(cls, path):
