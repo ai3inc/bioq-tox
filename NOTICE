@@ -3,11 +3,20 @@ Copyright 2026 AI3 Discovery
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 
+Trained weights in models/biotox-dbaasp-v1 were fitted only on data from DBAASP (https://dbaasp.org), an open-access
+antimicrobial-peptide data resource ("Data were obtained from the DBAASP (https://dbaasp.org) which is an open-access AMP
+data resource"; see https://dbaasp.org/terms-and-conditions for the full acknowledgement text, which also credits the
+I. Beritashvili Center of Experimental Biomedicine, Tbilisi, Georgia, and the NIAID Office of Cyber Infrastructure and
+Computational Biology, Bethesda, MD). DBAASP asks to be acknowledged in software and data that use its data, and to be cited:
+  Pirtskhalava M. et al., DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides,
+  Nucleic Acids Res. 49, D288 (2021), doi:10.1093/nar/gkaa991.
+The weights carry that acknowledgement whether they are used as they are or modified, combined or redistributed.
+This repository contains no DBAASP data; see DATA_PROVENANCE.md for the exact rule and the data description.
+
 Third-party components (not included in this repository):
-- ESM-2 (facebook/esm2_t33_650M_UR50D), MIT licence, used at run time to embed sequences.
-  Lin et al., Science 379, 1123 (2023).
+- ESM-2 (facebook/esm2_t33_650M_UR50D), MIT licence, used at run time to embed sequences; the released forest and heads
+  were fitted on its embeddings. Lin et al., Science 379, 1123 (2023).
 - scikit-learn (BSD-3-Clause) and NumPy (BSD-3-Clause).
 
-Trained weights are NOT part of this release. See DATA_PROVENANCE.md for why, and for the data sources
-(DBAASP, Hemolytik 2, HemoPI 2 and others) that a model of this kind is trained on. DBAASP asks to be
-acknowledged: Pirtskhalava M. et al., DBAASP v3, Nucleic Acids Res. 49, D288 (2021).
+The weights of the BioQ service's own model, which was fitted on a pool that also contains datasets whose licences are unclear
+or conflicting (Hemolytik 2, HemoPI 2, others), are NOT part of this release. See DATA_PROVENANCE.md.

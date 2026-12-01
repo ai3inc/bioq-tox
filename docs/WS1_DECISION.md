@@ -135,7 +135,7 @@ margin, so "worse by 0.107" is not established either; it is also not shown to b
 * Open model on its own data (cluster-grouped 5-fold CV, 1,627 peptides): AUROC 0.777 (0.743-0.809), per-fold 0.70-0.86.
   Random 5-fold CV by identity to the fold's training rows: new 0.792 (n 741), related 0.861 (n 886).
 * **The "new" band is less new than it sounds.** `eval/bands.identity` is a lower bound. With a BLOSUM62 local alignment,
-  91-95% of the "new" test peptides have a training peptide at >= 0.60 identity; but so do 75% of composition-preserving
+  88-95% of the "new" peptides (CV, held-out, QMAP) have a training peptide at >= 0.60 identity; but so do 75% of composition-preserving
   shuffles of the held-out peptides (median 0.625), so that threshold is uninformative for 10-30-residue peptides. The
   real median is 0.80 against 0.625 for shuffles, i.e. DBAASP peptides do have relatives that shuffles do not. On the
   150 grouped-CV peptides under 0.60 even by that lenient measure, AUROC is 0.59 (0.44-0.71): weak, wide.
@@ -152,9 +152,10 @@ margin, so "worse by 0.107" is not established either; it is also not shown to b
 ### Recommendation
 
 1. **Do not swap the served model for `biotox-dbaasp-v1` now.** By the pre-registered rule one component fails and the other
-   cannot be evaluated. The open model is clearly above trivial baselines on new clusters (0.78-0.79 against 0.60-0.68
-   for the best baseline) but its measured edge over a composition-only model is smaller than the service's, and on
-   peptides new to both it shows no detectable signal where the service shows a modest one.
+   cannot be evaluated. The open model is above the trivial baselines on new clusters (cluster-grouped CV 0.777 against 0.682
+   for the best baseline, composition alone; held-out clusters 0.792 against 0.741 for composition alone, whose intervals
+   overlap), but on peptides new to both training sets it shows no detectable signal where the service shows a modest one,
+   and it is behind on the related band.
 2. **Publish the open weights as what they are**: a DBAASP-only model with its own numbers (`MODEL_CARD.md`), not as "the
    model BioQ serves". Keep the README sentence that the service's pooled model is not released.
 3. **To make "served = released" true**, the two routes are (a) written confirmation from the Hemolytik 2 and HemoPI 2

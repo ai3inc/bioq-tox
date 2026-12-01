@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "biotox"
-version = "0.1.0"
+version = "0.2.0"
 description = "Peptide hemolysis and cytotoxicity scoring: a composition head and an ESM-2 forest, blended on fixed quantile grids"
 readme = "README.md"
 license = { text = "Apache-2.0" }
