@@ -4,7 +4,7 @@ Peptide **hemolysis** scoring from the amino-acid sequence alone: a composition 
 
 BioTox is the peptide model behind the toxicity check in [BioQ](https://bioq.bio/toxicity-guide), where it sits next to the best published model for each other question (small-molecule liver, heart and interaction calls, peptide toxin-likeness). This repository is the model's code: feature extraction, embedding, training, scoring and a way to measure it honestly.
 
-> **Status, read first.** This release contains the **code, the training recipe and the evaluation tool**. It does **not** contain trained weights. The service's weights were fitted on a pool that includes datasets whose licences are unclear or conflicting (see [DATA_PROVENANCE.md](DATA_PROVENANCE.md)); we have asked the data providers and will release weights when they confirm the terms. Until then you train on data you are entitled to use, with the same architecture and hyper-parameters.
+> **Status, read first.** This release contains the **code, the training recipe and the evaluation tool**. It does **not** contain trained weights. The service's weights were fitted on a pool that includes datasets whose licences are unclear or conflicting (see [DATA_PROVENANCE.md](DATA_PROVENANCE.md)); written confirmation from the data providers is pending, and we will release weights when they confirm the terms. Until then you train on data you are entitled to use, with the same architecture and hyper-parameters.
 
 ## Why it exists
 
