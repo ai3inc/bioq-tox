@@ -53,3 +53,17 @@ flagged as "within noise" rather than hidden. Anything that fails or is undecida
 for now. The open model is published either way, with its own measured numbers.
 
 Nothing is deployed by this workstream.
+
+### Addendum 1 to the pre-registration (written before any QMAP or held-out number of either model was computed)
+
+* **The service's training set** for the identity bands is the group-representative sequences of the service's v3 pool
+  (`human_hemo_comp_v3/pool.npz`, 4,272 sequences; it contains the 2,328 sequences of the v2 pool the ESM forest was
+  grown on, so it is the superset). Using the v3 pool is also what the service's published QMAP figures used, so those
+  figures can be reproduced as a check on the pipeline. The service's arrays (`human_hemo_comp_final/head.npz`,
+  `human_hemo_pool_rf_v3/esm_rf_ens5.npz`, `human_hemo_blend3/grids.npz`) are byte-identical to the copies inside the live
+  image (sha256 compared), and the blend is the deployed form: fixed grids, 0.2 / 0.8.
+* **QMAP rows**: the 1,374 consensus-HC50 peptides contain 49 with a non-standard residue (X). A served model refuses
+  those, so both models are compared on the 1,325 standard-residue peptides. The service's published 1,374-row figures are
+  quoted for reference only.
+* Both models score the **same freshly computed ESM-2 vectors** (pinned revision, layer 33, mean excluding start/end
+  tokens, fp32 on CPU), not the older caches.
