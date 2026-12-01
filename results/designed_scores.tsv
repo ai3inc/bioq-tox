@@ -1,0 +1,1001 @@
+entity	entry	length	released	description	cluster30	score	call	band	identity	nearest_toxin	nearest_toxin_identity_x_coverage	family
+1E0M_1	1E0M	37	2000-04-20	WWPROTOTYPE	d00000	0.8914	clear	near	0.432			
+1UW1_1	1UW1	80	2004-03-26	ARTIFICIAL NUCLEOTIDE BINDING PROTEIN (ANBP)	d00019	0.8862	clear	out	0.0			
+2BKG_1	2BKG	166	2006-06-21	SYNTHETIC CONSTRUCT ANKYRIN REPEAT PROTEIN E3_19	d00016	0.9107	clear	near	0.395			
+2OBG_1	2OBG	461	2007-03-27	Maltose Binding periplasmic Protein and Monobody MBP-74 Fusion protein	d00003	0.7066	clear	out	0.0			
+2JAB_1	2JAB	136	2007-05-08	H10-2-G3	d00016	0.8686	clear	near	0.369			
+2JWS_1	2JWS	56	2008-09-09	Ga88	d00047	0.7003	clear	out	0.0			
+2JWU_1	2JWU	56	2008-09-09	Gb88	d00047	0.8382	clear	out	0.0			
+2KL8_1	2KL8	85	2009-07-28	OR15	d00111	0.4758	clear	out	0.0			
+2KPO_1	2KPO	110	2009-12-01	rossmann 2x2 fold protein	d00401	0.488	clear	out	0.0			
+3HE4_1	3HE4	56	2010-03-23	SYNZIP6	d00009	0.9281	clear	out	0.0			
+3HE4_2	3HE4	46	2010-03-23	SYNZIP5	d00010	0.9119	clear	out	0.0			
+3HE5_1	3HE5	49	2010-03-23	SYNZIP1	d00011	0.9584	unsure	out	0.0			
+3HE5_2	3HE5	52	2010-03-23	SYNZIP2	d00012	0.9603	unsure	out	0.0			
+2WQH_1	2WQH	125	2010-04-07	CTPR3Y3	d00647	0.9856	out_of_domain	out	0.292			
+3MIP_1	3MIP	161	2010-05-19	Mso-8G	d00015	0.49	clear	out	0.0			
+3MIS_1	3MIS	161	2010-05-19	Mso-8G	d00015	0.4976	clear	out	0.0			
+2XEE_1	2XEE	157	2010-08-18	NI3C DARPIN MUTANT5	d00016	0.9595	unsure	near	0.388			
+2XEH_1	2XEH	157	2010-08-18	NI3C MUT6	d00016	0.9569	unsure	near	0.388			
+2XEN_1	2XEN	91	2010-08-18	NI1C MUT4	d00018	0.8342	clear	near	0.391			
+3LT8_1	3LT8	81	2010-09-22	ATP BINDING PROTEIN-D65V	d00019	0.8805	clear	out	0.0			
+3LTA_1	3LTA	81	2010-09-22	ATP BINDING PROTEIN-DX	d00019	0.8887	clear	out	0.0			
+3LTB_1	3LTB	81	2010-09-22	ATP BINDING PROTEIN-DX	d00019	0.8855	clear	out	0.0			
+3O49_1	3O49	142	2010-12-22	de novo designed beta-trefoil architecture with symmetric primary structure	d00132	0.9783	out_of_domain	near	0.359			
+3O4A_1	3O4A	142	2010-12-22	de novo designed beta-trefoil architecture with symmetric primary structure	d00132	0.9728	out_of_domain	near	0.381			
+3O4B_1	3O4B	142	2010-12-22	de novo designed beta-trefoil architecture with symmetric primary structure	d00132	0.96	unsure	near	0.381			
+3O4C_1	3O4C	142	2010-12-22	de novo designed beta-trefoil architecture with symmetric primary structure	d00132	0.9662	out_of_domain	near	0.381			
+3O4D_1	3O4D	142	2010-12-22	de novo designed beta-trefoil architecture with symmetric primary structure	d00132	0.9654	unsure	near	0.381			
+3OGF_1	3OGF	90	2010-12-22	de novo designed dimeric trefoil-fold sub-domain which forms homo-trimer assembly	d00027	0.958	out_of_domain	near	0.444			
+3OL0_1	3OL0	48	2010-12-22	de novo designed monomer trefoil-fold sub-domain which forms homo-trimer assembly	d00028	0.8523	clear	near	0.562			
+2L69_1	2L69	134	2011-01-12	Rossmann 2x3 fold protein	d00030	0.6556	clear	out	0.0			
+2L82_1	2L82	162	2011-02-09	DESIGNED PROTEIN OR32	d00030	0.8403	clear	out	0.0			
+3QHT_2	3QHT	97	2011-05-11	Monobody ySMB-1	d00031	0.972	unsure	out	0.0			
+3R2X_3	3R2X	93	2011-05-11	HB36.3, designed hemagglutinin binding protein	d00032	0.5203	clear	out	0.29			
+2LCI_1	2LCI	134	2011-06-29	Protein OR36	d00030	0.8417	clear	out	0.0			
+3RU8_1	3RU8	282	2011-11-02	Epitope Scaffold 2bodx43	d00034	0.8635	clear	out	0.0			
+3TDM_1	3TDM	126	2011-11-16	Computationally designed two-fold symmetric TIM-barrel protein, FLR (half molecule)	d00035	0.8036	clear	near	0.384			
+3TDN_1	3TDN	247	2011-11-16	FLR SYMMETRIC ALPHA-BETA TIM BARREL	d00036	0.93	out_of_domain	near	0.304			
+3U1V_1	3U1V	338	2011-12-07	De Novo design cysteine esterase FR29	d00037	0.5607	clear	near	0.478			
+3PG0_1	3PG0	165	2011-12-21	ThreeFoil	d00038	0.8651	clear	out	0.268	I1C083	0.268	Protein synthesis inhibitor
+3V1A_1	3V1A	48	2012-01-11	Computational design, MID1-apo1	d00039	0.4049	clear	out	0.0			
+3V1E_1	3V1E	48	2012-01-11	Computational design, MID1-zinc H12E mutant	d00039	0.354	clear	out	0.0			
+3V1F_1	3V1F	48	2012-01-11	Computational design, MID1-zinc H35E mutant	d00039	0.3719	clear	out	0.0			
+2LND_1	2LND	112	2012-01-25	DE NOVO DESIGNED PROTEIN, PFK fold	d00068	0.7628	clear	out	0.0			
+2LN3_1	2LN3	83	2012-02-15	DE NOVO DESIGNED PROTEIN OR135	d00043	0.2911	clear	out	0.0			
+2LHC_1	2LHC	56	2012-02-29	Ga98	d00047	0.7873	clear	out	0.0			
+2LHD_1	2LHD	56	2012-02-29	GB98	d00047	0.7887	clear	out	0.0			
+2LHE_1	2LHE	56	2012-02-29	Gb98	d00047	0.7732	clear	out	0.0			
+2LHG_1	2LHG	56	2012-02-29	GB98	d00047	0.7375	clear	out	0.0			
+3VJF_1	3VJF	102	2012-03-28	WA20	d00602	0.403	clear	out	0.0			
+4DRT_1	4DRT	361	2012-04-18	de novo designed serine hydrolase, OR89	d00049	0.6452	clear	out	0.0			
+4DZU_1	4DZU	198	2012-05-02	gp41-5	d00050	0.991	out_of_domain	out	0.0			
+4DB6_1	4DB6	210	2012-05-16	Armadillo repeat protein	d00054	0.6401	clear	near	0.31			
+4DB8_1	4DB8	252	2012-05-16	Armadillo-repeat Protein	d00054	0.7046	clear	near	0.301			
+4DB9_1	4DB9	210	2012-05-16	Armadillo repeat protein, YIIIM3AIII	d00054	0.6928	clear	near	0.31			
+4DBA_1	4DBA	210	2012-05-16	Designed Armadillo repeat protein, YIIM3AII	d00054	0.6728	clear	out	0.292			
+4F2V_1	4F2V	272	2012-05-30	De novo designed serine hydrolase	d00055	0.8563	clear	near	0.585			
+3VB8_1	3VB8	161	2012-06-06	Engineered protein	d00056	0.8923	clear	in	0.887			
+2LTA_1	2LTA	110	2012-06-13	De novo designed protein	d00057	0.7481	clear	out	0.0			
+4ESS_1	4ESS	167	2012-06-13	OR187	d00058	0.3556	clear	out	0.165			
+4ETJ_1	4ETJ	167	2012-06-13	Serine hydrolase	d00058	0.3374	clear	out	0.165			
+2LSE_1	2LSE	101	2012-06-27	Four Helix Bundle Protein	d00060	0.7205	clear	out	0.0			
+3ZU7_2	3ZU7	169	2012-06-27	DESIGNED ANKYRIN REPEAT PROTEIN	d00016	0.9211	clear	near	0.364			
+3ZUV_2	3ZUV	136	2012-06-27	DESIGNED ANKYRIN REPEAT PROTEIN	d00016	0.9013	clear	near	0.379			
+2LR0_1	2LR0	134	2012-07-04	P-loop ntpase fold	d00030	0.8398	clear	out	0.0			
+2LRH_1	2LRH	134	2012-07-04	De novo designed protein	d00030	0.8247	clear	out	0.0			
+4AFQ_2	4AFQ	85	2012-07-11	FYNOMER	d00067	0.278	clear	in	0.611			
+4AFZ_2	4AFZ	84	2012-07-11	FYNOMER	d00067	0.2866	clear	in	0.607			
+4AG2_2	4AG2	84	2012-07-11	FYNOMER	d00067	0.2939	clear	in	0.607			
+2LVB_1	2LVB	112	2012-08-08	DE NOVO DESIGNED PFK fold PROTEIN	d00068	0.747	clear	out	0.0			
+4GMR_1	4GMR	169	2012-08-29	OR266 DE NOVO PROTEIN	d00016	0.8878	clear	near	0.378			
+4GPM_1	4GPM	169	2012-09-05	Engineered Protein OR264	d00016	0.9169	clear	near	0.382			
+2LR2_1	2LR2	88	2012-09-12	Immunoglobulin G-binding protein A	d00071	0.7833	clear	out	0.182			
+4HB5_1	4HB5	169	2012-10-10	Engineered Protein	d00016	0.895	clear	near	0.388			
+2LZE_1	2LZE	87	2012-10-24	a primordial catalytic fold generated by in vitro evolution	d00073	0.8842	clear	out	0.275			
+4A29_1	4A29	258	2012-11-07	ENGINEERED RETRO-ALDOL ENZYME RA95.0	d00086	0.5167	clear	out	0.274			
+4HQD_1	4HQD	169	2012-11-14	Engineered Protein OR265	d00016	0.9056	clear	near	0.385			
+4HXT_1	4HXT	252	2012-11-21	De Novo Protein OR329	d00140	0.8428	clear	out	0.259			
+3VDZ_1	3VDZ	111	2012-11-28	Ubiquitin-40S ribosomal protein S27a	d00077	0.404	clear	in	0.685			
+2LQ4_1	2LQ4	80	2013-01-09	Lysophosphatidic acid receptor 1	d00078	0.9858	unsure	out	0.0			
+4D8H_1	4D8H	132	2013-01-16	de novo protein	d00132	0.9715	out_of_domain	out	0.295			
+4IJB_1	4IJB	256	2013-01-16	Engineered Protein OR288	d00086	0.5596	clear	out	0.273			
+4ATZ_2	4ATZ	154	2013-02-27	DESIGNED ANKYRIN REPEAT PROTEIN	d00016	0.913	clear	near	0.396			
+4DUI_1	4DUI	169	2013-02-27	DESIGNED ANKYRIN REPEAT PROTEIN (DARPIN) D1	d00016	0.8673	clear	near	0.355			
+4KY3_1	4KY3	172	2013-06-19	designed protein OR327	d00083	0.546	clear	out	0.0			
+4KYB_1	4KYB	167	2013-06-19	Designed Protein OR342	d00058	0.4261	clear	out	0.165			
+4KYV_1	4KYV	306	2013-07-24	dehalogenase HaloTag2	d00085	0.6722	clear	near	0.319			
+4LNY_1	4LNY	259	2013-08-07	Engineered Protein OR422	d00086	0.5517	clear	out	0.265			
+4LOA_1	4LOA	173	2013-08-07	De-novo design amidase	d00087	0.6125	clear	out	0.195			
+2LXO_1	2LXO	44	2013-08-14	Chimeric Peptide	d00088	0.9633	unsure	in	0.704			
+4J7W_1	4J7W	169	2013-08-14	DARPin_E3_5_L86A	d00016	0.902	clear	near	0.358	A0A2H5DV25	0.223	Virulence
+4J8Y_1	4J8Y	169	2013-08-14	DARPin_E3_5_D77S	d00016	0.9007	clear	near	0.364	A0A2H5DV25	0.217	Virulence
+4LT9_1	4LT9	269	2013-08-14	Engineered Protein OR404	d00086	0.5005	clear	out	0.22			
+4JB8_3	4JB8	171	2013-08-21	DARPin C7_16	d00016	0.94	clear	near	0.35			
+4JW2_1	4JW2	108	2013-09-25	A3 artificial protein	d00093	0.3957	clear	out	0.0			
+4JW2_2	4JW2	201	2013-09-25	bA3-2: binder of A3 protein	d00387	0.8181	clear	out	0.0			
+4JW3_2	4JW3	139	2013-09-25	Alpha-helical artificial proteins	d00095	0.7626	clear	out	0.0			
+4HRL_2	4HRL	171	2013-10-16	Designed Ankyrin Repeat Protein 9_29	d00016	0.9189	clear	near	0.368			
+4HRM_2	4HRM	172	2013-10-16	Designed Ankyrin Repeat Protein 9_26	d00016	0.8937	clear	near	0.366	A0A2H5DV25	0.205	Virulence
+2MBL_1	2MBL	120	2013-11-13	Top7 Fold Protein Top7m13	d00159	0.7998	clear	out	0.0			
+4NEY_1	4NEY	173	2014-01-15	Engineered protein OR277	d00100	0.882	clear	out	0.0			
+4NEZ_1	4NEZ	172	2014-01-15	Engineered protein OR276	d00100	0.8746	clear	out	0.0			
+4LPT_1	4LPT	103	2014-01-29	TENCON variant P54CR4-31	d00145	0.8698	clear	out	0.0			
+4LPU_1	4LPU	98	2014-01-29	TENCON variant P40AR2-32R2	d00145	0.7982	clear	out	0.0			
+4LPV_1	4LPV	99	2014-01-29	TENCON variant P41BR3-42	d00145	0.8058	clear	out	0.0			
+4LPW_1	4LPW	100	2014-01-29	TENCON variant A6	d00145	0.8638	clear	out	0.0			
+4LPX_1	4LPX	100	2014-01-29	TENCON variant D4	d00145	0.8622	clear	out	0.0			
+4LPY_1	4LPY	101	2014-01-29	TENCON variant G10	d00145	0.8454	clear	out	0.0			
+4M6A_1	4M6A	92	2014-02-26	Tencon	d00145	0.8519	clear	out	0.235			
+4PQ8_1	4PQ8	271	2014-03-12	DESIGNED PROTEIN OR465	d00143	0.736	clear	near	0.406			
+4PSJ_1	4PSJ	271	2014-03-26	OR464	d00143	0.7135	clear	near	0.413			
+4N6T_1	4N6T	79	2014-04-09	Adhiron	d00110	0.6218	clear	in	0.823	P0DXA0	0.243	Ion channel impairing toxin
+4PWW_1	4PWW	89	2014-04-09	OR494	d00111	0.5061	clear	out	0.0			
+4JMG_1	4JMG	203	2014-04-23	Clamp Ptpn11_pY580	d00113	0.9275	clear	near	0.31			
+4JMH_1	4JMH	202	2014-04-23	Clamp Shc1_pY239/240	d00113	0.9055	clear	near	0.312			
+4CJ0_2	4CJ0	81	2014-05-21	E12 AFFITIN	d00115	0.5487	clear	in	0.629			
+4CJ1_2	4CJ1	81	2014-05-21	H3 AFFITIN	d00115	0.5262	clear	in	0.642			
+2RU4_1	2RU4	115	2014-07-23	Armadillo Repeat Protein, N-terminal fragment, YIIM2	d00116	0.6931	clear	near	0.383			
+2RU4_2	2RU4	84	2014-07-23	Armadillo Repeat Protein, C-terminal fragment, MAII	d00117	0.4269	clear	near	0.404			
+2MR6_1	2MR6	136	2014-08-06	De novo designed Protein OR462	d00030	0.929	clear	out	0.0			
+2MI7_1	2MI7	67	2014-08-20	de novo protein a3Y	d00119	0.9553	unsure	out	0.0			
+2MQ8_1	2MQ8	112	2014-08-20	De novo designed protein LFR1	d00120	0.7241	clear	out	0.0			
+2MR5_1	2MR5	136	2014-09-17	De novo designed Protein OR457	d00030	0.7844	clear	out	0.0			
+2MRA_1	2MRA	117	2014-09-17	De novo designed protein OR459	d00159	0.8982	clear	out	0.0			
+4R80_1	4R80	85	2014-09-24	OR486	d00225	0.5845	clear	out	0.0			
+2MDV_1	2MDV	38	2014-10-01	Designed protein	d00124	0.4541	clear	in	0.631			
+4TQL_1	4TQL	247	2014-10-15	Three helix bundle	d00125	0.9728	unsure	out	0.0			
+4RJV_1	4RJV	87	2014-10-22	OR461	d00111	0.5428	clear	out	0.0			
+2MLB_1	2MLB	79	2014-10-29	redesigned ubiquitin	d00247	0.511	clear	near	0.304			
+2MN4_1	2MN4	106	2014-10-29	Computational designed protein based on structure template 1cy5	d00322	0.2903	clear	out	0.0			
+2MTL_1	2MTL	88	2014-10-29	De novo designed protein FR55 OR109	d00111	0.5237	clear	out	0.0			
+4UOS_1	4UOS	191	2014-11-05	DESIGNED HELICAL BUNDLE	d00130	0.9983	out_of_domain	out	0.0			
+4RV1_1	4RV1	420	2014-12-10	Engineered Protein OR497	d00131	0.8735	clear	out	0.23			
+4OW4_1	4OW4	123	2014-12-17	Beta-terfoil designed by folding nucleus symmetric expansion ("Phifoil")	d00132	0.9856	out_of_domain	near	0.405			
+4WN4_1	4WN4	303	2014-12-24	Pentatricopeptide repeat protein	d00284	0.8491	out_of_domain	out	0.243			
+4WSL_1	4WSL	303	2014-12-24	Pentatricopeptide repeat protein	d00284	0.8689	out_of_domain	out	0.253			
+4R5C_1	4R5C	304	2015-01-07	Leucine rich repeat protein	d00135	0.9509	unsure	near	0.398			
+4R5D_1	4R5D	441	2015-01-07	Leucine rich repeat protein	d00136	0.9049	clear	out	0.249			
+4R6F_1	4R6F	331	2015-01-07	Leucine rich repeat DLRR_I	d00135	0.9883	unsure	near	0.335			
+4R6G_1	4R6G	464	2015-01-07	leucine rich repeats DLRR_K	d00136	0.9278	clear	out	0.247			
+4R6J_1	4R6J	254	2015-01-07	Lucine rich repeats DLRR_H	d00143	0.971	unsure	near	0.449			
+4RZP_1	4RZP	252	2015-01-07	Engineered Protein OR366	d00140	0.7666	clear	out	0.263			
+4QKR_1	4QKR	132	2015-01-14	DE NOVO PROTEIN 6XTYR/PV2	d00132	0.963	out_of_domain	out	0.294			
+4QKS_1	4QKS	132	2015-01-14	DE NOVO PROTEIN 6XTRP/PV2	d00132	0.9697	out_of_domain	out	0.287			
+4R58_1	4R58	220	2015-01-14	Leucine Rich Repeat protein	d00143	0.9615	unsure	near	0.581			
+4OXW_1	4OXW	119	2015-01-21	designed CISK-PX domain	d00144	0.617	clear	near	0.318			
+4U3H_1	4U3H	100	2015-02-11	FN3con	d00145	0.6822	clear	out	0.281			
+4YDW_1	4YDW	169	2015-03-04	DARPIN 44C12V5	d00016	0.9096	clear	near	0.382			
+4O60_1	4O60	234	2015-03-25	ANK-N5C-317	d00148	0.9092	clear	near	0.357			
+4QFV_1	4QFV	234	2015-05-06	ANK-N5C-281	d00148	0.9087	clear	near	0.35			
+4ZCN_1	4ZCN	87	2015-07-01	nvPizza2-S16S58	d00149	0.894	out_of_domain	out	0.0			
+5A0O_1	5A0O	107	2015-07-15	ADHIRON	d00150	0.5454	clear	near	0.57			
+5CHB_1	5CHB	87	2015-07-22	nvPizza2-S16H58	d00149	0.8948	clear	out	0.0			
+2N35_1	2N35	52	2015-09-02	Albumin binding protein	d00152	0.7461	clear	out	0.0			
+2N3Z_1	2N3Z	99	2015-09-16	OR446	d00153	0.6559	clear	out	0.0			
+5CW9_1	5CW9	146	2015-09-23	De novo designed ferredoxin-ferredoxin domain insertion protein	d00154	0.859	clear	out	0.0			
+5C39_1	5C39	51	2015-10-21	P0 Manganese cluster peptide	d00155	0.2625	clear	out	0.0			
+5BVB_1	5BVB	132	2015-10-28	DIG5.1a	d00156	0.8237	clear	out	0.0			
+5BVL_1	5BVL	194	2015-11-18	designed TIM barrel sTIM11	d00479	0.9739	unsure	out	0.205			
+2N8W_1	2N8W	104	2015-11-25	Designed Protein DA05R1	d00187	0.7626	clear	out	0.0			
+2N4E_1	2N4E	106	2015-12-09	OR34	d00159	0.7564	clear	out	0.0			
+4YXX_1	4YXX	220	2015-12-16	dTor_6x35L	d00978	0.9594	unsure	out	0.0			
+4YXY_1	4YXY	117	2015-12-16	dTor_9x31L	d00161	0.8638	clear	out	0.0			
+4YXZ_1	4YXZ	286	2015-12-16	dTor_9x31L	d00162	0.9658	unsure	out	0.0			
+4YY2_1	4YY2	103	2015-12-16	dTor_3x33L	d00164	0.983	unsure	out	0.0			
+4YY5_1	4YY5	99	2015-12-16	dTor_3x33L	d00164	0.9837	unsure	out	0.0			
+5BYO_1	5BYO	379	2015-12-16	dTor_12x31L	d00165	0.9494	out_of_domain	out	0.0			
+5CWB_1	5CWB	211	2015-12-16	Designed helical repeat protein	d00484	0.8217	clear	out	0.0			
+5CWC_1	5CWC	210	2015-12-16	Designed helical repeat protein	d00170	0.7017	clear	out	0.0			
+5CWD_1	5CWD	179	2015-12-16	Designed helical repeat protein	d00168	0.897	clear	out	0.0			
+5CWF_1	5CWF	191	2015-12-16	Designed helical repeat protein	d00169	0.9136	clear	out	0.0			
+5CWG_1	5CWG	210	2015-12-16	Designed helical repeat protein	d00170	0.7245	clear	out	0.0			
+5CWH_1	5CWH	172	2015-12-16	Designed helical repeat protein	d00171	0.9093	clear	out	0.0			
+5CWI_1	5CWI	250	2015-12-16	Designed helical repeat protein	d00172	0.8229	clear	out	0.0			
+5CWJ_1	5CWJ	171	2015-12-16	Designed helical repeat protein	d00173	0.6433	clear	out	0.0			
+5CWK_1	5CWK	183	2015-12-16	Designed helical repeat protein	d00481	0.8354	clear	out	0.0			
+5CWL_1	5CWL	183	2015-12-16	Designed helical repeat protein	d00175	0.5795	clear	out	0.0			
+5CWM_1	5CWM	239	2015-12-16	Designed helical repeat protein	d00176	0.741	clear	out	0.0			
+5CWN_1	5CWN	211	2015-12-16	Designed helical repeat protein	d00171	0.7466	clear	out	0.0			
+5CWO_1	5CWO	231	2015-12-16	Designed helical repeat protein	d00178	0.8189	clear	out	0.0			
+5CWP_1	5CWP	235	2015-12-16	Designed helical repeat protein	d00170	0.8582	clear	out	0.0			
+5CWQ_1	5CWQ	239	2015-12-16	Designed helical repeat protein	d00180	0.8652	clear	out	0.0			
+5GAJ_1	5GAJ	134	2016-01-06	DE NOVO DESIGNED PROTEIN OR258	d00030	0.7617	clear	out	0.0			
+4D49_1	4D49	243	2016-01-13	ARMADILLO REPEAT PROTEIN ARM00027	d00054	0.764	clear	out	0.248			
+4D4E_1	4D4E	251	2016-01-13	ARMADILLO REPEAT PROTEIN ARM00016	d00054	0.7185	clear	out	0.0			
+4V3O_1	4V3O	289	2016-01-13	YIII_M5_AII	d00351	0.6838	clear	out	0.281			
+4V3Q_1	4V3Q	247	2016-01-13	YIII_M4_AII	d00054	0.6825	clear	near	0.329			
+4V3R_1	4V3R	286	2016-01-13	YIII_M5_AII	d00351	0.78	clear	out	0.287			
+2N8I_1	2N8I	100	2016-01-20	Designed Protein DA05	d00187	0.8564	clear	out	0.0			
+5HHC_2	5HHC	69	2016-03-09	D- Vascular endothelial growth factor-A	d00047	0.9617	unsure	out	0.0			
+5HHD_3	5HHD	102	2016-03-09	D-Vascular endothelial growth factor	d00189	0.9929	flag	in	0.95	P0DW97	0.504	Toxin
+4YFO_1	4YFO	259	2016-03-16	beta1_ex1	d00208	0.7538	clear	out	0.162			
+5AEI_1	5AEI	286	2016-03-30	DESIGNED ARMADILLO REPEAT PROTEIN YIIIM5AII	d00351	0.7419	clear	out	0.291			
+5HPN_1	5HPN	90	2016-04-06	Permuted PduA	d00192	0.4201	clear	in	0.722			
+4Z08_1	4Z08	264	2016-04-13	de novo designed kemp eliminase KE07	d00214	0.8386	clear	near	0.449			
+5E6G_1	5E6G	136	2016-05-18	De novo designed protein CA01	d00194	0.5405	clear	out	0.0			
+4ZV6_1	4ZV6	294	2016-05-25	AlphaRep-7	d00195	0.8617	clear	out	0.0			
+4ZV6_2	4ZV6	217	2016-05-25	Octarellin V.1	d00196	0.9044	clear	out	0.0			
+5IZS_1	5IZS	95	2016-05-25	Designed protein 5L6HC3_1	d00197	0.7288	clear	out	0.0			
+5J0H_1	5J0H	79	2016-05-25	Design construct 2L6HC3_13	d00325	0.8303	clear	out	0.0			
+5J0I_1	5J0I	79	2016-05-25	Designed protein 2L6HC3_12	d00325	0.9031	clear	out	0.0			
+5J0J_1	5J0J	79	2016-05-25	designed protein 2L6HC3_6	d00200	0.9438	clear	out	0.0			
+5J0K_1	5J0K	80	2016-05-25	designed protein 2L4HC2_23	d00628	0.5807	clear	out	0.0			
+5J10_1	5J10	81	2016-05-25	peptide design 2L4HC2_24	d00632	0.8986	clear	out	0.0			
+5J2L_1	5J2L	81	2016-05-25	protein design 2L4HC2_11	d00203	0.9395	clear	out	0.0			
+5J73_1	5J73	81	2016-05-25	protein design 2L4HC2_9	d00204	0.7744	clear	out	0.0			
+5DXV_1	5DXV	156	2016-06-08	rethreaded DHFR	d00205	0.7197	clear	out	0.249			
+5JQZ_1	5JQZ	80	2016-06-29	De novo designed homotetramer	d00206	0.7784	clear	out	0.0			
+5J0L_1	5J0L	141	2016-07-06	designed protein 3L6HC2_2	d00207	0.8	clear	out	0.0			
+5DI5_1	5DI5	246	2016-08-31	beta1 t801 loop variant	d00208	0.6281	clear	out	0.0			
+5DN0_1	5DN0	247	2016-08-31	beta1 t1555 loop variant	d00208	0.6885	clear	out	0.166			
+5DQA_1	5DQA	247	2016-08-31	t3284	d00208	0.6876	clear	out	0.162			
+5DRA_1	5DRA	219	2016-08-31	3beta1	d00208	0.5987	clear	out	0.173			
+5KB0_1	5KB0	36	2016-08-31	Pb(II)Zn(II)(GRAND Coil Ser-L16CL30H)3+	d00323	0.9932	flag	out	0.0			
+5KB2_1	5KB2	36	2016-08-31	Zn(II)(H2O)(GRAND Coil Ser-L12AL16C)3-	d00323	0.9715	unsure	out	0.0			
+5D2Y_1	5D2Y	264	2016-09-07	De novo designed kemp eliminase KE07	d00214	0.8431	clear	near	0.441			
+5D32_1	5D32	263	2016-09-07	De novo kemp eliminase KE07 round 6	d00214	0.8454	clear	near	0.455			
+5D33_1	5D33	262	2016-09-07	de novo kemp eliminase KE07 round 7	d00214	0.8216	clear	near	0.445			
+5D37_1	5D37	263	2016-09-07	De novo kemp eliminase KE07 round 7	d00214	0.8295	clear	near	0.447			
+5D38_1	5D38	264	2016-09-07	De novo kemp eliminase KE07 round 7-2	d00214	0.8365	clear	near	0.441			
+2ND2_1	2ND2	44	2016-09-21	De novo mini protein HHH_06	d00219	0.9454	clear	out	0.0			
+2ND3_1	2ND3	38	2016-09-21	De novo mini protein EEH_04	d00220	0.8543	clear	out	0.0			
+5KPE_1	5KPE	120	2016-09-21	De novo Beta Sheet Design Protein OR664	d00221	0.72	clear	out	0.0			
+5DNS_1	5DNS	247	2016-09-28	t1428 beta1 loop design	d00208	0.6532	clear	out	0.158			
+5JG9_1	5JG9	47	2016-09-28	de novo design, hyper stable, disulfide-rich mini protein	d00223	0.8395	clear	out	0.0			
+5JI4_1	5JI4	37	2016-09-28	W37	d00224	0.9661	unsure	out	0.0			
+5KPH_1	5KPH	85	2016-09-28	De novo Beta Sheet Design Protein OR485	d00225	0.5561	clear	out	0.0			
+5J7D_1	5J7D	112	2016-10-05	Designed Thioredoxin dF106	d00522	0.2852	clear	out	0.232			
+5L2H_1	5L2H	103	2016-11-02	Centyrin	d00145	0.869	clear	out	0.201			
+5KNG_1	5KNG	169	2016-12-14	DARPIN 6G9	d00016	0.862	clear	near	0.378			
+5L33_1	5L33	108	2017-01-25	denovo NTF2	d00863	0.525	clear	out	0.0			
+5TPH_1	5TPH	123	2017-01-25	de novo NTF2 homodimer	d00230	0.7248	clear	out	0.0			
+5TPJ_1	5TPJ	125	2017-01-25	denovo NTF2	d00230	0.7718	clear	out	0.0			
+5TRV_1	5TRV	125	2017-01-25	denovo NTF2	d00230	0.7496	clear	out	0.0			
+5TS4_1	5TS4	110	2017-01-25	denovo NTF2	d00233	0.8335	clear	out	0.0			
+5U35_1	5U35	125	2017-01-25	De novo NTF2 with large cavity	d00230	0.7445	clear	out	0.0			
+5I1Y_1	5I1Y	87	2017-02-08	nvPizz2a-H16S58	d00149	0.8909	clear	out	0.0			
+5IEN_1	5IEN	137	2017-03-01	CDL2.2	d00238	0.9112	clear	out	0.0			
+5IEO_1	5IEO	137	2017-03-01	CDL2.3a	d00238	0.9103	clear	out	0.0			
+5IEP_1	5IEP	137	2017-03-01	CDL2.3b	d00238	0.9353	clear	out	0.0			
+5IER_1	5IER	132	2017-03-01	OHP9	d00239	0.6478	clear	out	0.0			
+5IF6_1	5IF6	134	2017-03-01	OHP9_1c	d00239	0.6851	clear	out	0.0			
+5HRY_1	5HRY	169	2017-04-12	ank3C2_1	d00016	0.8918	clear	near	0.42			
+5HRZ_1	5HRZ	128	2017-04-12	TPR domain protein 1na0C3_3	d00647	0.8752	clear	out	0.263			
+5HS0_1	5HS0	166	2017-04-12	Ankyrin domain protein ank1C4_7	d00016	0.9146	clear	near	0.376			
+5K7V_1	5K7V	288	2017-04-12	Designed protein HR00C3	d00383	0.875	clear	out	0.0			
+5KBA_1	5KBA	169	2017-04-12	Designed protein ANK1C2	d00016	0.9085	clear	near	0.39			
+5UN5_2	5UN5	123	2017-05-03	Designed Wnt agonist B12	d00246	0.9026	clear	out	0.0			
+5VBT_1	5VBT	79	2017-06-07	UBH04	d00247	0.4317	clear	in	0.86			
+5H78_1	5H78	197	2017-06-28	cAMP-dependent protein kinase type II-alpha regulatory subunit,DHR14	d00171	0.7307	clear	out	0.116			
+5H7C_1	5H7C	404	2017-06-28	Immunoglobulin G-binding protein A, DHR14	d00249	0.99	out_of_domain	out	0.042			
+5XG5_1	5XG5	145	2017-07-12	MITSUBA-1	d00250	0.9982	out_of_domain	in	0.606			
+5MFD_1	5MFD	328	2017-07-19	YIIIM''6AII	d00351	0.7904	clear	out	0.277			
+5KKG_1	5KKG	472	2017-07-26	ancMT E72A	d00252	0.8795	clear	out	0.0			
+5LE2_1	5LE2	491	2017-08-02	DDD_D12_15_D12_15_D12	d00261	0.9696	unsure	out	0.235			
+5LE3_1	5LE3	317	2017-08-02	DD_D12_09_D12	d00256	0.9465	clear	out	0.299			
+5LE4_1	5LE4	326	2017-08-02	DD_D12_11_D12	d00256	0.9437	clear	out	0.285			
+5LE6_1	5LE6	324	2017-08-02	DD_D12_09_D12	d00256	0.9526	unsure	out	0.292			
+5LE7_1	5LE7	328	2017-08-02	DD_D12_13_D12	d00256	0.9569	unsure	out	0.289			
+5LE8_1	5LE8	330	2017-08-02	DD_D12_15_D12	d00256	0.9553	unsure	out	0.287			
+5LE9_1	5LE9	324	2017-08-02	DD_Off7_09_3G124	d00256	0.9444	clear	near	0.312			
+5LEA_1	5LEA	327	2017-08-02	DD_Off7_12_3G124	d00256	0.9376	clear	near	0.313			
+5LEB_1	5LEB	473	2017-08-02	DDD_D12_06_D12_06_D12	d00261	0.9735	unsure	out	0.255			
+5LEC_1	5LEC	485	2017-08-02	DDD_D12_12_D12_12_D12	d00261	0.9649	unsure	out	0.233			
+5LW2_1	5LW2	169	2017-09-06	DARPin_5m3_D12	d00016	0.8995	clear	near	0.355			
+5MFB_1	5MFB	243	2017-09-13	YIII(Dq)4CqI	d00054	0.7832	clear	out	0.0			
+5MFI_1	5MFI	243	2017-09-13	YIII(Dq.V2)4CqI	d00054	0.7299	clear	out	0.256			
+5MFL_1	5MFL	350	2017-09-13	(KR)5_GS10_YIIIM6AII	d00351	0.8028	clear	out	0.272			
+5MFM_1	5MFM	348	2017-09-13	YIIIM6AII_GS11_(KR)5	d00351	0.7975	clear	out	0.273			
+5MFO_1	5MFO	202	2017-09-13	YIIIM3AIII	d00054	0.7571	clear	near	0.322			
+5VLI_3	5VLI	40	2017-09-27	Computationally designed peptide HB1.6928.2.3	d00269	0.7539	clear	out	0.0			
+5V2O_1	5V2O	60	2017-10-04	TP2	d00270	0.9985	out_of_domain	out	0.0			
+5WOD_1	5WOD	38	2017-10-04	38-mer peptide	d00271	0.9987	out_of_domain	out	0.0			
+5LW1_1	5LW1	326	2017-12-13	DD_232_11_D12	d00256	0.9355	clear	out	0.282			
+6F5E_1	6F5E	325	2017-12-13	DD_D12_10_47	d00256	0.9382	clear	out	0.275			
+5VNV_1	5VNV	120	2018-02-21	Nb.b201	d00274	0.6077	clear	in	0.61			
+6B85_1	6B85	223	2018-03-14	TMHC4_R	d00275	0.9627	unsure	out	0.151			
+6B87_1	6B87	111	2018-03-14	TMHC2_E	d00276	0.9099	clear	out	0.0			
+6C9K_1	6C9K	319	2018-03-21	DARP14 - Subunit A with DARPin	d00690	0.8724	clear	out	0.193			
+6F0Q_1	6F0Q	256	2018-03-21	Pizza6-AYW	d00278	0.9608	out_of_domain	out	0.0			
+6F0S_1	6F0S	256	2018-03-21	Pizza6-SYW	d00278	0.9561	out_of_domain	out	0.0			
+6F0T_1	6F0T	256	2018-03-21	Pizza6-SFW	d00278	0.9439	out_of_domain	out	0.0			
+5VJS_1	5VJS	196	2018-04-25	Reaction Center Maquette	d00282	0.9618	unsure	out	0.0			
+5VJU_1	5VJU	196	2018-04-25	Reaction Center Maquette Leu71His variant	d00282	0.9628	unsure	out	0.0			
+5ORM_1	5ORM	350	2018-06-20	cPPR-Telo1	d00284	0.8382	out_of_domain	out	0.255			
+5ORQ_1	5ORQ	364	2018-06-20	cPPR-Telo1	d00284	0.8391	out_of_domain	out	0.263			
+5W9F_1	5W9F	41	2018-07-11	De novo mini protein gHEEE_02	d00285	0.9977	flag	out	0.0			
+5OOS_1	5OOS	168	2018-08-29	DARPin YTRL-2	d00016	0.9266	clear	near	0.363			
+5OOU_1	5OOU	168	2018-08-29	DARPin YTRL-1	d00016	0.8958	clear	near	0.357			
+5OOV_1	5OOV	168	2018-08-29	DARPin ETVD-1	d00016	0.9245	clear	near	0.373			
+5OOY_1	5OOY	168	2018-08-29	DARPin VHAH-1	d00016	0.8745	clear	near	0.369			
+5OP1_1	5OP1	168	2018-08-29	DARPin A4	d00016	0.9198	clear	near	0.363			
+5OP3_1	5OP3	168	2018-08-29	DARPin NDNH-1	d00016	0.9282	clear	near	0.363			
+6EE5_1	6EE5	379	2018-08-29	Conserpin-AATRCL	d00292	0.9376	out_of_domain	near	0.449	Q06B74	0.394	Hemostasis impairing toxin
+6FES_1	6FES	367	2018-09-05	D12_BRIC2, a synthetic protein,D12_BRIC2, a synthetic protein	d00293	0.966	unsure	out	0.155			
+6FF6_1	6FF6	249	2018-09-05	BRIC1	d00294	0.9187	clear	out	0.0			
+6CZG_1	6CZG	115	2018-09-19	b11L5F_LGL	d00298	0.8856	clear	out	0.0			
+6CZH_1	6CZH	112	2018-09-19	mFAP0	d00298	0.8266	clear	out	0.0			
+6CZI_1	6CZI	112	2018-09-19	mFAP1	d00298	0.7311	clear	out	0.0			
+6CZJ_1	6CZJ	109	2018-09-19	b10	d00298	0.7065	clear	out	0.0			
+6D0T_1	6D0T	120	2018-09-19	BB1	d00298	0.7618	clear	out	0.0			
+6DS9_1	6DS9	93	2018-10-03	de novo designed three helix bundle GRa3D	d00300	0.9373	clear	out	0.0			
+6FP7_2	6FP7	164	2018-10-03	DARPin1238_E11	d00016	0.9508	unsure	near	0.384			
+6FP8_2	6FP8	182	2018-10-03	DARPin1238_E11	d00016	0.9055	clear	near	0.354			
+6FPA_1	6FPA	164	2018-10-03	DARPin 1238_G01	d00016	0.9366	clear	near	0.369			
+6E5C_1	6E5C	78	2018-11-07	De novo beta protein	d00304	0.4009	clear	out	0.0			
+6C2U_1	6C2U	115	2018-11-21	phosphate-loop protein	d00068	0.6046	clear	out	0.0			
+6G6M_1	6G6M	325	2018-11-28	Tako8	d00415	0.9246	out_of_domain	near	0.331			
+6G6O_1	6G6O	324	2018-11-28	Ika8	d00415	0.9564	out_of_domain	out	0.278			
+6G6Q_1	6G6Q	164	2018-11-28	Ika4	d00308	0.9227	out_of_domain	near	0.3			
+5YXI_1	5YXI	79	2018-12-05	Designed protein dRafX6	d00309	0.6563	clear	out	0.0			
+5OD1_1	5OD1	97	2018-12-12	MID1sc10	d00439	0.8711	clear	out	0.0			
+5OD9_1	5OD9	97	2018-12-12	MID1sc9	d00439	0.8863	clear	out	0.0			
+6DKM_1	6DKM	79	2018-12-19	DHD131_A	d00312	0.6959	clear	out	0.0			
+6DKM_2	6DKM	79	2018-12-19	DHD131_B	d00313	0.7107	clear	out	0.0			
+6DLM_1	6DLM	75	2018-12-19	DHD127_A	d00314	0.5619	clear	out	0.0			
+6DLM_2	6DLM	76	2018-12-19	DHD127_B	d00314	0.5512	clear	out	0.0			
+6DM9_1	6DM9	78	2018-12-19	DHD15_extended_A	d00316	0.4788	clear	out	0.0			
+6DM9_2	6DM9	78	2018-12-19	DHD15_extended_B	d00317	0.8465	clear	out	0.0			
+6DMP_1	6DMP	77	2018-12-19	Designed orthogonal protein DHD13_XAAA_A	d00318	0.5004	clear	out	0.0			
+6DMP_2	6DMP	82	2018-12-19	Designed orthogonal protein DHD13_XAAA_B	d00319	0.6127	clear	out	0.0			
+6DLC_1	6DLC	115	2018-12-26	Designed protein DHD1:234_A	d00320	0.9182	clear	out	0.0			
+6DLC_2	6DLC	36	2018-12-26	Designed protein DHD1:234_B	d00321	0.8018	clear	out	0.0			
+6JCC_1	6JCC	97	2019-03-13	Computational designed protein based on evolution	d00322	0.4916	clear	out	0.0			
+6EGL_1	6EGL	36	2019-04-03	Apo-(GRAND CoilSerL12(DLE)L16C)3	d00323	0.9849	unsure	out	0.0			
+6MSQ_1	6MSQ	76	2019-05-08	pRO-2.3	d00325	0.6176	clear	out	0.0			
+6MSR_1	6MSR	76	2019-05-08	pRO-2.5	d00325	0.6882	clear	out	0.0			
+6EGC_1	6EGC	156	2019-05-29	SC_2L4HC2_23	d00326	0.9571	unsure	out	0.0			
+6MRR_1	6MRR	68	2019-06-12	Foldit1	d00327	0.7101	clear	out	0.0			
+6MRS_1	6MRS	77	2019-06-12	Peak6	d00328	0.8119	clear	out	0.0			
+6MSP_1	6MSP	97	2019-06-12	De novo Designed Protein Foldit3	d00329	0.4284	clear	out	0.0			
+6NUK_1	6NUK	104	2019-06-12	Ferredog-Diesel	d00330	0.5225	clear	out	0.0			
+6QB2_1	6QB2	130	2019-07-03	Monomer of SQT-1C	d00331	0.6591	clear	in	0.686			
+6REG_1	6REG	256	2019-07-31	Pizza6-S	d00278	0.9417	out_of_domain	out	0.0			
+6REJ_1	6REJ	256	2019-07-31	Pizza6-SH	d00278	0.9424	out_of_domain	out	0.0			
+6REN_1	6REN	256	2019-07-31	3fPizza6-SH	d00278	0.9436	out_of_domain	out	0.0			
+6N4N_2	6N4N	229	2019-09-11	Rosetta-designed danoprevir/NS3a complex reader 2	d00170	0.9222	clear	out	0.0			
+6I37_1	6I37	255	2019-11-20	nv1Pizza6-AYW	d00278	0.9567	out_of_domain	out	0.0			
+6I38_1	6I38	255	2019-11-20	nv2Pizza6-AYW	d00278	0.9591	out_of_domain	out	0.0			
+6I39_1	6I39	255	2019-11-20	v31Pizza6-AYW	d00278	0.9593	out_of_domain	out	0.0			
+6I3A_1	6I3A	255	2019-11-20	v22Pizza6-AYW	d00278	0.9666	out_of_domain	out	0.0			
+6I3B_1	6I3B	252	2019-11-20	cPizza6-AYW	d00278	0.9563	out_of_domain	out	0.0			
+6SA6_1	6SA6	397	2019-11-20	DARPin-Armadillo fusion A5	d00351	0.896	clear	out	0.2			
+6SA7_1	6SA7	510	2019-11-20	DARPin-Armadillo fusion C8long83	d00342	0.9147	clear	out	0.2			
+6SA8_1	6SA8	671	2019-11-20	ring-like DARPin-Armadillo fusion H83_D01	d00343	0.938	clear	out	0.168			
+6N9H_1	6N9H	80	2019-12-18	amantadine-binding protein	d00325	0.8708	clear	out	0.0			
+6NEK_1	6NEK	93	2019-12-25	Consensus PDZ domain	d00345	0.1931	clear	near	0.392			
+6KOS_1	6KOS	102	2020-01-29	SUWA (Super WA20)	d00602	0.6874	clear	out	0.0			
+6S9L_1	6S9L	286	2020-02-19	KR4KLSF Lock1	d00351	0.7587	clear	out	0.299			
+6S9M_1	6S9M	302	2020-02-19	Lock2_KRKRKAKITW	d00351	0.7481	clear	out	0.266			
+6S9N_1	6S9N	302	2020-02-19	Lock2_KRKRKAKLSF	d00351	0.7433	clear	out	0.266			
+6S9O_1	6S9O	344	2020-02-19	designed Armadillo repeat protein with internal Lock1 fused to target peptide KRKRKLKFKR	d00351	0.7984	clear	out	0.271			
+6S9P_1	6S9P	344	2020-02-19	internal Lock2 fused to target peptide KRKAKITWKR	d00351	0.7877	clear	out	0.277			
+6O35_1	6O35	102	2020-03-18	de novo designed WSHC8	d00352	0.6526	clear	out	0.0			
+6Y06_1	6Y06	138	2020-03-18	Moevan	d00246	0.5761	clear	out	0.0			
+6Y07_1	6Y07	175	2020-03-18	sohair	d00534	0.8201	clear	out	0.0			
+6SRW_1	6SRW	318	2020-04-01	Kemp Eliminase HG3.17 Q50F	d00355	0.9755	unsure	out	0.184			
+6SRY_1	6SRY	318	2020-04-01	Kemp Eliminase HG3.17 Q50S, E47N,N300D	d00355	0.9772	unsure	out	0.184			
+6SRZ_1	6SRZ	318	2020-04-01	Kemp Eliminase HG3.17 Q50H, E47N, N300D Complexed with Transition State Analog 6-Nitrobenzotriazole	d00355	0.978	unsure	out	0.184			
+6SS1_1	6SS1	317	2020-04-01	Kemp Eliminase HG3.17 Q50A, E47N,N300D Complexed with Transition State Analog 6-Nitrobenzotriazole	d00355	0.9792	unsure	out	0.184			
+6SS3_1	6SS3	318	2020-04-01	Kemp Eliminase HG3.17 Q50K, E47N, N300D	d00355	0.9781	unsure	out	0.187	O87404	0.101	Virulence
+6TU6_1	6TU6	317	2020-04-01	Kemp Eliminase HG3.17 mutant Q50M, E47N, N300D Complexed with Transition State Analog 6-Nitrobenzotriazole	d00355	0.979	unsure	out	0.184			
+6OHH_1	6OHH	129	2020-04-08	EF1p2_mFAP2b	d00298	0.8779	clear	out	0.0			
+6W3W_1	6W3W	107	2020-04-08	DENOVO NTF2	d00362	0.5443	clear	out	0.0			
+6W40_1	6W40	120	2020-04-08	DENOVO NTF2	d00363	0.6891	clear	out	0.0			
+6XWI_1	6XWI	71	2020-04-15	S0_2.126	d00364	0.7329	clear	out	0.0			
+6NX2_1	6NX2	98	2020-04-22	Design construct AAA	d00365	0.9485	clear	out	0.0			
+6NXM_1	6NXM	96	2020-04-22	Design construct XAA_GVDQ	d00365	0.9419	clear	out	0.0			
+6NYE_1	6NYE	98	2020-04-22	Design construct XAX	d00365	0.8915	clear	out	0.0			
+6NYI_1	6NYI	98	2020-04-22	Design construct XXA	d00365	0.9236	clear	out	0.0			
+6NYK_1	6NYK	98	2020-04-22	Design construct XAX_GGDQ	d00365	0.9257	clear	out	0.0			
+6NZ1_1	6NZ1	98	2020-04-22	Design construct XXA_GVDQ	d00365	0.9307	clear	out	0.0			
+6NZ3_1	6NZ3	96	2020-04-22	Design construct XAA_GGHN	d00365	0.9266	clear	out	0.0			
+6O0C_1	6O0C	96	2020-04-22	Design construct XAA_GVDQ mutant M4L	d00365	0.9475	clear	out	0.0			
+6O0I_1	6O0I	98	2020-04-22	Design construct XAA	d00365	0.9226	clear	out	0.0			
+6WI5_1	6WI5	90	2020-04-22	De novo designed protein Foldit4	d00374	0.6357	clear	out	0.0			
+6TJB_1	6TJB	84	2020-05-06	Cake2	d00375	0.9265	clear	out	0.287			
+6TJC_1	6TJC	124	2020-05-06	Cake3	d00376	0.9211	out_of_domain	out	0.224			
+6TJD_1	6TJD	164	2020-05-06	Cake4	d00378	0.9117	out_of_domain	out	0.169			
+6TJE_1	6TJE	204	2020-05-06	Cake5	d00378	0.909	out_of_domain	out	0.136			
+6TJF_1	6TJF	244	2020-05-06	Cake6	d00378	0.9119	out_of_domain	out	0.114			
+6TJG_1	6TJG	324	2020-05-06	Cake8	d00380	0.9282	out_of_domain	out	0.19			
+6TJH_1	6TJH	364	2020-05-06	Cake9	d00380	0.9377	out_of_domain	out	0.169			
+6TJI_1	6TJI	372	2020-05-06	Cake10	d00380	0.9375	out_of_domain	out	0.165			
+6VFK_1	6VFK	288	2020-07-22	T33_dn10B	d00383	0.8551	clear	out	0.0			
+6VFK_2	6VFK	789	2020-07-22	BG505-SOSIP-T33_dn10A	d00384	0.9967	flag	out	0.047			
+6VFL_1	6VFL	507	2020-07-22	BG505-SOSIPv5.2(7S) - gp120	d00395	0.9865	unsure	out	0.045			
+6VFL_2	6VFL	153	2020-07-22	BG505-SOSIPv5.2(7S) - gp41	d00386	0.9517	unsure	out	0.0			
+6VEH_1	6VEH	196	2020-08-05	HEAT repeat domain-containing protein	d00387	0.7861	clear	out	0.0			
+6XEH_1	6XEH	125	2020-08-05	DE NOVO DESIGNED OR386	d00068	0.8316	clear	out	0.0			
+6V8E_1	6V8E	119	2020-08-12	Designed protein	d00647	0.9662	unsure	out	0.28			
+6VFH_1	6VFH	121	2020-08-12	T33_dn10A	d00647	0.9324	clear	near	0.305			
+6VFI_1	6VFI	121	2020-08-12	O43_dn18B	d00647	0.9206	clear	out	0.298			
+6VFI_2	6VFI	209	2020-08-12	O43_dn18A	d00484	0.7987	clear	out	0.0			
+6VFJ_1	6VFJ	128	2020-08-12	I53_dn5B	d00647	0.8002	clear	out	0.289			
+6VFJ_2	6VFJ	155	2020-08-12	I53_dn5A	d00394	0.399	clear	near	0.329			
+6VL5_1	6VL5	506	2020-08-12	BG505 SOSIP.v5.2(7S) - gp120	d00395	0.986	unsure	out	0.045			
+6VL5_2	6VL5	166	2020-08-12	BG505 SOSIP.v5.2(7S) - gp41	d00386	0.9563	unsure	out	0.0			
+6VL6_1	6VL6	125	2020-08-12	T33_dn2A	d00647	0.8971	clear	out	0.285			
+6VL6_2	6VL6	128	2020-08-12	T33_dn2B	d00647	0.6949	clear	out	0.265			
+6U1S_1	6U1S	310	2020-08-19	de novo designed 16-helix transmembrane nanopore, TMHC8_R	d00399	0.9727	unsure	out	0.0			
+6VG7_1	6VG7	124	2020-08-19	De novo designed protein RO2_25	d00401	0.719	clear	out	0.0			
+6VGA_1	6VGA	125	2020-08-19	De novo designed protein RO2_1	d00401	0.6217	clear	out	0.0			
+6VGB_1	6VGB	121	2020-08-19	De novo designed protein RO2_20	d00401	0.6625	clear	out	0.0			
+6W90_1	6W90	131	2020-08-19	NTF2 fold protein loop-helix-loop design NT-9	d00230	0.8412	clear	out	0.0			
+6W6X_1	6W6X	126	2020-08-26	De novo designed ABLE protein	d00404	0.8542	clear	out	0.0			
+6X8N_1	6X8N	126	2020-08-26	De novo designed ABLE protein	d00404	0.8457	clear	out	0.0			
+7JH5_1	7JH5	291	2020-09-02	Co-LOCKR: de novo designed protein switch	d00406	0.7169	clear	out	0.0			
+6YWC_3	6YWC	72	2020-10-07	De novo design 4E1H_95	d00407	0.5477	clear	out	0.0			
+6YWD_3	6YWD	91	2020-10-07	De novo designed protein 4H_01	d00408	0.8386	clear	out	0.0			
+6WVS_1	6WVS	193	2020-11-25	DeNovoTIM15 hyperstable de novo TIM barrel	d00873	0.8568	out_of_domain	out	0.0			
+6WXO_1	6WXO	191	2020-11-25	TFD-HE	d00873	0.8919	clear	out	0.0			
+6WXP_1	6WXP	172	2020-11-25	TFD-EE	d00873	0.9657	unsure	out	0.0			
+6ZV9_1	6ZV9	172	2020-11-25	TFD-EE	d00873	0.9624	unsure	out	0.0			
+6V67_1	6V67	43	2020-12-09	PD-1 Binding Miniprotein GR918.2	d00413	0.9605	unsure	out	0.0			
+7JH6_1	7JH6	174	2020-12-09	Two-domain di-Zn(II) and porphyrin-binding protein	d00414	0.8875	clear	out	0.0			
+6Y7O_1	6Y7O	324	2020-12-16	Tako8	d00415	0.9294	out_of_domain	near	0.332			
+6XNS_1	6XNS	340	2020-12-23	C3_crown-05	d00416	0.8996	clear	out	0.0			
+6XSS_1	6XSS	260	2020-12-23	C4_nat_HFuse-7900	d00417	0.9599	unsure	out	0.0			
+6XT4_1	6XT4	271	2020-12-23	1BH_69	d00547	0.9288	clear	out	0.0			
+7CBC_1	7CBC	319	2020-12-23	De novo designed switch protein caging a hemagglutinin binder (sCageHA267_1S)	d00406	0.7587	clear	out	0.0			
+7AWY_1	7AWY	358	2021-01-13	Scone-R	d00380	0.9873	out_of_domain	out	0.18			
+7AWZ_1	7AWZ	358	2021-01-13	Scone-E	d00380	0.9916	out_of_domain	out	0.157			
+6X1K_1	6X1K	124	2021-02-17	De novo designed transmembrane beta-barrel TMB2.3	d00423	0.8681	clear	out	0.0			
+6X9Z_1	6X9Z	124	2021-02-17	Transmembrane beta-barrels	d00423	0.8818	clear	out	0.0			
+7A8S_1	7A8S	199	2021-03-24	sTIM11_h3	d00479	0.9671	unsure	out	0.0			
+7BPL_1	7BPL	110	2021-03-24	NF1	d00425	0.7495	clear	out	0.0			
+7BPM_1	7BPM	76	2021-03-24	NF2	d00426	0.3602	clear	out	0.0			
+7BPN_1	7BPN	124	2021-03-24	NF7	d00427	0.4832	clear	out	0.0			
+7BPP_1	7BPP	109	2021-03-24	NF5	d00428	0.6271	clear	out	0.0			
+7BQB_1	7BQB	106	2021-03-24	NF6	d00429	0.3503	clear	out	0.0			
+7BQC_1	7BQC	125	2021-03-24	NF4	d00430	0.7951	clear	out	0.0			
+7BQD_1	7BQD	88	2021-03-24	NF8	d00431	0.673	clear	out	0.0			
+7BQE_1	7BQE	110	2021-03-24	NF3	d00432	0.5725	clear	out	0.0			
+6Z35_1	6Z35	109	2021-04-07	Maquette 2-1ip	d00433	0.8608	clear	out	0.0			
+7BQM_1	7BQM	99	2021-04-07	Chantal	d00453	0.6268	clear	out	0.0			
+7BQN_1	7BQN	121	2021-04-07	Rei	d00435	0.8989	clear	out	0.0			
+7BQQ_1	7BQQ	130	2021-04-07	Gogy	d00436	0.9046	clear	out	0.0			
+7BQR_1	7BQR	137	2021-04-07	Mussoc	d00437	0.7848	clear	out	0.0			
+7BQS_1	7BQS	122	2021-04-07	Nomur	d00438	0.638	clear	out	0.0			
+7BWW_1	7BWW	97	2021-04-21	metallo-Diels-Alderase DA7 W16S	d00439	0.9053	clear	out	0.0			
+6WRV_2	6WRV	94	2021-04-28	Computationally designed protein 3DS18	d00440	0.7612	clear	out	0.0			
+6WRW_2	6WRW	88	2021-04-28	Computationally designed protein 2DS25.5	d00442	0.6049	clear	out	0.0			
+6WRX_2	6WRX	88	2021-04-28	Computationally designed protein 2DS25.1	d00442	0.6005	clear	out	0.0			
+6YPI_1	6YPI	97	2021-04-28	DA7 W16G,K58Q,L77R,T78R	d00439	0.8843	clear	out	0.0			
+6ZL1_2	6ZL1	143	2021-04-28	CMPX-383B	d00444	0.9196	clear	out	0.0			
+7KBQ_1	7KBQ	135	2021-05-19	DE NOVO DESIGNED OR689	d00445	0.691	clear	out	0.0			
+6XH5_1	6XH5	359	2021-06-02	helical fusion design	d00446	0.5384	clear	out	0.0			
+6XI6_1	6XI6	272	2021-06-02	helical fusion design	d00447	0.9402	clear	out	0.0			
+6XR1_1	6XR1	514	2021-07-14	dTor_9x57R	d00662	0.924	out_of_domain	out	0.0			
+6XR2_1	6XR2	172	2021-07-14	dTor_3x57R	d00557	0.9245	out_of_domain	out	0.0			
+6YQX_1	6YQX	194	2021-07-21	de novo designed TIM barrel DeNovoTIM13	d00873	0.9324	out_of_domain	out	0.0			
+6YQY_1	6YQY	194	2021-07-21	de novo designed TIM barrel sTIM11noCys	d00479	0.9801	out_of_domain	out	0.205			
+6Z2I_1	6Z2I	194	2021-07-21	de novo designed TIM barrel DeNovoTIM6	d00479	0.9688	out_of_domain	out	0.0			
+7DNS_1	7DNS	97	2021-07-28	de novo designed protein	d00453	0.8598	clear	out	0.0			
+7EQ9_1	7EQ9	153	2021-09-15	TIP60	d00454	0.7208	clear	out	0.0			
+7BID_1	7BID	291	2021-09-22	v31WRAP-T	d00455	0.9571	out_of_domain	near	0.335			
+7BIE_1	7BIE	329	2021-09-22	nvWRAP-T	d00455	0.9559	out_of_domain	near	0.309			
+7BIF_1	7BIF	288	2021-09-22	v22WRAP-T	d00455	0.9616	out_of_domain	near	0.34			
+7BIG_1	7BIG	288	2021-09-22	v13WRAP-T	d00455	0.9558	out_of_domain	near	0.353			
+7AH0_1	7AH0	112	2021-10-06	4D2	d00877	0.8826	clear	out	0.0			
+7NY0_1	7NY0	121	2021-10-06	Boskar4	d00460	0.9286	clear	near	0.442			
+6WMK_1	6WMK	69	2021-11-10	Beta sheet heterodimer LHD29 - Chain A	d00462	0.6248	clear	out	0.0			
+6WMK_2	6WMK	69	2021-11-10	Beta sheet heterodimer LHD29 - Chain B	d00462	0.6555	clear	out	0.0			
+7B4T_2	7B4T	164	2021-11-24	Broadly neutralizing DARPin bnD.1	d00016	0.9558	unsure	near	0.378			
+7B4U_1	7B4U	132	2021-11-24	Broadly neutralizing DARPin bnD.2	d00016	0.9449	clear	near	0.406			
+7B4W_1	7B4W	161	2021-11-24	Broadly neutralizing DARPin bnD.3	d00016	0.9193	clear	near	0.378			
+7F1H_1	7F1H	201	2021-11-24	Engineered Retroaldolase	d00466	0.9864	unsure	near	0.388			
+7DKK_1	7DKK	89	2021-12-08	De novo design protein XM2H	d00467	0.5743	clear	out	0.0			
+7DKO_1	7DKO	92	2021-12-08	de novo designed protein AM2M	d00467	0.7613	clear	out	0.0			
+7DMF_1	7DMF	189	2021-12-08	Designed protein EXTD-3	d00469	0.6799	clear	near	0.46			
+7DNF_1	7DNF	169	2021-12-15	DARPin 63_B7	d00016	0.9006	clear	near	0.355			
+7KUW_1	7KUW	62	2021-12-15	Sequence-Based Designed Protein nmt_0994_guided_02	d00471	0.8836	clear	out	0.0			
+7M5T_1	7M5T	100	2021-12-15	De novo designed protein 0515	d00472	0.6776	clear	out	0.0			
+7OSU_1	7OSU	194	2021-12-15	sTIM11noCys-SB	d00479	0.9661	unsure	out	0.205			
+7OSV_1	7OSV	194	2021-12-15	DeNovoTIM6-SB	d00479	0.9374	out_of_domain	out	0.0			
+7P12_1	7P12	193	2021-12-15	DeNovoTIM13-SB	d00873	0.8998	out_of_domain	out	0.255			
+7DNE_1	7DNE	157	2021-12-22	DARPin 5m3_D12	d00016	0.9284	clear	near	0.382			
+7K3H_1	7K3H	121	2021-12-22	Network hallucinated protein 0217	d00835	0.6291	clear	out	0.0			
+7M0Q_1	7M0Q	121	2021-12-29	Network hallucinated protein 0738_mod	d00478	0.5669	clear	out	0.0			
+7MCC_1	7MCC	190	2022-01-19	AI-designed TIM-barrel F2C	d00479	0.9462	out_of_domain	out	0.0			
+7MCD_1	7MCD	184	2022-01-19	AI-designed TIM-barrel F15C	d00479	0.9841	out_of_domain	out	0.0			
+7MWQ_1	7MWQ	208	2022-01-19	LHD29A53	d00481	0.959	unsure	out	0.0			
+7MWQ_2	7MWQ	208	2022-01-19	LHD29B53	d00481	0.9422	clear	out	0.0			
+7MWR_1	7MWR	204	2022-01-19	LHD101A54	d00483	0.8837	clear	out	0.0			
+7MWR_2	7MWR	249	2022-01-19	LHD101B4	d00484	0.8123	clear	out	0.0			
+7T03_1	7T03	104	2022-03-02	Cold unfolding four helix bundle	d00485	0.8051	clear	out	0.0			
+7LZ3_1	7LZ3	362	2022-03-16	Cyclic GMP-AMP synthase	d00486	0.6889	clear	out	0.231			
+7SMJ_1	7SMJ	196	2022-03-16	AI-designed TIM-barrel F2N	d00479	0.9412	out_of_domain	out	0.0			
+7N1K_1	7N1K	64	2022-04-06	Binder	d00488	0.7182	clear	out	0.0			
+7N3T_2	7N3T	81	2022-04-20	Designed TrkA-binding miniprotein	d00489	0.5212	clear	out	0.0			
+7S5B_1	7S5B	55	2022-05-11	Miniprotein Binder	d00490	0.4635	clear	out	0.0			
+7RKC_1	7RKC	233	2022-05-18	D_3_633	d00176	0.9075	clear	out	0.0			
+7ZYU_2	7ZYU	162	2022-06-01	Designed Ankyrin repeat protein F10	d00016	0.9182	clear	near	0.357	A0A2H5DV25	0.21	Virulence
+7VQL_1	7VQL	115	2022-06-08	de novo designed protein	d00494	0.391	clear	near	0.369			
+7VQV_1	7VQV	115	2022-06-08	de novo designed protein	d00494	0.4211	clear	near	0.36			
+7VQW_1	7VQW	116	2022-06-08	de novo designed protein	d00494	0.4614	clear	near	0.306			
+7VTY_1	7VTY	90	2022-06-08	de novo designed protein	d00496	0.7502	clear	out	0.0			
+7VU4_1	7VU4	121	2022-06-08	de novo design protein	d00494	0.4455	clear	out	0.294			
+7SQ3_1	7SQ3	153	2022-06-29	Designed trefoil knot protein, variant 1	d00521	0.9942	out_of_domain	out	0.0			
+7SQ4_1	7SQ4	153	2022-06-29	Designed trefoil knot protein, variant 2	d00521	0.9941	out_of_domain	out	0.0			
+7TJL_1	7TJL	93	2022-06-29	De novo designed protein, SEWN0.1	d00500	0.6313	clear	out	0.0			
+7LDF_1	7LDF	71	2022-07-13	Minimal thioredoxin fold protein, ems_thioM_802	d00501	0.4105	clear	out	0.0			
+7XGE_1	7XGE	169	2022-07-20	BCL-xL and MCL-1 dual binder 2	d00502	0.9539	unsure	out	0.0			
+7XGF_1	7XGF	164	2022-07-20	BCL-xL and MCL-1 dual inhibitor 2	d00502	0.9547	unsure	out	0.0			
+7XGG_2	7XGG	164	2022-07-20	BCL-xL and MCL-1 dual inhibitor	d00502	0.9723	unsure	out	0.0			
+7RMX_1	7RMX	229	2022-08-03	Tunable symmetric protein, D_3_212	d00505	0.7132	clear	out	0.0			
+7RMY_1	7RMY	272	2022-08-03	De Novo designed tunable homodimer, D_3-337	d00506	0.8692	clear	out	0.0			
+7LMV_1	7LMV	70	2022-08-10	Integrin inhibitor	d00507	0.8041	clear	out	0.0			
+7LMX_1	7LMX	75	2022-08-10	Integrin inhibitor	d00507	0.8882	clear	out	0.0			
+8DT0_1	8DT0	140	2022-08-10	Scaffolding protein functional sites	d00509	0.5367	clear	out	0.0			
+8CYK_1	8CYK	135	2022-09-28	HALC1_878	d00510	0.8615	clear	out	0.0			
+8D03_1	8D03	70	2022-09-28	HALC2_068	d00511	0.5496	clear	out	0.0			
+8D04_1	8D04	70	2022-09-28	HALC2_062	d00512	0.563	clear	out	0.0			
+8D05_1	8D05	70	2022-09-28	HALC2_065	d00513	0.39	clear	out	0.0			
+8D06_1	8D06	70	2022-09-28	HALC3_104	d00514	0.7722	clear	out	0.0			
+8D07_1	8D07	70	2022-09-28	HALC3_109	d00515	0.6969	clear	out	0.0			
+8D08_1	8D08	70	2022-09-28	HALC4_135	d00516	0.9088	clear	out	0.0			
+8D09_1	8D09	70	2022-09-28	HALC4_136	d00517	0.7285	clear	out	0.0			
+8A3K_1	8A3K	135	2022-10-05	sc-apCC-4	d00906	0.8964	clear	out	0.0			
+7SKN_1	7SKN	73	2022-10-12	De novo synthetic protein DIG8-CC	d00519	0.7387	clear	out	0.0			
+7SKP_1	7SKP	83	2022-10-12	De novo synthetic protein DIG14	d00519	0.4927	clear	out	0.0			
+7SQ5_1	7SQ5	153	2022-11-09	Designed trefoil knot protein, variant 3	d00521	0.9944	out_of_domain	out	0.0			
+7Q3J_1	7Q3J	114	2022-11-16	MM9	d00522	0.1763	clear	out	0.28			
+7Q3K_1	7Q3K	112	2022-11-16	eMM9	d00522	0.2004	clear	near	0.301			
+7UPO_1	7UPO	75	2022-12-14	DHT03 protein A	d00524	0.9684	unsure	out	0.0			
+7UPO_2	7UPO	78	2022-12-14	DHT03 protein B	d00531	0.908	clear	out	0.0			
+7UPO_3	7UPO	77	2022-12-14	DHT03 protein C	d00529	0.7477	clear	out	0.0			
+7UPP_1	7UPP	316	2022-12-14	DHT03 protein A	d00528	0.9727	unsure	out	0.0			
+7UPP_2	7UPP	312	2022-12-14	DHT03 protein B	d00528	0.9708	unsure	out	0.0			
+7UPP_3	7UPP	77	2022-12-14	DHT03 protein C	d00529	0.7445	clear	out	0.0			
+7UPQ_1	7UPQ	202	2022-12-14	DHT03 protein A	d00530	0.9742	unsure	out	0.0			
+7UPQ_2	7UPQ	77	2022-12-14	DHT03 protein B	d00531	0.9638	unsure	out	0.0			
+7XM1_1	7XM1	153	2023-01-04	TIP60 K67E mutant	d00454	0.7379	clear	out	0.0			
+7UEK_1	7UEK	242	2023-01-18	OT3	d00533	0.9929	out_of_domain	out	0.0			
+8HDU_1	8HDU	203	2023-01-18	De novo design cavitated protein	d00534	0.9166	clear	out	0.0			
+8HDV_1	8HDV	183	2023-01-18	De novo design cavitated protein	d00534	0.8926	clear	out	0.0			
+8E55_1	8E55	202	2023-01-25	SG135	d00536	0.7089	clear	out	0.0			
+7UDJ_2	7UDJ	192	2023-03-22	De novo designed helical repeat protein RPB_PEW3_R4	d00537	0.9418	clear	out	0.0			
+7UDK_1	7UDK	172	2023-03-22	Designed helical repeat protein (DHR) RPB_LRP2_R4	d00538	0.9761	out_of_domain	out	0.0			
+7UDL_1	7UDL	282	2023-03-22	Designed helical repeat protein (DHR) RPB_PLP1_R6	d00539	0.9583	unsure	out	0.0			
+7UDM_1	7UDM	283	2023-03-22	Designed helical repeat protein (DHR) RPB_PLP1_R6	d00539	0.9632	unsure	out	0.0			
+7UR7_1	7UR7	70	2023-03-22	17_bp_sh3	d00543	0.3594	clear	out	0.0			
+7UR8_1	7UR8	72	2023-03-22	170_h_ob	d00542	0.2728	clear	out	0.0			
+7UWY_1	7UWY	61	2023-03-22	De novo designed small beta-barrel protein 29_bp_sh3	d00543	0.614	clear	out	0.0			
+7UWZ_1	7UWZ	62	2023-03-22	De novo designed small beta-barrel protein 33_bp_sh3	d00544	0.7258	clear	out	0.0			
+8FBI_1	8FBI	301	2023-03-22	KWOCA_39	d00547	0.9759	unsure	out	0.0			
+8FBJ_1	8FBJ	329	2023-03-22	KWOCA_60	d00546	0.9825	unsure	out	0.0			
+8FBK_1	8FBK	253	2023-03-22	KWOCA_65	d00547	0.8819	clear	out	0.0			
+8FBN_1	8FBN	226	2023-03-22	KWOCA_73	d00547	0.9061	clear	out	0.0			
+8FBO_1	8FBO	276	2023-03-22	KWOCA_102	d00547	0.8988	clear	out	0.0			
+7UE2_1	7UE2	304	2023-03-29	RPB_PLP3_R6	d00550	0.8735	clear	out	0.0			
+7Z7C_1	7Z7C	162	2023-03-29	Broadly neutralizing DARPin bnD.8	d00016	0.9297	clear	near	0.37			
+8DZ8_1	8DZ8	101	2023-03-29	neoleukin-4	d00552	0.7914	clear	out	0.0			
+8E0L_1	8E0L	165	2023-04-12	BGL06	d00557	0.8807	clear	out	0.0			
+8E0M_1	8E0M	173	2023-04-12	BGL15	d00557	0.6537	clear	out	0.0			
+8E0N_1	8E0N	174	2023-04-12	BGL18	d00557	0.8308	clear	out	0.0			
+8E0O_1	8E0O	141	2023-04-12	hetBGL03-15-18a	d00556	0.546	clear	out	0.0			
+8E0O_2	8E0O	206	2023-04-12	hetBGL03-15-18b	d00557	0.7428	clear	out	0.0			
+8E0O_3	8E0O	163	2023-04-12	hetBGL03-15-18c	d00556	0.7513	clear	out	0.0			
+8E12_1	8E12	167	2023-04-12	BGL14	d00556	0.504	clear	out	0.0			
+7UNH_1	7UNH	246	2023-04-19	SP2 designed chlorophyll dimer protein	d00560	0.9071	clear	out	0.0			
+7UNI_1	7UNI	250	2023-04-19	SP2-ZnPPaM designed chlorophyll dimer protein	d00560	0.9089	clear	out	0.0			
+7UNJ_1	7UNJ	223	2023-04-19	SP1-ZnPPaM designed chlorophyll dimer protein	d00170	0.9611	unsure	out	0.0			
+8I8Y_1	8I8Y	70	2023-04-19	Engineered protein	d00563	0.5262	clear	out	0.0			
+8I8Y_2	8I8Y	71	2023-04-19	Engineered protein	d00563	0.5526	clear	out	0.0			
+8F4X_1	8F4X	67	2023-05-10	RC_I_1-H11	d00567	0.4578	clear	out	0.0			
+8F53_1	8F53	54	2023-05-10	RC_I_2	d00566	0.5966	clear	out	0.0			
+8F54_1	8F54	67	2023-05-10	RC_I_1	d00567	0.61	clear	out	0.0			
+8FWD_1	8FWD	242	2023-05-10	O43-rpxdoc-EK1_A	d00568	0.8394	clear	out	0.132			
+8FWD_2	8FWD	139	2023-05-10	O43-rpxdoc-EK1_B	d00618	0.946	clear	out	0.242			
+8SK7_3	8SK7	65	2023-06-14	HA_20 minibinder (RFdiffusion-designed)	d00570	0.5647	clear	out	0.0			
+8FLX_1	8FLX	352	2023-06-28	LK031	d00752	0.913	clear	out	0.0			
+7QNL_1	7QNL	240	2023-07-05	DARPIN	d00148	0.9276	clear	near	0.308			
+7TAL_1	7TAL	196	2023-07-05	D4_deltaDARP LOV2-DARPin fusion	d00573	0.8729	clear	out	0.0			
+7TBN_1	7TBN	377	2023-07-05	D11 LOV2-DARPin fusion	d00574	0.8971	clear	out	0.195			
+7TBO_1	7TBO	344	2023-07-05	D12 LOV2-DARPin fusion	d00574	0.8527	clear	out	0.183			
+7TBQ_1	7TBQ	377	2023-07-05	D7 LOV2-DARPin fusion	d00574	0.8902	clear	out	0.198			
+7TCD_1	7TCD	444	2023-07-05	D13 LOV2-DARPin fusion	d00574	0.9096	clear	out	0.164			
+8SJF_1	8SJF	114	2023-07-05	Tet4	d00579	0.8534	clear	in	0.64			
+8SJH_1	8SJH	114	2023-07-05	Topoisomerase 1	d00579	0.7761	clear	in	0.623			
+8EK4_1	8EK4	141	2023-07-12	Ice-binding protein TIP-99a	d00580	0.9814	unsure	out	0.0			
+7YH8_1	7YH8	62	2023-07-19	L-19437	d00785	0.5364	clear	out	0.0			
+8JU8_1	8JU8	139	2023-07-26	de novo designed protein	d00582	0.7543	clear	out	0.0			
+8P4Y_1	8P4Y	201	2023-08-02	Protein origami triangle	d00583	0.9918	flag	out	0.0			
+8JKU_1	8JKU	297	2023-08-09	Ancestral imine reductase N559	d00611	0.4099	clear	out	0.137			
+8AED_1	8AED	162	2023-08-16	Broadly neutralizing DARPin bnD.9	d00016	0.9108	clear	near	0.376			
+8AH9_1	8AH9	120	2023-08-16	RAbetaB-16.1	d00586	0.8716	clear	out	0.0			
+8E1E_1	8E1E	243	2023-08-16	SG122_C3	d00587	0.8642	clear	out	0.0			
+8EOV_1	8EOV	146	2023-08-16	C2HR1_4r	d00588	0.996	flag	out	0.0			
+8EOX_1	8EOX	180	2023-08-16	C4HR1_4r	d00598	0.6147	clear	out	0.0			
+8EOZ_1	8EOZ	240	2023-08-16	C3HR3_4r	d00590	0.9112	clear	out	0.0			
+8FIH_1	8FIH	105	2023-08-16	3hb05	d00595	0.7653	clear	out	0.0			
+8FIN_1	8FIN	192	2023-08-16	cs207A	d00175	0.8001	clear	out	0.0			
+8FIQ_1	8FIQ	210	2023-08-16	cs207AB	d00175	0.8552	clear	out	0.0			
+8FIT_1	8FIT	263	2023-08-16	cs074A	d00594	0.8418	clear	out	0.0			
+8FVT_1	8FVT	100	2023-08-16	3hb12	d00595	0.4966	clear	out	0.0			
+8ERW_1	8ERW	285	2023-08-23	C2HR4_8r	d00596	0.9466	clear	out	0.0			
+8G8I_1	8G8I	475	2023-08-30	C3HR3_9r_shift4	d00597	0.8347	clear	out	0.0			
+8GA9_1	8GA9	165	2023-08-30	C4HR1_4r	d00598	0.8157	clear	out	0.0			
+8GAA_1	8GAA	208	2023-08-30	C6HR1_4r	d00599	0.7811	clear	out	0.0			
+8GAQ_1	8GAQ	161	2023-08-30	C5HR2_4r	d00600	0.6356	clear	out	0.0			
+8GL3_1	8GL3	232	2023-09-06	pRLB-519	d00601	0.8686	clear	out	0.0			
+8H7C_1	8H7C	102	2023-09-20	De novo ferric enterobactin esterase Syn-F4	d00602	0.7533	clear	out	0.0			
+8FJE_1	8FJE	145	2023-09-27	E8	d00603	0.6221	clear	out	0.0			
+8FJF_1	8FJF	134	2023-09-27	H10	d00604	0.9475	clear	out	0.0			
+8FJG_1	8FJG	109	2023-09-27	H12	d00605	0.9718	unsure	out	0.0			
+8TCF_3	8TCF	75	2023-09-27	Minibinder B8_BP_dslf	d00507	0.8948	clear	out	0.0			
+8TCG_3	8TCG	72	2023-09-27	Minibinder B6_BP_dslf	d00507	0.8633	clear	out	0.0			
+8BL6_1	8BL6	176	2023-10-04	dIG14-scdim-EF62	d00608	0.9409	clear	out	0.0			
+8J1W_1	8J1W	214	2023-10-04	near-infrared fluorescent protein	d00648	0.6823	clear	out	0.0			
+8J1X_1	8J1X	214	2023-10-04	near-infrared fluorescent protein	d00648	0.689	clear	out	0.0			
+8JYT_1	8JYT	297	2023-10-11	ancestra imine reductase	d00611	0.4055	clear	out	0.0			
+8OYS_1	8OYS	190	2023-10-18	De novo designed TIM-barrel	d00612	0.7541	clear	out	0.0			
+8OYV_1	8OYV	195	2023-10-18	De novo designed soluble Claudin	d00613	0.6947	clear	out	0.0			
+8OYW_1	8OYW	189	2023-10-18	De novo designed soluble Rhomboid protease-like protein	d00614	0.8614	clear	out	0.0			
+8OYX_1	8OYX	242	2023-10-18	De novo designed soluble GPCR-like protein	d00615	0.7961	clear	out	0.0			
+8OYY_1	8OYY	242	2023-10-18	De novo designed soluble GPCR-like protein	d00616	0.8634	clear	out	0.0			
+8ETQ_1	8ETQ	303	2023-10-25	k-cTRP5	d00617	0.9665	out_of_domain	out	0.0			
+8CUS_1	8CUS	148	2023-11-01	I432-1(NaCl) Chain A	d00618	0.9029	clear	out	0.228			
+8CUS_2	8CUS	216	2023-11-01	I432-1(NaCl) Chain B	d00619	0.6898	clear	out	0.0			
+8CUU_1	8CUU	185	2023-11-01	F4132-1-0 chain A	d00620	0.5705	clear	out	0.286			
+8CUU_2	8CUU	130	2023-11-01	F4132-1-0 chain B	d00624	0.5203	clear	out	0.0			
+8CUV_1	8CUV	185	2023-11-01	F4132-1 chain A	d00620	0.5805	clear	out	0.286			
+8CUW_1	8CUW	185	2023-11-01	F4132-1-3 Chain A	d00620	0.5689	clear	out	0.286			
+8CUX_1	8CUX	123	2023-11-01	R3-1 Chain B	d00624	0.6001	clear	out	0.0			
+8CWS_1	8CWS	466	2023-11-01	F4132-2 Chain A	d00625	0.8096	clear	out	0.0			
+8CWS_2	8CWS	69	2023-11-01	F4132-2 Chain B	d00628	0.1831	clear	out	0.0			
+8CWY_1	8CWY	451	2023-11-01	T32-15-1	d00625	0.8466	clear	out	0.0			
+8CWY_2	8CWY	74	2023-11-01	T32-15-2	d00628	0.3466	clear	out	0.0			
+8CWZ_2	8CWZ	216	2023-11-01	I432-1-X3 Chain B	d00619	0.6945	clear	out	0.0			
+8FAR_1	8FAR	145	2023-11-01	I432-1-CC	d00618	0.9074	clear	out	0.232			
+8FAR_2	8FAR	213	2023-11-01	I432-1-CC	d00619	0.6666	clear	out	0.0			
+8SZZ_1	8SZZ	76	2023-11-01	O32-ZL4 Component A	d00632	0.686	clear	out	0.0			
+8UF0_1	8UF0	101	2023-11-15	T33-ml23-redesigned-CutA-fold	d00633	0.3793	clear	near	0.326			
+8UF0_2	8UF0	205	2023-11-15	T33-ml23-redesigned-tandem-BMC-T-fold	d00678	0.5818	clear	out	0.0			
+8UMP_1	8UMP	122	2023-11-15	T33-ml35-redesigned-TPR-domain-fold	d00635	0.8696	clear	out	0.3			
+8UMP_2	8UMP	127	2023-11-15	T33-ml35-redesigned-CutA-fold	d00636	0.4574	clear	out	0.0			
+8TNM_1	8TNM	147	2023-11-22	UNC_079	d00637	0.9147	clear	out	0.0			
+8TNO_1	8TNO	282	2023-11-22	UNC_239	d00638	0.964	unsure	out	0.0			
+8F6Q_1	8F6Q	213	2023-11-29	C8-71	d00171	0.8688	clear	out	0.0			
+8F6R_1	8F6R	241	2023-11-29	De novo designed oligomeric protein C6-79	d00170	0.7829	clear	out	0.0			
+8BU0_1	8BU0	292	2023-12-13	Consensus tetratricopeptide repeat protein	d00641	0.9641	out_of_domain	out	0.287			
+8UGC_1	8UGC	393	2023-12-27	FD15	d00642	0.9436	clear	out	0.0			
+8GJG_1	8GJG	174	2024-01-10	gluc_A04_0005 Binder	d00643	0.8367	clear	out	0.0			
+8GJI_1	8GJI	174	2024-01-10	GCG binder	d00644	0.951	unsure	out	0.0			
+8T5E_1	8T5E	141	2024-01-10	Bim_fulldiff	d00645	0.7098	clear	out	0.0			
+8U5A_1	8U5A	170	2024-01-17	Designed myoglobin	d00646	0.6948	clear	near	0.388			
+8CH0_1	8CH0	141	2024-02-21	Consensus tetratricopeptide repeat protein	d00647	0.9754	out_of_domain	near	0.336			
+8Y33_1	8Y33	184	2024-02-28	near-infrared fluorescent protein	d00648	0.7149	clear	out	0.0			
+8UI2_1	8UI2	205	2024-03-06	T33-ml28-redesigned-tandem-BMC-T-fold	d00678	0.5351	clear	out	0.136			
+8UI2_2	8UI2	106	2024-03-06	T33-ml28-redesigned-CutA-fold	d00650	0.1877	clear	out	0.27			
+8UKM_1	8UKM	194	2024-03-06	T33-ml30-redesigned-tandem-BMC-T-fold	d00678	0.5767	clear	out	0.0			
+8UKM_2	8UKM	136	2024-03-06	T33-ml30-redesigned-4-OT-fold	d00652	0.2483	clear	out	0.195			
+8UN1_2	8UN1	190	2024-03-06	T33-ml23-redesigned-tandem-BMC-T-fold	d00678	0.5712	clear	out	0.0			
+8G9J_1	8G9J	223	2024-03-13	THR1	d00655	0.9225	clear	out	0.0			
+8G9K_1	8G9K	204	2024-03-13	THR2	d00655	0.9703	unsure	out	0.0			
+8GA6_1	8GA6	506	2024-03-13	THR6	d00656	0.8535	clear	out	0.0			
+8GA7_1	8GA7	518	2024-03-13	THR5	d00657	0.9092	clear	out	0.0			
+8GEL_1	8GEL	519	2024-03-13	sC4	d00658	0.7329	clear	out	0.0			
+8TL7_1	8TL7	710	2024-03-13	Computationally designed protein	d00659	0.8437	clear	out	0.0			
+8V2D_1	8V2D	309	2024-03-13	O43_129 component B	d00660	0.8844	clear	out	0.0			
+8V2D_2	8V2D	328	2024-03-13	O43_129 component A	d00661	0.9074	clear	out	0.0			
+8V3B_2	8V3B	418	2024-03-13	O43_129_+4 component B	d00662	0.9043	clear	out	0.0			
+8EJA_1	8EJA	118	2024-03-20	aBAK	d00663	0.9606	unsure	out	0.0			
+8FG6_2	8FG6	152	2024-03-20	C104.1	d00664	0.8734	clear	out	0.0			
+8VC8_1	8VC8	204	2024-03-20	HEM_3.C9	d00665	0.8162	clear	out	0.0			
+8GLT_1	8GLT	338	2024-03-27	C3-comp_O32-15, polyalanine model	d00666	0.8139	clear	out	0.0			
+8GLT_2	8GLT	253	2024-03-27	C2-chlorophyll-comp_O32-15_ctermHis, polyalanine model	d00560	0.8073	clear	out	0.0			
+8UAO_1	8UAO	240	2024-04-10	DpHF18	d00668	0.8343	clear	out	0.0			
+8UB3_1	8UB3	245	2024-04-10	DpHF7 filament	d00668	0.7112	clear	out	0.0			
+8UBG_1	8UBG	497	2024-04-10	DpHF19,Green fluorescent protein (Fragment)	d00670	0.9728	unsure	near	0.453			
+8FRE_1	8FRE	216	2024-04-17	RBL4	d00671	0.9078	clear	out	0.25			
+8FRF_1	8FRF	217	2024-04-17	RBL7_C2_3	d00671	0.7807	clear	out	0.216			
+8SHM_1	8SHM	61	2024-04-17	Mini-protein EHEE_rd2_0005	d00673	0.1629	clear	out	0.0			
+8T6C_1	8T6C	119	2024-04-24	T33-18.2 : B	d00674	0.405	clear	out	0.0			
+8T6C_2	8T6C	110	2024-04-24	T33-18.2 : A	d00675	0.2505	clear	near	0.306			
+8T6E_1	8T6E	157	2024-04-24	T33-28.3: A	d00676	0.9415	clear	out	0.0			
+8T6E_2	8T6E	121	2024-04-24	T33-28.3: B	d00677	0.5361	clear	out	0.257			
+8T6N_1	8T6N	184	2024-04-24	T33-27.1 : B	d00678	0.6842	clear	out	0.182			
+8T6N_2	8T6N	160	2024-04-24	T33-27.1 : A	d00679	0.745	clear	out	0.0			
+8TN1_1	8TN1	147	2024-04-24	De novo designed 4 helix bundles	d00680	0.8551	clear	out	0.0			
+8EVM_1	8EVM	241	2024-05-15	Chlorophyll dimer protein designs, Special Pair 3 (SP3x)	d00180	0.9048	clear	out	0.0			
+8V9O_1	8V9O	178	2024-05-15	Tetrahedral Nanocage Cage, Non-Fusion Component	d00682	0.553	clear	near	0.318			
+8V9O_2	8V9O	322	2024-05-15	Tetrahedral Nanocage Cage Component Fused to Anti-BARD1 Darpin	d00690	0.963	unsure	out	0.278			
+8BL5_1	8BL5	148	2024-05-22	Sam0.2	d00685	0.5295	clear	out	0.0			
+8BL9_1	8BL9	148	2024-05-22	Sam0.7	d00685	0.5386	clear	out	0.0			
+8R8N_1	8R8N	251	2024-05-22	HalluTIM2-2	d00927	0.9798	unsure	out	0.0			
+8R8O_1	8R8O	275	2024-05-22	HalluTIM3-1	d00927	0.9097	clear	out	0.0			
+8VDZ_1	8VDZ	141	2024-06-05	Subunit A	d00688	0.6325	clear	near	0.33			
+8VDZ_2	8VDZ	118	2024-06-05	Subunit B	d00689	0.3265	clear	out	0.0			
+8VE7_1	8VE7	294	2024-06-05	DARPin protein scaffold	d00690	0.9013	clear	out	0.209			
+8QAD_1	8QAD	234	2024-07-03	sc-apCC-6-LLIA	d00910	0.955	unsure	out	0.0			
+8QAE_1	8QAE	234	2024-07-03	sc-apCC-6-SLLA	d00910	0.8823	clear	out	0.0			
+8QAF_1	8QAF	87	2024-07-03	sc-apCC-8	d00693	0.8563	clear	out	0.0			
+8QAG_1	8QAG	315	2024-07-03	sc-CC-6-95	d00697	0.8779	clear	out	0.0			
+8QAH_1	8QAH	429	2024-07-03	sc-CC-8-58	d00695	0.8395	clear	out	0.0			
+8QAI_1	8QAI	372	2024-07-03	sc-CC-7-LI	d00697	0.8162	clear	out	0.0			
+8QKD_1	8QKD	284	2024-07-03	sc-CC-5-24	d00697	0.817	clear	out	0.0			
+8QZN_1	8QZN	347	2024-07-03	DARPin-Armadillo fusion protein with Tyrosin pocket and linked target peptide	d00698	0.9097	clear	out	0.195			
+8UTK_1	8UTK	56	2024-07-10	23R-B04dslf02IB	d00699	0.9264	clear	out	0.0			
+8UZL_1	8UZL	149	2024-07-17	Designed Transmembrane beta-barrel TMB10_163	d00700	0.867	clear	out	0.0			
+8VEI_1	8VEI	126	2024-07-17	CHD_r1	d00701	0.857	clear	out	0.0			
+8VEJ_1	8VEJ	253	2024-07-17	CHD_buttress	d00702	0.863	clear	out	0.0			
+8XYN_1	8XYN	256	2024-07-24	retro-aldolase RA95.5-8	d00086	0.5277	clear	out	0.28			
+8K7M_1	8K7M	238	2024-07-31	De novo design protein	d00704	0.5872	clear	out	0.0			
+8K7O_1	8K7O	233	2024-07-31	De novo design protein	d00705	0.8861	clear	out	0.0			
+8K7Z_1	8K7Z	180	2024-07-31	De novo design protein	d00706	0.9518	unsure	out	0.0			
+8K83_1	8K83	181	2024-07-31	De novo design protein	d00707	0.4491	clear	out	0.0			
+8K84_1	8K84	177	2024-07-31	De novo design protein	d00708	0.6414	clear	out	0.0			
+8K8F_1	8K8F	199	2024-07-31	De novo design protein N7	d00722	0.8338	clear	out	0.0			
+8K8I_1	8K8I	215	2024-07-31	De novo design protein -N14	d00710	0.8064	clear	out	0.0			
+8K8G_1	8K8G	214	2024-08-07	De novo design protein	d00711	0.7544	clear	out	0.0			
+8KA6_1	8KA6	153	2024-08-07	De novo design protein -NA7	d00712	0.8841	clear	out	0.0			
+8KA7_1	8KA7	124	2024-08-07	De novo design protein -NB7	d00713	0.6949	clear	out	0.0			
+8KAC_1	8KAC	129	2024-08-07	De novo design protein -NX1	d00714	0.6763	clear	out	0.0			
+8KC0_1	8KC0	124	2024-08-07	De novo design protein -NB8	d00715	0.8142	clear	out	0.0			
+8KC1_1	8KC1	87	2024-08-07	De novo design protein -NX5	d00716	0.8231	clear	out	0.0			
+8KC4_1	8KC4	162	2024-08-07	De novo design protein -NA05	d00717	0.8288	clear	out	0.0			
+8KC5_1	8KC5	237	2024-08-07	De novo design protein -T09	d00718	0.7065	clear	out	0.0			
+8KC8_1	8KC8	233	2024-08-07	De novo design protein -T11	d00719	0.6363	clear	out	0.0			
+8VL3_1	8VL3	114	2024-08-07	De novo designed protein F3 parent	d00720	0.5406	clear	out	0.0			
+8VL4_1	8VL4	115	2024-08-07	De novo design protein 312 parent	d00721	0.5072	clear	out	0.0			
+8KCJ_1	8KCJ	181	2024-08-14	De novo design protein -N7	d00722	0.6302	clear	out	0.0			
+8KDQ_1	8KDQ	239	2024-08-14	De novo design protein -T03	d00705	0.8317	clear	out	0.0			
+8URE_1	8URE	427	2024-08-14	sr312	d00725	0.9189	clear	out	0.0			
+8UTM_1	8UTM	362	2024-08-14	de novo protein sr322	d00725	0.9054	clear	out	0.0			
+8GAB_1	8GAB	109	2024-08-21	CTLA-4 binder	d00726	0.5832	clear	out	0.0			
+8TAC_1	8TAC	70	2024-08-28	DBP48	d00727	0.1984	clear	near	0.371			
+8UOS_1	8UOS	64	2024-08-28	IL-1Rmb80	d00728	0.2244	clear	out	0.0			
+8UPA_1	8UPA	56	2024-08-28	De novo designed IL-6 mimetic	d00729	0.3136	clear	out	0.0			
+8UPB_1	8UPB	64	2024-08-28	De novo designed IL-6 mimetic	d00730	0.5773	clear	out	0.0			
+8Y9B_2	8Y9B	65	2024-08-28	De novo design mini-binder	d00731	0.6779	clear	out	0.0			
+8U1A_1	8U1A	379	2024-09-11	Designed Near Infrared Fluorescent Protein MC7BP34	d00732	0.9383	clear	out	0.0			
+8W97_1	8W97	143	2024-09-11	De novo design protein	d00733	0.6584	clear	out	0.0			
+8VD6_1	8VD6	185	2024-09-18	CAP REPEAT	d00734	0.951	out_of_domain	out	0.0			
+8U5W_1	8U5W	74	2024-09-25	WSHC5	d00735	0.9244	clear	out	0.0			
+8XYR_1	8XYR	176	2024-10-02	De novo designed GPX4-2	d00736	0.4686	clear	near	0.454			
+8XYS_1	8XYS	176	2024-10-02	De novo designed GPX4-1	d00736	0.4223	clear	near	0.446			
+8XYT_1	8XYT	176	2024-10-02	De novo designed GPX4-4	d00736	0.3967	clear	near	0.451			
+8XYU_1	8XYU	176	2024-10-02	De novo designed GPX4-3	d00736	0.4338	clear	near	0.46			
+8XYV_1	8XYV	109	2024-10-02	De novo designed protein 0705-5	d00740	0.5319	clear	out	0.0			
+8XYW_1	8XYW	116	2024-10-02	De novo designed Trx-3	d00494	0.1501	clear	near	0.355			
+8WWC_1	8WWC	120	2024-10-09	De novo design protein 120-4	d00742	0.8159	clear	out	0.0			
+9BK5_1	9BK5	121	2024-10-09	LNG binder	d00745	0.6829	clear	out	0.0			
+9BK6_1	9BK6	104	2024-10-09	B10_CYTX binder	d00744	0.7077	clear	out	0.0			
+9BK7_1	9BK7	121	2024-10-09	SHRT_binder	d00745	0.6139	clear	out	0.0			
+8S89_1	8S89	402	2024-10-16	DE NOVO PROTEIN P400	d00746	0.966	unsure	out	0.0			
+9EXZ_1	9EXZ	609	2024-10-16	DE NOVO PROTEIN P600	d00747	0.9484	clear	out	0.0			
+9F0L_1	9F0L	950	2024-10-16	De novo designed Protein K10	d00748	0.9728	unsure	out	0.0			
+8QUP_1	8QUP	124	2024-10-23	Bop1	d00460	0.7901	clear	near	0.378			
+8S1X_2	8S1X	70	2024-10-30	DBAct553_1	d00750	0.6244	clear	out	0.0			
+9DZE_1	9DZE	331	2024-10-30	pD5-14 A component	d00752	0.8793	clear	out	0.0			
+9DZE_2	9DZE	320	2024-10-30	pD5-14 B component	d00752	0.8785	clear	out	0.0			
+9DZE_3	9DZE	511	2024-10-30	pD5-14 C component	d00754	0.9558	unsure	near	0.342			
+9DZE_4	9DZE	515	2024-10-30	pD5-14 D component	d00754	0.9587	unsure	out	0.115			
+9FKD_1	9FKD	70	2024-10-30	De novo designed DBPro1156_2 binder	d00755	0.3725	clear	out	0.0			
+9FKD_2	9FKD	239	2024-10-30	DB3 Fab Heavy chain	d00759	0.6677	clear	out	0.288			
+9FKD_3	9FKD	222	2024-10-30	DB3 Fab Light Chain	d00884	0.7992	clear	near	0.482			
+9FKD_4	9FKD	217	2024-10-30	Anti-kappa Fab Light Chain	d00884	0.8914	clear	near	0.488			
+9FKD_5	9FKD	235	2024-10-30	Anti-kappa Fab Heavy Chain	d00759	0.5793	clear	near	0.429			
+8UQF_1	8UQF	135	2024-11-20	designed cortisol-binding protein hcy129_mpnn5	d00760	0.7032	clear	out	0.0			
+9CU8_1	9CU8	106	2024-12-04	TNFR2_mb1	d00761	0.8838	clear	out	0.0			
+8TLP_1	8TLP	252	2024-12-11	D_3_633_8x, no peptide	d00176	0.8804	clear	out	0.0			
+8TM9_1	8TM9	234	2024-12-11	D_3_633_8x peptide bound	d00176	0.9098	clear	out	0.0			
+9KKU_2	9KKU	43	2024-12-11	M49	d00764	0.953	unsure	out	0.0			
+9HAC_1	9HAC	122	2024-12-18	BBF-14	d00765	0.6435	clear	out	0.0			
+9HAC_2	9HAC	147	2024-12-18	BBF-14_binder4	d00766	0.7802	clear	out	0.0			
+9HAD_2	9HAD	115	2024-12-18	DerF21_binder10	d00767	0.4942	clear	out	0.0			
+9HAE_2	9HAE	95	2024-12-18	DerF7_binder2	d00768	0.7487	clear	out	0.0			
+8VFQ_1	8VFQ	117	2024-12-25	De novo designed apixaban-binding protein apx1049	d00769	0.8653	clear	out	0.0			
+8VEA_1	8VEA	143	2025-01-15	Designed helical oligomer sg266	d00770	0.5116	clear	out	0.0			
+8VEZ_1	8VEZ	119	2025-01-15	De novo design apixaban-binding protein: apx1049	d00769	0.9033	clear	out	0.0			
+8VX7_1	8VX7	162	2025-02-05	CID7	d00772	0.6885	clear	out	0.0			
+9LQK_1	9LQK	103	2025-02-12	ubiquitin variant R10	d00774	0.379	clear	near	0.437			
+9LQM_1	9LQM	103	2025-02-12	ubiquitin variant R4	d00774	0.4954	clear	near	0.437			
+9DED_1	9DED	116	2025-02-19	Design protein n8	d00775	0.5485	clear	out	0.0			
+9MRB_1	9MRB	158	2025-02-19	dad_t1	d00776	0.8502	clear	out	0.0			
+9DE9_1	9DE9	83	2025-03-26	HE-B11	d00777	0.5279	clear	out	0.0			
+9DEA_1	9DEA	80	2025-03-26	C3_threaded	d00778	0.9068	clear	out	0.0			
+9DEB_1	9DEB	83	2025-03-26	D3-threaded	d00779	0.7878	clear	out	0.0			
+9DEC_1	9DEC	83	2025-03-26	D9-threaded	d00780	0.6049	clear	out	0.0			
+9MXW_1	9MXW	111	2025-04-09	de novo protein with intramolecular isopeptide bond dnIPB-1	d00781	0.9793	unsure	out	0.0			
+9MXX_1	9MXX	155	2025-04-09	De novo protein with intramolecular isopeptide bond dnIPB-2	d00782	0.9841	unsure	out	0.0			
+9U78_1	9U78	118	2025-04-09	Single Chain Protein of De Novo Designed Helix Bundles-4EH2 with KDPV Loop	d00783	0.9126	out_of_domain	out	0.0			
+9DT9_1	9DT9	116	2025-04-23	231_C2_TrkA	d00784	0.6692	clear	out	0.0			
+9DTD_1	9DTD	58	2025-04-23	C2-01018	d00785	0.7283	clear	out	0.0			
+9DTE_1	9DTE	65	2025-04-23	C2-02802	d00729	0.2793	clear	out	0.0			
+9JIX_1	9JIX	158	2025-04-23	De Novo Designed ATPase, PL2x4_2	d00787	0.953	unsure	out	0.0			
+9CTE_1	9CTE	132	2025-05-07	De novo protein	d00788	0.8117	clear	out	0.0			
+9CC5_1	9CC5	133	2025-05-14	Amylin-NHO-22 Binder	d00789	0.8652	clear	out	0.0			
+9CC6_1	9CC6	150	2025-05-14	G3bp1 Binder	d00790	0.6398	clear	out	0.0			
+9NZH_1	9NZH	140	2025-05-14	Amylin-NHO-18 Binder	d00791	0.9478	clear	out	0.0			
+9R2K_1	9R2K	189	2025-05-14	N30	d00792	0.8865	clear	out	0.0			
+9R2L_1	9R2L	147	2025-05-14	N37	d00793	0.8336	clear	out	0.0			
+9R2O_1	9R2O	169	2025-05-14	N5	d00794	0.8944	clear	out	0.0			
+9R2R_1	9R2R	144	2025-05-14	M7r1	d00795	0.8832	clear	out	0.0			
+9R2V_1	9R2V	164	2025-05-14	M16	d00796	0.8786	clear	out	0.0			
+9C7Z_1	9C7Z	69	2025-05-21	HALC3_919	d00797	0.8752	clear	out	0.0			
+9CIC_1	9CIC	94	2025-05-21	Dynamic engineered calcium-binding protein I89	d00799	0.6178	clear	in	0.766			
+9CIE_1	9CIE	90	2025-05-21	Dynamic engineered calcium-binding protein S89	d00799	0.6156	clear	in	0.788			
+9CIF_1	9CIF	94	2025-05-21	De novo designed troponin C 6306	d00799	0.6404	clear	in	0.651			
+9F8Y_1	9F8Y	146	2025-05-21	RSVF-multi-3.5 designed scaffold	d00801	0.6587	clear	out	0.0			
+9F90_3	9F90	134	2025-05-21	RSVF-multi-epitope designed scaffold	d00802	0.8926	clear	out	0.0			
+9F91_3	9F91	97	2025-05-21	Designed single epitope Respiratory Syncytial Virus immunogen in complex with RSV90 fab	d00803	0.3533	clear	out	0.0			
+9KME_1	9KME	237	2025-06-04	soluble bacteriorhodopsin	d00804	0.9059	clear	out	0.0			
+9KGY_1	9KGY	125	2025-07-02	De novo designed monomeric mainly-beta protein B10	d00806	0.9227	clear	out	0.0			
+9KGZ_1	9KGZ	125	2025-07-02	De novo designed monomeric mainly-beta protein B10	d00806	0.9152	clear	out	0.0			
+9FW5_1	9FW5	200	2025-07-09	Retroaldolase 17 (RAD17)	d00807	0.9648	unsure	out	0.0			
+9FW7_1	9FW7	200	2025-07-09	Retroaldolase 32 (RAD32)	d00808	0.9556	unsure	out	0.0			
+9FWA_1	9FWA	202	2025-07-09	Retroaldolase 36 (RAD36)	d00809	0.9144	clear	out	0.0			
+9DBD_1	9DBD	378	2025-08-06	Tet4 Variant	d00811	0.9939	out_of_domain	out	0.196			
+9DBF_1	9DBF	378	2025-08-06	Tet4 Variant	d00811	0.9929	out_of_domain	out	0.196			
+9DRL_1	9DRL	511	2025-08-06	T33-549_B	d00812	0.8902	clear	out	0.0			
+9DRL_2	9DRL	400	2025-08-06	T33-549_A	d00813	0.9311	clear	out	0.0			
+9MIN_4	9MIN	136	2025-08-06	designed minibinder KH46	d00814	0.8969	clear	out	0.0			
+9CCE_1	9CCE	217	2025-08-13	DYNA_1b7	d00815	0.7298	clear	out	0.0			
+9CCF_1	9CCF	241	2025-08-13	DA7_2	d00815	0.8039	clear	out	0.071			
+9GBT_1	9GBT	202	2025-08-13	Retroaldolase 13 (RAD13)	d00817	0.9545	unsure	out	0.0			
+9VVN_1	9VVN	182	2025-08-13	VTP-4	d00818	0.8239	clear	out	0.0			
+9DCX_1	9DCX	264	2025-08-20	Designed allosteric facilitated dissociation switch AS1 H	d00484	0.8144	clear	out	0.0			
+9DCY_1	9DCY	260	2025-08-20	Designed allosteric facilitated dissociation switch AS1 H	d00484	0.8041	clear	out	0.0			
+9DCZ_1	9DCZ	263	2025-08-20	Designed allosteric facilitated dissociation switch AS1 H	d00484	0.8069	clear	out	0.0			
+9DCZ_2	9DCZ	130	2025-08-20	Designed allosteric facilitated dissociation switch AS1 T	d00822	0.6117	clear	out	0.0			
+9DD1_1	9DD1	258	2025-08-20	Designed allosteric facilitated dissociation switch AS1 T	d00484	0.8014	clear	out	0.0			
+9DD1_3	9DD1	122	2025-08-20	Designed allosteric facilitated dissociation switch AS1 H	d00822	0.608	clear	out	0.0			
+9DD2_1	9DD2	276	2025-08-20	Designed allosteric facilitated dissociation switch AS5 H	d00484	0.5906	clear	out	0.0			
+9DD3_1	9DD3	260	2025-08-20	Designed allosteric facilitated dissociation switch AS5 H	d00484	0.6452	clear	out	0.0			
+9DD4_1	9DD4	130	2025-08-20	Designed facilitated dissociation target LHD101An1: LHD101A with an N-terminal extension	d00822	0.6002	clear	out	0.0			
+9DWA_1	9DWA	126	2025-08-20	De novo designed FABLE protein	d00404	0.8948	clear	out	0.0			
+9N0I_1	9N0I	140	2025-08-20	De novo designed KABLE protein	d00830	0.85	clear	out	0.0			
+9N0J_1	9N0J	127	2025-08-20	De novo designed KABLE protein	d00830	0.8343	clear	out	0.0			
+9N0K_1	9N0K	127	2025-08-20	De novo designed KABLE protein	d00830	0.8397	clear	out	0.0			
+9OLQ_1	9OLQ	266	2025-08-20	Designed allosteric facilitated dissociation switch AS1 H	d00484	0.8304	clear	out	0.0			
+9OLQ_2	9OLQ	127	2025-08-20	Designed allosteric facilitated dissociation switch AS1 T	d00822	0.6492	clear	out	0.0			
+9DBU_1	9DBU	111	2025-08-27	Computationally Designed PW1	d00834	0.8899	clear	out	0.0			
+9RGV_1	9RGV	116	2025-09-03	sc-apCC3-CW1	d00835	0.9567	unsure	out	0.0			
+9RGW_1	9RGW	116	2025-09-03	sc-apCC3-CW2	d00835	0.9438	clear	out	0.0			
+9RGX_1	9RGX	115	2025-09-03	sc-apCC3-ACW	d00835	0.9182	clear	out	0.0			
+9RGY_1	9RGY	116	2025-09-03	sc-apCC3-CW-0NTT	d00835	0.9659	unsure	out	0.0			
+9RGZ_1	9RGZ	116	2025-09-03	sc-apCC3-CW-2NTT	d00835	0.9305	clear	out	0.0			
+9XZT_1	9XZT	94	2025-09-03	BBn6	d00840	0.5702	clear	out	0.0			
+9Y0I_1	9Y0I	164	2025-09-10	CSD20f3A	d00843	0.6545	clear	out	0.0			
+9Q1V_1	9Q1V	68	2025-09-17	FimH minibinder F7	d00842	0.8942	clear	out	0.0			
+9Y59_1	9Y59	164	2025-09-17	CSD20f3B	d00843	0.7165	clear	out	0.0			
+8YQ5_1	8YQ5	229	2025-09-24	de novo designed ion channel	d00845	0.919	clear	near	0.45			
+8YQ6_1	8YQ6	229	2025-09-24	de novo designed ion channel	d00845	0.9453	clear	near	0.45			
+9E2T_1	9E2T	102	2025-09-24	21h10	d00846	0.8406	clear	out	0.0			
+9JL8_1	9JL8	176	2025-09-24	De novo designed 2OBI-1	d00736	0.5056	clear	near	0.458			
+9JL9_1	9JL9	176	2025-09-24	De novo designed 2OBI-3	d00736	0.5489	clear	near	0.456			
+9JLA_1	9JLA	176	2025-09-24	De novo designed 2OBI-10	d00736	0.5091	clear	near	0.451			
+9DZW_1	9DZW	334	2025-10-01	CalC6_3 with DHR extension	d00850	0.9214	clear	out	0.0			
+9XZO_1	9XZO	129	2025-10-01	De novo protein M1X0B	d00851	0.2382	clear	near	0.423			
+9GVF_1	9GVF	215	2025-10-08	TRP_18 F116W	d00978	0.9446	clear	out	0.0			
+9GZG_1	9GZG	154	2025-10-15	Engineered CTPR protein with glutamic acids for conductivity	d00647	0.9919	out_of_domain	out	0.194			
+9JWL_1	9JWL	296	2025-10-15	MSD1-holo chainA	d00854	0.5644	clear	out	0.0			
+9JWO_1	9JWO	288	2025-10-15	MSD1-apo	d00854	0.5251	clear	out	0.0			
+9JWQ_1	9JWQ	288	2025-10-15	MSD3-apo	d00854	0.5624	clear	out	0.0			
+9JWT_1	9JWT	296	2025-10-15	MSD3-holo	d00854	0.5956	clear	out	0.0			
+9H3C_1	9H3C	233	2025-10-22	De novo designed tandem repeat protein	d00978	0.925	clear	out	0.0			
+9NLT_2	9NLT	54	2025-10-22	minibinder687	d00859	0.6973	clear	out	0.0			
+9PYJ_1	9PYJ	126	2025-10-22	ZETA_2	d00860	0.6887	clear	out	0.0			
+9QZD_1	9QZD	124	2025-10-22	dNTH0-H1	d00863	0.658	clear	out	0.0			
+9R00_1	9R00	138	2025-10-22	NTF2_HH	d00863	0.7443	clear	out	0.0			
+9R0T_1	9R0T	113	2025-10-22	NTF0-DIM1_CAV3	d00863	0.6657	clear	out	0.0			
+9R0Z_1	9R0Z	113	2025-10-22	NTF0-DIM1	d00863	0.6255	clear	out	0.0			
+9R17_1	9R17	113	2025-10-22	NTF0-DIM1-CAV2	d00863	0.6814	clear	out	0.0			
+9XZP_1	9XZP	78	2025-10-22	De novo protein	d00866	0.4537	clear	out	0.0			
+9UKW_1	9UKW	112	2025-10-29	A339	d00867	0.7855	clear	out	0.0			
+9NFU_2	9NFU	278	2025-11-12	scFv 6 Heavy Chain, scFv 6 Light Chain	d00759	0.6688	clear	near	0.302			
+9NH7_1	9NH7	140	2025-11-12	VHH_flu_01	d00274	0.4522	clear	near	0.564			
+9LCY_1	9LCY	886	2025-11-19	Inactivate TOD6	d00870	0.9685	unsure	out	0.0			
+9LD1_3	9LD1	892	2025-11-19	inactivate TOD4	d00870	0.9705	unsure	out	0.0			
+9QUC_1	9QUC	172	2025-11-19	TFD-EH	d00873	0.9668	unsure	out	0.0			
+9QUL_1	9QUL	172	2025-11-19	TFD-EH T87E	d00873	0.9661	unsure	out	0.0			
+9QUP_1	9QUP	169	2025-11-19	TFD-EE MPNN	d00873	0.834	clear	out	0.0			
+9UOL_1	9UOL	153	2025-11-19	TIP60 double mutant (G12C/S50C)	d00454	0.7696	clear	out	0.0			
+9S7R_1	9S7R	97	2025-11-26	MID1sc9_4xE	d00439	0.914	clear	out	0.0			
+9H4C_1	9H4C	112	2025-12-03	4D2 (mutant T19D)	d00877	0.8681	clear	out	0.0			
+9HNH_1	9HNH	173	2025-12-03	Chains: A	d00878	0.7337	clear	out	0.0			
+9D01_1	9D01	372	2025-12-10	a-iTHR-201	d00879	0.9333	clear	out	0.0			
+9QDP_1	9QDP	221	2025-12-10	De novo designed enzyme for Morita-Baylis-Hillman reaction MBH2	d00881	0.8932	clear	out	0.0			
+9R7F_1	9R7F	221	2025-12-10	MBH48	d00881	0.8139	clear	out	0.0			
+9MG8_1	9MG8	379	2025-12-17	b-iTHR-110	d00882	0.94	out_of_domain	out	0.0			
+9YTD_5	9YTD	218	2025-12-17	vAB66 heavy chain	d00759	0.4966	clear	near	0.376			
+9YTD_6	9YTD	217	2025-12-17	vAB66 light chain	d00884	0.8149	clear	near	0.493			
+9YTF_5	9YTF	218	2025-12-17	vAB30 light chain	d00759	0.4493	clear	near	0.395			
+9YTF_6	9YTF	215	2025-12-17	vAB30 heavy chain	d00884	0.8387	clear	near	0.498			
+9D92_1	9D92	244	2026-01-21	Z4 c3i	d00949	0.9033	clear	out	0.0			
+9LV4_2	9LV4	125	2026-02-18	Minibinder tw1102	d00888	0.9159	clear	out	0.0			
+9LVU_1	9LVU	62	2026-02-18	C3_50_130-18	d00889	0.8099	clear	out	0.0			
+9MVR_1	9MVR	83	2026-02-25	AIcrVIA1	d00890	0.5077	clear	out	0.0			
+9YTQ_1	9YTQ	138	2026-02-25	Designed tetrameric HC4 protein.	d00891	0.596	clear	out	0.0			
+9SZU_1	9SZU	333	2026-03-25	PLZ2.3	d00892	0.6453	clear	out	0.0			
+9TAQ_1	9TAQ	126	2026-03-25	De novo photoenzyme variant ABLE	d00404	0.826	clear	out	0.0			
+9TAS_1	9TAS	126	2026-03-25	De novo photoenzyme photoABLE1	d00404	0.8203	clear	out	0.0			
+9TAU_1	9TAU	126	2026-03-25	De novo photoenzyme variant ABLE	d00404	0.8782	clear	out	0.0			
+9TAV_1	9TAV	126	2026-03-25	De novo photoenzyme photoABLE2	d00404	0.8574	clear	out	0.0			
+11KC_1	11KC	225	2026-04-08	Designed nanoparticle O43-TM	d00275	0.9571	unsure	out	0.14			
+11KC_2	11KC	215	2026-04-08	Designed nanoparticle O43-B	d00619	0.747	clear	out	0.0			
+9QRF_1	9QRF	211	2026-04-15	ancestor of diDNase	d00899	0.3758	clear	out	0.248			
+9UGR_1	9UGR	214	2026-04-15	Syn-F4-Link	d00900	0.9879	out_of_domain	out	0.0			
+9H10_1	9H10	215	2026-04-22	[(sulfaNHC)Au].TRP_18	d00978	0.9459	clear	out	0.0			
+9NDL_1	9NDL	106	2026-04-22	C2-F8	d00902	0.6133	clear	out	0.0			
+12TD_1	12TD	146	2026-04-29	De novo designed salen-binding enzyme	d00903	0.8357	clear	out	0.0			
+9O59_1	9O59	304	2026-05-06	Z4-Cage Nanoparticle	d00949	0.9085	clear	out	0.0			
+9R1J_1	9R1J	152	2026-05-06	sc-apCC-4-NR-1	d00906	0.6777	clear	out	0.0			
+9R1K_1	9R1K	151	2026-05-06	sc-apCC-4-A7F-1	d00906	0.7727	clear	out	0.0			
+9R1L_1	9R1L	151	2026-05-06	sc-apCC-4-SN38-1	d00906	0.8396	clear	out	0.0			
+9R1M_1	9R1M	151	2026-05-06	sc-apCC-4-LMF-1	d00906	0.7995	clear	out	0.0			
+9R1N_1	9R1N	151	2026-05-06	sc-apCC-4-DPH-2	d00906	0.9375	clear	out	0.0			
+9R1O_1	9R1O	232	2026-05-06	sc-apCC-6-DPH-NR	d00910	0.8737	clear	out	0.0			
+9R2B_1	9R2B	194	2026-05-06	de novo-designed alpha-helical barrel	d00911	0.9826	unsure	out	0.0			
+9NZE_1	9NZE	148	2026-05-20	De novo designed protein, EPIC	d00913	0.8962	clear	out	0.0			
+9NZG_1	9NZG	148	2026-05-20	De novo designed protein, EPIC Q51N	d00913	0.8932	clear	out	0.0			
+9OM3_1	9OM3	114	2026-05-20	C2-B	d00902	0.4118	clear	out	0.0			
+9OM3_2	9OM3	300	2026-05-20	C3-A	d00484	0.814	clear	out	0.0			
+29SB_1	29SB	127	2026-05-27	KABLE2.5	d00830	0.8461	clear	out	0.0			
+9R7K_1	9R7K	221	2026-05-27	De novo designed enzyme for the Morita-Baylis-Hillman reaction (MBH61)	d00881	0.9113	clear	out	0.0			
+27AG_1	27AG	89	2026-06-03	De novo designed miniprotein	d00919	0.7775	clear	out	0.0			
+27AH_1	27AH	82	2026-06-03	De novo designed miniprotein	d00919	0.8211	clear	out	0.0			
+9RAQ_1	9RAQ	215	2026-06-03	TRP_F43W/E39L	d00978	0.9413	clear	out	0.0			
+9RAR_1	9RAR	215	2026-06-03	TRP_F43W	d00978	0.9501	unsure	out	0.0			
+9SOM_1	9SOM	45	2026-06-10	Designed coiled coil with two distinct Terbium sites	d00323	0.9906	flag	out	0.0			
+9VGJ_1	9VGJ	123	2026-06-17	AlBeta86	d00923	0.7143	clear	out	0.0			
+9ZEM_1	9ZEM	120	2026-06-17	HeliScrew4	d00924	0.6901	clear	out	0.0			
+27RQ_1	27RQ	74	2026-06-24	De novo designed miniprotein	d00998	0.5935	clear	out	0.0			
+36IQ_1	36IQ	98	2026-06-24	De novo designed doxorubicin-binding protein	d00926	0.6894	clear	out	0.0			
+9TZD_1	9TZD	223	2026-06-24	KempTIM1	d00927	0.8405	clear	out	0.0			
+9VKD_1	9VKD	122	2026-06-24	De novo designed zinc hydrolase 2-8	d00928	0.8986	clear	out	0.0			
+9VKE_1	9VKE	123	2026-06-24	De novo designed zinc hydrolase 11-7	d00929	0.7566	clear	out	0.0			
+36LX_1	36LX	67	2026-07-15	MB03-ds	d00930	0.9158	clear	out	0.0			
+36LY_1	36LY	83	2026-07-15	MB07	d00932	0.7	clear	out	0.0			
+36MB_1	36MB	83	2026-07-15	MB07-ds	d00932	0.7783	clear	out	0.0			
+9PVL_1	9PVL	136	2026-07-15	JF657-bp	d00936	0.4988	clear	out	0.0			
+9YNL_1	9YNL	215	2026-07-15	Dokki_15 C100A complex	d00934	0.9547	unsure	out	0.0			
+9YNM_1	9YNM	196	2026-07-15	Dokki_15 WT apo	d00934	0.9316	clear	out	0.0			
+11MQ_1	11MQ	135	2026-07-22	NovoTag657-holo	d00936	0.4863	clear	out	0.0			
+35TL_2	35TL	223	2026-07-22	Germinal-designed anti-PD-L1 scFv H5, V(H) domain	d00759	0.5285	clear	near	0.358			
+35TL_3	35TL	214	2026-07-22	Germinal-designed anti-PD-L1 scFv H5, V(L) domain	d00884	0.8622	clear	near	0.5			
+9N2X_1	9N2X	143	2026-07-29	LM1841	d00939	0.9693	unsure	out	0.0			
+9N2Y_1	9N2Y	134	2026-07-29	LM1843	d00941	0.944	clear	out	0.0			
+9N2Z_1	9N2Z	118	2026-07-29	LM2363	d00941	0.9746	unsure	out	0.0			
+9N30_1	9N30	120	2026-07-29	LM2379	d00942	0.954	unsure	out	0.0			
+9S1T_1	9S1T	329	2026-07-29	De novo designed helical barrel - 6H5L	d00943	0.9453	clear	out	0.0			
+22LX_1	22LX	153	2026-08-05	De novo designed SP11-like protein	d00944	0.4984	clear	out	0.0			
+27UH_1	27UH	131	2026-08-05	S100A4_VHH-N20	d00274	0.3838	clear	in	0.618			
+43NO_1	43NO	130	2026-08-05	VEGFA_Binder-004	d00946	0.8049	clear	out	0.0			
+9S82_1	9S82	89	2026-08-05	JUBO2	d00947	0.9086	clear	out	0.0			
+9S83_1	9S83	74	2026-08-05	JUBO4	d00948	0.6623	clear	out	0.0			
+37TT_1	37TT	232	2026-08-19	Z4 c3ii	d00949	0.9347	clear	out	0.0			
+9TLM_1	9TLM	75	2026-08-19	Sc-apCC-2-MCL-1-1	d00953	0.5122	clear	out	0.0			
+9TLN_1	9TLN	75	2026-08-19	Sc-apCC-2-BCL-xL-2	d00953	0.8257	clear	out	0.0			
+9TLO_1	9TLO	75	2026-08-19	Sc-apCC-2-BCL-xL-5	d00953	0.5213	clear	out	0.0			
+9TLP_1	9TLP	75	2026-08-19	Sc-apCC-2-BCL-xL-6	d00953	0.4673	clear	out	0.0			
+9TLQ_1	9TLQ	75	2026-08-19	Sc-apCC-2-BCL-xL-8	d00953	0.4701	clear	out	0.0			
+9TLR_1	9TLR	75	2026-08-19	Sc-apCC-2-BCL-xL-11	d00953	0.5228	clear	out	0.0			
+9TLS_1	9TLS	78	2026-08-19	Sc-apCC-2-KLHL20-3	d00953	0.892	clear	out	0.0			
+9TLT_1	9TLT	84	2026-08-19	Sc-apCC-2-KLHL20-4	d00953	0.8891	clear	out	0.0			
+9TLU_2	9TLU	75	2026-08-19	Sc-apCC-2-BCL-xL-3	d00953	0.4851	clear	out	0.0			
+9TLV_1	9TLV	75	2026-08-19	Sc-apCC-2-MCL-1-3	d00953	0.8027	clear	out	0.0			
+9TLW_1	9TLW	75	2026-08-19	Sc-apCC-2-MCL-1-4	d00953	0.814	clear	out	0.0			
+37SL_1	37SL	296	2026-09-02	Cone-shaped protein SC1	d00961	0.9385	clear	out	0.0			
+37SN_1	37SN	360	2026-09-02	Bracket-shaped protein SC4	d00962	0.9332	clear	out	0.0			
+11CE_1	11CE	214	2026-09-09	The protease-Zn (II) complex of Zn5	d00967	0.8509	clear	out	0.0			
+11CM_1	11CM	184	2026-09-09	ZnO7	d00964	0.8777	clear	out	0.0			
+11CP_1	11CP	184	2026-09-09	designed metalloprotease TDPr3	d00965	0.8005	clear	out	0.0			
+11CU_1	11CU	234	2026-09-09	ZnO48_baseKO_ES_Complex	d00966	0.9011	clear	out	0.0			
+11CY_1	11CY	205	2026-09-09	ZnO5_baseKO_ES	d00967	0.7778	clear	out	0.0			
+38JM_1	38JM	140	2026-09-09	TBPHF6-11 protein	d00968	0.4425	clear	out	0.0			
+9Y1S_1	9Y1S	145	2026-09-09	Rhobin9	d00969	0.8289	clear	out	0.0			
+9YOX_1	9YOX	187	2026-09-09	Gawi_09 WT apo	d00970	0.9904	flag	out	0.0			
+9YOY_1	9YOY	205	2026-09-09	HC12 C103A complex	d00972	0.9627	unsure	out	0.0			
+9YOZ_1	9YOZ	203	2026-09-09	HC12 WT complex	d00972	0.9695	unsure	out	0.0			
+9YP0_1	9YP0	187	2026-09-09	HC34 WT apo	d00934	0.9274	clear	out	0.0			
+9PN8_1	9PN8	58	2026-09-16	CsgX1C	d00974	0.8374	clear	out	0.0			
+9PNA_1	9PNA	57	2026-09-16	CsgX1	d00974	0.7894	clear	out	0.0			
+9PNB_1	9PNB	58	2026-09-16	CsgX2C	d00974	0.9508	unsure	out	0.0			
+13JM_1	13JM	98	2026-09-23	De novo designed JH1	d00977	0.432	clear	out	0.0			
+10YL_1	10YL	232	2026-09-30	dnMSBP	d00978	0.5767	clear	out	0.0			
+10YP_1	10YP	232	2026-09-30	L1-L8Q-dnMSBP	d00978	0.5648	clear	out	0.0			
+10YR_1	10YR	232	2026-09-30	L1-Q40A-dnMSBP	d00978	0.5631	clear	out	0.0			
+23WS_1	23WS	102	2026-09-30	SOD1 binder #313	d00983	0.8274	clear	out	0.0			
+23WT_1	23WT	102	2026-09-30	SOD1 binder #13136	d00982	0.8964	clear	out	0.0			
+23WU_2	23WU	102	2026-09-30	SOD1 binder #313-604	d00983	0.7428	clear	out	0.0			
+33AS_1	33AS	488	2026-09-30	T33-Fus-1A-subunit	d00986	0.5384	clear	out	0.0			
+33AT_1	33AT	482	2026-09-30	T33-Fus-2-subunit	d00985	0.491	clear	out	0.0			
+33AV_1	33AV	488	2026-09-30	T33-Fus-1B-subunit	d00986	0.5279	clear	out	0.0			
+46AF_1	46AF	160	2026-09-30	HF360	d00987	0.8155	clear	out	0.0			
+9NMZ_1	9NMZ	128	2026-09-30	LM4150	d00988	0.9834	unsure	out	0.0			
+11EJ_1	11EJ	120	2026-10-28	Designed protein 2R	d00745	0.5263	clear	out	0.0			
+11EK_1	11EK	120	2026-10-28	Designed protein 2RCC	d00745	0.581	clear	out	0.0			
+32GJ_1	32GJ	819	2026-10-28	LP46	d00991	0.8396	clear	out	0.0			
+39AS_1	39AS	169	2026-10-28	LUCI-tag	d00992	0.7042	clear	near	0.532			
+46GH_2	46GH	132	2026-10-28	BHRF1_VHH-N13	d00274	0.5018	clear	in	0.613			
+12WM_1	12WM	123	2026-11-18	desDEH	d00994	0.6056	clear	out	0.0			
+12WN_1	12WN	236	2026-11-18	desE2D	d00995	0.8448	clear	out	0.0			
+12WO_1	12WO	256	2026-11-18	desHE2	d00996	0.897	clear	out	0.0			
+36BS_1	36BS	218	2026-11-18	desB	d00997	0.7166	clear	out	0.0			
+47WY_1	47WY	73	2026-11-18	De novo designed miniprotein	d00998	0.5715	clear	out	0.0			
+39GL_1	39GL	170	2026-11-25	DBP-fusion- RQ01	d00999	0.6283	clear	out	0.0			

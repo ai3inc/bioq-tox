@@ -1,0 +1,39 @@
+{
+ "source": "RCSB PDB search API + data API (GraphQL)",
+ "date_utc": "2026-12-01T13:58:36Z",
+ "queries": {
+  "Q1": {
+   "type": "terminal",
+   "service": "text",
+   "parameters": {
+    "attribute": "struct_keywords.pdbx_keywords",
+    "operator": "contains_phrase",
+    "value": "DE NOVO PROTEIN"
+   }
+  },
+  "Q2": {
+   "type": "terminal",
+   "service": "text",
+   "parameters": {
+    "attribute": "struct_keywords.text",
+    "operator": "contains_phrase",
+    "value": "de novo design"
+   }
+  }
+ },
+ "entries_q1": 2141,
+ "entries_q2": 252,
+ "entries_union": 2182,
+ "protein_entities": 2556,
+ "dropped": {
+  "not_synthetic_construct": 781,
+  "length_outside_36_1000": 527,
+  "non_standard_residues": 32,
+  "identical_sequence": 216
+ },
+ "unique_sequences": 1000,
+ "clusters_30": 539,
+ "clusters_90": 744,
+ "released_min": "2000-04-20",
+ "released_max": "2026-11-25"
+}

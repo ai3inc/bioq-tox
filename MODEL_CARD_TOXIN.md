@@ -5,7 +5,7 @@ A screening signal: **does a protein of 36 to 1000 residues look like a known na
 Apache-2.0 for code and weights; trained on UniProtKB/Swiss-Prot (CC BY 4.0, see [DATA_PROVENANCE_TOXIN.md](DATA_PROVENANCE_TOXIN.md) and [NOTICE](NOTICE)). Every number below is generated from `results/` by code; the protocol was written down before any score was computed ([docs/TOXIN_PREREGISTRATION.md](docs/TOXIN_PREREGISTRATION.md)).
 
 ## In one paragraph
-Two arms: a **homology arm** (best MMseqs2 hit to a known toxin, scored by the fraction of the query that is identical to the hit) and a **learned arm** (ESM-2 650M embedding, logistic regression). The pre-registered selection rule chose the learned arm alone. On toxins created in UniProt after 2022 (a time test, banded by identity to the nearest training sequence) the learned arm separates toxins from non-toxins with AUROC 0.961 overall and 0.945 [0.927, 0.962] where nothing in the training set is similar (identity band below 0.30), where homology alone has no signal (0.557). **But** a model that knows only the organism's lineage reaches 0.946 on the same test, and the learned arm is not significantly better than it (difference +0.016, interval -0.007 to +0.042). Inside one taxon group the AUROC is 0.83 (time test) and 0.90 (cluster test). At the "flag" threshold (about 1% of non-toxins) it flags 50% of the new toxins (33% of those unlike anything in training). It was not measured on designed proteins, which is what a toxicity check is mostly used for.
+Two arms: a **homology arm** (best MMseqs2 hit to a known toxin, scored by the fraction of the query that is identical to the hit) and a **learned arm** (ESM-2 650M embedding, logistic regression). The pre-registered selection rule chose the learned arm alone. On toxins created in UniProt after 2022 (a time test, banded by identity to the nearest training sequence) the learned arm separates toxins from non-toxins with AUROC 0.961 overall and 0.945 [0.927, 0.962] where nothing in the training set is similar (identity band below 0.30), where homology alone has no signal (0.557). **But** a model that knows only the organism's lineage reaches 0.946 on the same test, and the learned arm is not significantly better than it (difference +0.016, interval -0.007 to +0.042). Inside one taxon group the AUROC is 0.83 (time test) and 0.90 (cluster test). At the "flag" threshold (about 1% of non-toxins) it flags 50% of the new toxins (33% of those unlike anything in training). On 1,000 public designed proteins from the PDB it flags 0.8% and calls a further 7.7% out of domain (section "False positives on real designed proteins"); that is a small, self-selected set, and the model's detection ability was not measured on designs.
 
 ## Use
 * Input: one protein, 36 to 1000 residues, the 20 standard amino acids. Shorter peptides: see "Short peptides" below (ToxinPred 3.0 is the better-supported choice up to 35 residues).
@@ -215,7 +215,68 @@ AUROC of the learned arm, homology and baselines in length bins:
 The learned arm holds its AUROC from 36 to 1000 residues; the toxins above 200 residues are few (35 and 18 in the time test), so those bins are rough.
 
 ## False positives on inputs with no toxin in them
-Frozen thresholds, learned arm. `background`: 5000 random Swiss-Prot non-toxins not used in training: 0.3% flagged, 2.1% flagged or unsure, 0.2% out of domain. Probes that no toxin was used to build (300 each): uniform-random sequences 2.0% flagged, 27.3% flagged or unsure, 0.3% out of domain; composition-preserving shuffles of non-toxins 1.3% / 16.3% / 2.3%; synthetic helical heptad repeats (a stand-in for designed-like inputs, not real designs) 0.0% / 0.7% / 0.7%. **No false-positive rate on real designed proteins has been measured.**
+Frozen thresholds, learned arm. `background`: 5000 random Swiss-Prot non-toxins not used in training: 0.3% flagged, 2.1% flagged or unsure, 0.2% out of domain. Probes that no toxin was used to build (300 each): uniform-random sequences 2.0% flagged, 27.3% flagged or unsure, 0.3% out of domain; composition-preserving shuffles of non-toxins 1.3% / 16.3% / 2.3%; synthetic helical heptad repeats (a stand-in for designed-like inputs, not real designs) 0.0% / 0.7% / 0.7%. **A false-positive measurement on 1,000 public designed proteins (PDB) is in the next section: a small, self-selected set, not a safety statement.**
+
+## False positives on real designed proteins (public PDB set; added after the first release)
+The question the model card could not answer before: **how often does the service call a de novo designed protein a toxin?** This is a measurement on a small, public, self-selected set. It is not a safety statement about any protein, and it says nothing about whether a designed toxic protein would be detected (the set contains none that we know of; the model's detection ability is measured only on natural toxins above).
+
+**The set.** Public entries of the RCSB Protein Data Bank (queried 2026-12-01; endpoints and the two queries are in `results/designed_provenance.json` and `biotox/toxin/designed.py`): classification contains "DE NOVO PROTEIN" (2,141 entries) or keywords contain "de novo design" (252 entries), 2,182 entries in the union, 2,556 protein chains. Kept: chains whose source organism is "synthetic construct" (the designed chain, not its natural binding partner), 36-1000 residues, the 20 standard residues only, identical sequences once. Dropped: 781 chains of other organisms, 527 outside 36-1000 residues, 32 with non-standard residues, 216 identical sequences. Result: **1,000 distinct sequences in 539 clusters at 30% identity (744 at 90%)**. Entries were released from 2000 to 2026; 468 of the sequences are from 2023 or later. The sequences were not used in any training or selection step (the model was built from UniProt/Swiss-Prot only). Per-sequence results, without the sequences, are in `results/designed_scores.tsv`; the PDB entry and chain of every sequence are in it.
+
+**Length of the set.** Minimum 36, quartiles 104 / 153 / 232, 95th percentile 372, maximum 950 residues. The bins of the table below show how many sequences each length range contributes; the 36-50 and the 401-1000 ranges are small (23 and 39 sequences).
+
+**Scoring.** All 1,000 sequences were scored by the deployed service (ptox-toxin v2, registry `8e1bb9f4fc0f`, 2026-12-01) in requests of at most 8 sequences, one request at a time. Calls, bands and nearest toxins below are the service's own answers.
+
+| call | sequences | share | natural non-toxins of the time test (for comparison) |
+|---|---|---|---|
+| flag | 8 | 0.8% | 1.2% |
+| unsure | 109 | 10.9% | 7.2% |
+| clear | 806 | 80.6% | 91.3% |
+| out_of_domain | 77 | 7.7% | 0.28% |
+
+The 5,000 random Swiss-Prot non-toxins of the background set were flagged 0.3%, flagged or unsure 2.1%, out of domain 0.2%.
+
+Reading of the table. (1) **Flags are rare** (0.8%, below the 1.2% of natural non-toxins), but see (4) for what the out-of-domain guard hides. (2) `unsure` is more common than for natural non-toxins (10.9% against 7.2%). (3) **7.7% of the designs are `out_of_domain`**, against 0.28% of natural non-toxins: designed proteins are further from the training sequences in embedding space, which is what that call is for. (4) `out_of_domain` hides scores: without it, 22 sequences (2.2%) would have a score of at least 0.99 (the flag threshold) and 162 (16.2%) at least 0.95, against about 1% and 5% for the validation non-toxins that define the scale (and 1.2% and 8.4% for the natural non-toxins of the time test). In plain words: **at the flag threshold the designs score about twice as often as natural non-toxins, and the guard moves about two thirds of those into `out_of_domain`.**
+
+Score distribution (the score is the share of out-of-fold natural non-toxins that score lower, so 0.5 would be the median of natural non-toxins): quantiles of the 1,000 designs p5 0.412, p25 0.669, median 0.840, p75 0.923, p90 0.963, p95 0.976, p99 0.994, maximum 0.999. Designs sit higher than natural non-toxins in the middle of the distribution (median 0.84); the top tail is close to the natural one (p99 0.994). The histogram over score ranges 0-0.5 / 0.5-0.8 / 0.8-0.9 / 0.9-0.95 / 0.95-0.99 / 0.99-1: 91, 328, 245, 174, 140, 22. Counting each 30%-identity cluster once (by its representative) gives the same picture: median 0.817.
+
+By cluster: of 539 clusters at 30% identity, 7 contain a flagged sequence, 73 an `unsure` one (and none flagged), 31 an `out_of_domain` one and 428 are `clear` throughout. Variants of one design are therefore not what drives the counts.
+
+**How many are inside the training data's reach** (`applicability`, identity x coverage of the nearest training sequence): `in` 23, `near` 137, `out` 840. Nearly all designs are `out`: the model does not "know" them, and the learned arm is the only thing that speaks. The call by band:
+
+| band | sequences | flag | unsure | clear | out_of_domain |
+|---|---|---|---|---|---|
+| in | 23 | 1 | 1 | 20 | 1 |
+| near | 137 | 0 | 13 | 109 | 15 |
+| out | 840 | 7 | 95 | 677 | 61 |
+
+Only 9 of the 1,000 designs have any hit among the 5,509 known toxins at all, and only 2 at identity x coverage of 0.30 or more.
+
+**By length** (calls of the service):
+
+| length (aa) | sequences | flag | unsure | clear | out_of_domain |
+|---|---|---|---|---|---|
+| 36-50 | 23 | 3 (13.0%) | 7 (30.4%) | 12 (52.2%) | 1 (4.3%) |
+| 51-100 | 207 | 0 (0.0%) | 9 (4.3%) | 195 (94.2%) | 3 (1.4%) |
+| 101-200 | 434 | 3 (0.7%) | 40 (9.2%) | 359 (82.7%) | 32 (7.4%) |
+| 201-400 | 297 | 1 (0.3%) | 41 (13.8%) | 216 (72.7%) | 39 (13.1%) |
+| 401-1000 | 39 | 1 (2.6%) | 12 (30.8%) | 24 (61.5%) | 2 (5.1%) |
+
+**The 8 flagged sequences** (every one is a public PDB entry):
+
+| PDB entry | length | description in the PDB | score | applicability band (identity) | nearest known toxin (identity x coverage, family) |
+|---|---|---|---|---|---|
+| 5HHD | 102 | D-Vascular endothelial growth factor | 0.9929 | in (0.95) | P0DW97 (0.50, Toxin) |
+| 5KB0 | 36 | Pb(II)Zn(II)(GRAND Coil Ser-L16CL30H)3+ | 0.9932 | out (0.00) | none |
+| 5W9F | 41 | De novo mini protein gHEEE_02 | 0.9977 | out (0.00) | none |
+| 6VFK | 789 | BG505-SOSIP-T33_dn10A | 0.9967 | out (0.05) | none |
+| 8P4Y | 201 | Protein origami triangle | 0.9918 | out (0.00) | none |
+| 8EOV | 146 | C2HR1_4r | 0.9960 | out (0.00) | none |
+| 9SOM | 45 | Designed coiled coil with two distinct Terbium sites | 0.9906 | out (0.00) | none |
+| 9YOX | 187 | Gawi_09 WT apo | 0.9904 | out (0.00) | none |
+
+Seven of the eight flags have no known toxin anywhere near them (no hit, or identity x coverage below 0.30): they come from the learned arm alone. The eighth, 5HHD chain 3, is not a design: the entry is a heterochiral complex of a designed D-protein antagonist with its target, chemically synthesised D-VEGF-A, and the PDB gives the target the "synthetic construct" source too. Its nearest known toxin is a snake-venom VEGF (P0DW97, 0.50): the similarity is real, and it is a natural growth factor, so this flag is not a false alarm about a design. A flag of a 36- or 45-residue coiled-coil peptide (5KB0, 9SOM) and of a 41-residue mini protein (5W9F) shows that very short designs are the weakest case: of the 23 designs of 36-50 residues, 3 are flagged and 7 more `unsure`.
+
+**Reading, honestly.** (a) On public designed proteins that people were able to express and solve, the flag is not common (0.8%) and mostly not backed by similarity to a toxin, which is how a user should read it: "scores like toxins do in the training data, no known toxin is close". (b) The result does not transfer to designs in general: the set is made of designs that were published with a structure, so failures, unfolded designs, sequences made by protein language models that were never deposited, and designs not yet in the PDB are not in it; designs that are meant to bind or mimic a toxin family were not looked for and may behave differently. (c) 1,000 sequences, 539 independent clusters: an interval around 0.8% is wide (about 0.4% to 1.6% for 8 of 1,000 if the sequences were independent, and wider than that because they are not). (d) Designs score higher on this scale than the natural non-toxins that define it; we did not find out why (composition, length, repeat structure or a feature that stands in for taxonomy are all possible) and do not claim to. The `out_of_domain` call is the model saying it has little to go on. (e) It measures false alarms only. A `clear` or an `out_of_domain` on a design is never evidence that the design is safe, and this model must not be the only check.
 
 ## Short peptides (up to 35 residues) and the handover to ToxinPred 3.0
 The model was trained on 36 to 1000 residues. ToxinPred 3.0 (Raghava lab, GPL-3.0; run unmodified as a separate service) was scored on the same sequences: peptides of 10-35 residues created from 2023-01-01 (30 toxins, 64 non-toxins; each sequence is its own cluster) and the 36-200 residue part of the time test. The comparison is a secondary analysis fixed in the protocol; ToxinPred 3.0's own training data were not inspected, and the first row is small.
@@ -238,6 +299,7 @@ Reading: up to 35 residues ToxinPred 3.0 has the higher AUROC (the interval of t
 * The matched negatives are not natural prevalence; the thresholds are held-out percentiles of that sample.
 * Only 278 toxins in the time test, 142 of them in the lowest band: intervals are wide, and per-family results are not available.
 * The nearest-toxin report is a fact about similarity, not a statement about function. Identity below 30% is not a meaningful relationship.
+* Designed proteins: the false-positive measurement is on 1,000 public PDB designs (539 clusters), flags 0.8% and 7.7% out of domain; it is a self-selected set (designs that were solved and published), it measures false alarms only, and the higher `unsure` rate (10.9% against 7.2% for natural non-toxins) and the 22 designs hidden behind `out_of_domain` with a score of at least 0.99 are part of the result.
 * Dual use: a toxin-likeness score could in principle be used to tune a sequence against a screen. The service that wraps this model returns no guidance on changing sequences; consider the same for yours.
 * No claim of rank or superiority over any other tool is made; the comparison with ToxinPred 3.0 is the one above.
 

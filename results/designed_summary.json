@@ -1,0 +1,277 @@
+{
+ "n_sequences": 1000,
+ "n_clusters_30": 539,
+ "n_clusters_90": 744,
+ "registry": [
+  "8e1bb9f4fc0f"
+ ],
+ "calls": {
+  "flag": 8,
+  "unsure": 109,
+  "clear": 806,
+  "out_of_domain": 77
+ },
+ "bands": {
+  "in": 23,
+  "near": 137,
+  "out": 840
+ },
+ "score_quantiles": {
+  "p5": 0.4117,
+  "p25": 0.6691,
+  "p50": 0.8395,
+  "p75": 0.9226,
+  "p90": 0.9632,
+  "p95": 0.9759,
+  "p99": 0.9939,
+  "max": 0.9987
+ },
+ "score_hist": {
+  "edges": [
+   0,
+   0.5,
+   0.8,
+   0.9,
+   0.95,
+   0.99,
+   1.0001
+  ],
+  "counts": [
+   91,
+   328,
+   245,
+   174,
+   140,
+   22
+  ]
+ },
+ "call_by_band": {
+  "in": {
+   "flag": 1,
+   "unsure": 1,
+   "clear": 20,
+   "out_of_domain": 1
+  },
+  "near": {
+   "flag": 0,
+   "unsure": 13,
+   "clear": 109,
+   "out_of_domain": 15
+  },
+  "out": {
+   "flag": 7,
+   "unsure": 95,
+   "clear": 677,
+   "out_of_domain": 61
+  }
+ },
+ "clusters_30_by_worst_call": {
+  "clear": 428,
+  "unsure": 73,
+  "out_of_domain": 31,
+  "flag": 7
+ },
+ "cluster_representatives_by_call": {
+  "clear": 438,
+  "unsure": 63,
+  "out_of_domain": 32,
+  "flag": 6
+ },
+ "by_length": {
+  "36-50": {
+   "n": 23,
+   "flag": 3,
+   "unsure": 7,
+   "clear": 12,
+   "out_of_domain": 1
+  },
+  "51-100": {
+   "n": 207,
+   "flag": 0,
+   "unsure": 9,
+   "clear": 195,
+   "out_of_domain": 3
+  },
+  "101-200": {
+   "n": 434,
+   "flag": 3,
+   "unsure": 40,
+   "clear": 359,
+   "out_of_domain": 32
+  },
+  "201-400": {
+   "n": 297,
+   "flag": 1,
+   "unsure": 41,
+   "clear": 216,
+   "out_of_domain": 39
+  },
+  "401-1000": {
+   "n": 39,
+   "flag": 1,
+   "unsure": 12,
+   "clear": 24,
+   "out_of_domain": 2
+  }
+ },
+ "length": {
+  "min": 36,
+  "p25": 104.0,
+  "median": 153.0,
+  "p75": 232.25,
+  "p95": 372.2499999999998,
+  "max": 950
+ },
+ "ood_distance": {
+  "p50": 27.255,
+  "p95": 45.32599999999999,
+  "max": 53.68
+ },
+ "nearest_toxin_present": 9,
+ "nearest_toxin_ident_x_cov_ge_0.30": 2,
+ "flagged": [
+  {
+   "entry": "5HHD",
+   "entity": "5HHD_3",
+   "len": 102,
+   "score": 0.9929,
+   "band": "in",
+   "identity": 0.95,
+   "nearest_toxin": "P0DW97",
+   "nearest_toxin_identity_x_coverage": 0.504,
+   "family": "Toxin",
+   "description": "D-Vascular endothelial growth factor",
+   "cluster30": "d00189"
+  },
+  {
+   "entry": "5KB0",
+   "entity": "5KB0_1",
+   "len": 36,
+   "score": 0.9932,
+   "band": "out",
+   "identity": 0.0,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "Pb(II)Zn(II)(GRAND Coil Ser-L16CL30H)3+",
+   "cluster30": "d00323"
+  },
+  {
+   "entry": "5W9F",
+   "entity": "5W9F_1",
+   "len": 41,
+   "score": 0.9977,
+   "band": "out",
+   "identity": 0.0,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "De novo mini protein gHEEE_02",
+   "cluster30": "d00285"
+  },
+  {
+   "entry": "6VFK",
+   "entity": "6VFK_2",
+   "len": 789,
+   "score": 0.9967,
+   "band": "out",
+   "identity": 0.047,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "BG505-SOSIP-T33_dn10A",
+   "cluster30": "d00384"
+  },
+  {
+   "entry": "8P4Y",
+   "entity": "8P4Y_1",
+   "len": 201,
+   "score": 0.9918,
+   "band": "out",
+   "identity": 0.0,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "Protein origami triangle",
+   "cluster30": "d00583"
+  },
+  {
+   "entry": "8EOV",
+   "entity": "8EOV_1",
+   "len": 146,
+   "score": 0.996,
+   "band": "out",
+   "identity": 0.0,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "C2HR1_4r",
+   "cluster30": "d00588"
+  },
+  {
+   "entry": "9SOM",
+   "entity": "9SOM_1",
+   "len": 45,
+   "score": 0.9906,
+   "band": "out",
+   "identity": 0.0,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "Designed coiled coil with two distinct Terbium sites",
+   "cluster30": "d00323"
+  },
+  {
+   "entry": "9YOX",
+   "entity": "9YOX_1",
+   "len": 187,
+   "score": 0.9904,
+   "band": "out",
+   "identity": 0.0,
+   "nearest_toxin": null,
+   "nearest_toxin_identity_x_coverage": null,
+   "family": null,
+   "description": "Gawi_09 WT apo",
+   "cluster30": "d00970"
+  }
+ ],
+ "provenance": {
+  "source": "RCSB PDB search API + data API (GraphQL)",
+  "date_utc": "2026-12-01T13:58:36Z",
+  "queries": {
+   "Q1": {
+    "type": "terminal",
+    "service": "text",
+    "parameters": {
+     "attribute": "struct_keywords.pdbx_keywords",
+     "operator": "contains_phrase",
+     "value": "DE NOVO PROTEIN"
+    }
+   },
+   "Q2": {
+    "type": "terminal",
+    "service": "text",
+    "parameters": {
+     "attribute": "struct_keywords.text",
+     "operator": "contains_phrase",
+     "value": "de novo design"
+    }
+   }
+  },
+  "entries_q1": 2141,
+  "entries_q2": 252,
+  "entries_union": 2182,
+  "protein_entities": 2556,
+  "dropped": {
+   "not_synthetic_construct": 781,
+   "length_outside_36_1000": 527,
+   "non_standard_residues": 32,
+   "identical_sequence": 216
+  },
+  "unique_sequences": 1000,
+  "clusters_30": 539,
+  "clusters_90": 744,
+  "released_min": "2000-04-20",
+  "released_max": "2026-11-25"
+ }
+}
