@@ -1,0 +1,23 @@
+{
+ "endpoint": "nfkb_signalling",
+ "table": "nfkb_signalling.tsv",
+ "data": {
+  "rows_in": 6995,
+  "dropped_standardisation": {
+   "element_not_covered": 22,
+   "no_carbon": 88,
+   "too_small": 6
+  },
+  "unique_compounds": 6443,
+  "label_ties_dropped": 0,
+  "label_conflicts_resolved_by_majority": 1,
+  "n": 6443,
+  "positives": 13,
+  "minority_fraction": 0.002017693620984014
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

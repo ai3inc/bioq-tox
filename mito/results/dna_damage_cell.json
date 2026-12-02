@@ -1,0 +1,24 @@
+{
+ "endpoint": "dna_damage_cell",
+ "table": "dna_damage_cell.tsv",
+ "data": {
+  "rows_in": 5727,
+  "dropped_standardisation": {
+   "no_carbon": 80,
+   "too_small": 6,
+   "element_not_covered": 37,
+   "too_large": 3
+  },
+  "unique_compounds": 5227,
+  "label_ties_dropped": 8,
+  "label_conflicts_resolved_by_majority": 5,
+  "n": 5219,
+  "positives": 420,
+  "minority_fraction": 0.08047518681739797
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

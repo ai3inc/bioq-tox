@@ -1,0 +1,24 @@
+{
+ "endpoint": "shh_pathway",
+ "table": "shh_pathway.tsv",
+ "data": {
+  "rows_in": 7271,
+  "dropped_standardisation": {
+   "no_carbon": 86,
+   "element_not_covered": 26,
+   "too_small": 5,
+   "too_large": 1
+  },
+  "unique_compounds": 6698,
+  "label_ties_dropped": 0,
+  "label_conflicts_resolved_by_majority": 1,
+  "n": 6698,
+  "positives": 39,
+  "minority_fraction": 0.0058226336219767095
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

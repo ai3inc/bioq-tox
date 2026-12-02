@@ -1,0 +1,24 @@
+{
+ "endpoint": "casp3_hepg2",
+ "table": "casp3_hepg2.tsv",
+ "data": {
+  "rows_in": 7380,
+  "dropped_standardisation": {
+   "element_not_covered": 36,
+   "too_small": 6,
+   "no_carbon": 89,
+   "too_large": 1
+  },
+  "unique_compounds": 6759,
+  "label_ties_dropped": 6,
+  "label_conflicts_resolved_by_majority": 7,
+  "n": 6753,
+  "positives": 286,
+  "minority_fraction": 0.042351547460387974
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

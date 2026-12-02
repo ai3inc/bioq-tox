@@ -1,0 +1,24 @@
+{
+ "endpoint": "cytotox_hek293",
+ "table": "cytotox_hek293.tsv",
+ "data": {
+  "rows_in": 7223,
+  "dropped_standardisation": {
+   "no_carbon": 89,
+   "too_small": 7,
+   "element_not_covered": 47,
+   "too_large": 1
+  },
+  "unique_compounds": 6609,
+  "label_ties_dropped": 20,
+  "label_conflicts_resolved_by_majority": 10,
+  "n": 6589,
+  "positives": 551,
+  "minority_fraction": 0.08362422218849598
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

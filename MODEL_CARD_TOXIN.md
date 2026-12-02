@@ -1,4 +1,4 @@
-# Model card: protein toxin-likeness (BioTox-Toxin 0.1)
+# Model card: BioQ-Toxin, protein toxin-likeness (version 0.1; "BioTox-Toxin" in releases 0.3.x, `ptox-toxin` in the BioQ service)
 
 A screening signal: **does a protein of 36 to 1000 residues look like a known natural toxin?** It scores a sequence against what UniProt/Swiss-Prot annotates as "Toxin" (keyword KW-0800). It is not proof of toxicity and it is not proof of safety.
 

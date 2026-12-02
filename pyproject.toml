@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "biotox"
-version = "0.3.1"
-description = "Peptide hemolysis and cytotoxicity scoring (composition head + ESM-2 forest) and protein toxin-likeness (UniProt KW-0800: homology arm + ESM-2 head), with evaluation by novelty"
+version = "0.4.0"
+description = "BioQ-Tox models. BioQ-Hemo: peptide hemolysis and cytotoxicity scoring (composition head + ESM-2 forest) and BioQ-Toxin: protein toxin-likeness (UniProt KW-0800: homology arm + ESM-2 head), with evaluation by novelty (BioQ-Mito lives in mito/)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
@@ -21,3 +21,7 @@ biotox = "biotox.cli:main"
 
 [tool.setuptools]
 packages = ["biotox", "biotox.toxin"]
+
+[project.urls]
+Homepage = "https://bioq.bio/toxicity-guide"
+Repository = "https://github.com/ai3inc/bioq-tox"

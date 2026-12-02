@@ -1,0 +1,23 @@
+{
+ "endpoint": "er_stress_response",
+ "table": "er_stress_response.tsv",
+ "data": {
+  "rows_in": 6697,
+  "dropped_standardisation": {
+   "element_not_covered": 27,
+   "no_carbon": 85,
+   "too_small": 5
+  },
+  "unique_compounds": 6176,
+  "label_ties_dropped": 2,
+  "label_conflicts_resolved_by_majority": 1,
+  "n": 6174,
+  "positives": 57,
+  "minority_fraction": 0.00923226433430515
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

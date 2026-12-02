@@ -1,0 +1,480 @@
+{
+ "endpoint": "haematology",
+ "table": "haematology.tsv",
+ "data": {
+  "rows_in": 807,
+  "dropped_standardisation": {
+   "element_not_covered": 8,
+   "too_small": 2,
+   "no_carbon": 22
+  },
+  "unique_compounds": 738,
+  "label_ties_dropped": 12,
+  "label_conflicts_resolved_by_majority": 2,
+  "n": 726,
+  "positives": 285,
+  "minority_fraction": 0.3925619834710744
+ },
+ "eligible": true,
+ "clusters": {
+  "n_clusters": 639,
+  "singletons": 586
+ },
+ "families_chosen": {
+  "lr_0.01": 14,
+  "rf": 1
+ },
+ "scores": {
+  "model": {
+   "all": {
+    "auroc": 0.686,
+    "auprc": 0.5597,
+    "mcc": 0.2529,
+    "bacc": 0.6265,
+    "n_mean": 726.0,
+    "pos_mean": 285.0
+   },
+   "<0.4": {
+    "auroc": 0.6616,
+    "auprc": 0.5735,
+    "mcc": 0.237,
+    "bacc": 0.618,
+    "n_mean": 388.3333,
+    "pos_mean": 156.3333
+   },
+   "0.4-0.6": {
+    "auroc": 0.7111,
+    "auprc": 0.5562,
+    "mcc": 0.2722,
+    "bacc": 0.6366,
+    "n_mean": 326.6667,
+    "pos_mean": 126.0
+   },
+   "0.6-0.8": {
+    "auroc": 0.6936,
+    "auprc": 0.443,
+    "mcc": 0.1669,
+    "bacc": 0.5721,
+    "n_mean": 11.0,
+    "pos_mean": 2.6667
+   },
+   ">=0.8": {
+    "auroc": null,
+    "auprc": null,
+    "mcc": null,
+    "bacc": null,
+    "n_mean": 0.0,
+    "pos_mean": 0.0
+   }
+  },
+  "nn": {
+   "all": {
+    "auroc": 0.6213,
+    "auprc": 0.5141,
+    "mcc": 0.1855,
+    "bacc": 0.5928,
+    "n_mean": 726.0,
+    "pos_mean": 285.0
+   },
+   "<0.4": {
+    "auroc": 0.6057,
+    "auprc": 0.4938,
+    "mcc": 0.154,
+    "bacc": 0.5767,
+    "n_mean": 388.3333,
+    "pos_mean": 156.3333
+   },
+   "0.4-0.6": {
+    "auroc": 0.6387,
+    "auprc": 0.535,
+    "mcc": 0.1832,
+    "bacc": 0.5919,
+    "n_mean": 326.6667,
+    "pos_mean": 126.0
+   },
+   "0.6-0.8": {
+    "auroc": 0.6953,
+    "auprc": 0.6069,
+    "mcc": 0.1669,
+    "bacc": 0.5721,
+    "n_mean": 11.0,
+    "pos_mean": 2.6667
+   },
+   ">=0.8": {
+    "auroc": null,
+    "auprc": null,
+    "mcc": null,
+    "bacc": null,
+    "n_mean": 0.0,
+    "pos_mean": 0.0
+   }
+  },
+  "alerts_generic": {
+   "all": {
+    "auroc": 0.5454,
+    "auprc": 0.4358,
+    "mcc": 0.0527,
+    "bacc": 0.5263,
+    "n_mean": 726.0,
+    "pos_mean": 285.0
+   },
+   "<0.4": {
+    "auroc": 0.5341,
+    "auprc": 0.4532,
+    "mcc": 0.0533,
+    "bacc": 0.5265,
+    "n_mean": 388.3333,
+    "pos_mean": 156.3333
+   },
+   "0.4-0.6": {
+    "auroc": 0.5549,
+    "auprc": 0.4257,
+    "mcc": 0.0617,
+    "bacc": 0.531,
+    "n_mean": 326.6667,
+    "pos_mean": 126.0
+   },
+   "0.6-0.8": {
+    "auroc": 0.4808,
+    "auprc": 0.2436,
+    "mcc": -0.3217,
+    "bacc": 0.3036,
+    "n_mean": 11.0,
+    "pos_mean": 2.6667
+   },
+   ">=0.8": {
+    "auroc": null,
+    "auprc": null,
+    "mcc": null,
+    "bacc": null,
+    "n_mean": 0.0,
+    "pos_mean": 0.0
+   }
+  },
+  "mw_logp": {
+   "all": {
+    "auroc": 0.6143,
+    "auprc": 0.4737,
+    "mcc": 0.1894,
+    "bacc": 0.5947,
+    "n_mean": 726.0,
+    "pos_mean": 285.0
+   },
+   "<0.4": {
+    "auroc": 0.5888,
+    "auprc": 0.4659,
+    "mcc": 0.1795,
+    "bacc": 0.5894,
+    "n_mean": 388.3333,
+    "pos_mean": 156.3333
+   },
+   "0.4-0.6": {
+    "auroc": 0.6483,
+    "auprc": 0.4947,
+    "mcc": 0.2081,
+    "bacc": 0.6044,
+    "n_mean": 326.6667,
+    "pos_mean": 126.0
+   },
+   "0.6-0.8": {
+    "auroc": 0.3391,
+    "auprc": 0.2345,
+    "mcc": -0.1916,
+    "bacc": 0.3776,
+    "n_mean": 11.0,
+    "pos_mean": 2.6667
+   },
+   ">=0.8": {
+    "auroc": null,
+    "auprc": null,
+    "mcc": null,
+    "bacc": null,
+    "n_mean": 0.0,
+    "pos_mean": 0.0
+   }
+  },
+  "physchem12": {
+   "all": {
+    "auroc": 0.6459,
+    "auprc": 0.5068,
+    "mcc": 0.2067,
+    "bacc": 0.6034,
+    "n_mean": 726.0,
+    "pos_mean": 285.0
+   },
+   "<0.4": {
+    "auroc": 0.6293,
+    "auprc": 0.5171,
+    "mcc": 0.1894,
+    "bacc": 0.5943,
+    "n_mean": 388.3333,
+    "pos_mean": 156.3333
+   },
+   "0.4-0.6": {
+    "auroc": 0.6685,
+    "auprc": 0.5105,
+    "mcc": 0.2378,
+    "bacc": 0.6193,
+    "n_mean": 326.6667,
+    "pos_mean": 126.0
+   },
+   "0.6-0.8": {
+    "auroc": 0.4317,
+    "auprc": 0.4025,
+    "mcc": -0.0774,
+    "bacc": 0.4378,
+    "n_mean": 11.0,
+    "pos_mean": 2.6667
+   },
+   ">=0.8": {
+    "auroc": null,
+    "auprc": null,
+    "mcc": null,
+    "bacc": null,
+    "n_mean": 0.0,
+    "pos_mean": 0.0
+   }
+  },
+  "majority": {
+   "all": {
+    "auroc": 0.5,
+    "auprc": 0.3926,
+    "mcc": 0.0,
+    "bacc": 0.5
+   }
+  }
+ },
+ "best_trivial_baseline": "physchem12",
+ "band_counts": {
+  "<0.4": {
+   "n_mean": 388.3333,
+   "pos_mean": 156.3333
+  },
+  "0.4-0.6": {
+   "n_mean": 326.6667,
+   "pos_mean": 126.0
+  },
+  "0.6-0.8": {
+   "n_mean": 11.0,
+   "pos_mean": 2.6667
+  },
+  ">=0.8": {
+   "n_mean": 0.0,
+   "pos_mean": 0.0
+  }
+ },
+ "bootstrap": {
+  "auroc_ci": {
+   "model": [
+    0.649504142173332,
+    0.7239275383577585
+   ],
+   "nn": [
+    0.5850585677871065,
+    0.6613461644728797
+   ],
+   "alerts_generic": [
+    0.5031995410955737,
+    0.5876519824063691
+   ],
+   "mw_logp": [
+    0.5760223130236584,
+    0.6561169345497033
+   ],
+   "physchem12": [
+    0.6048436785085379,
+    0.6830459468029167
+   ]
+  },
+  "diff_vs_best_baseline": {
+   "baseline": "physchem12",
+   "ci": [
+    0.0065610548879334344,
+    0.07445327915881618
+   ],
+   "mean": 0.04108848343366796
+  },
+  "diff_vs_each_baseline": {
+   "nn": {
+    "mean": 0.0652574662598873,
+    "ci": [
+     0.022059665207870692,
+     0.10735519292608338
+    ]
+   },
+   "alerts_generic": {
+    "mean": 0.14107829659524398,
+    "ci": [
+     0.08757010206091814,
+     0.19380613600586277
+    ]
+   },
+   "mw_logp": {
+    "mean": 0.07268694662101528,
+    "ci": [
+     0.030129666597445696,
+     0.11238470423919511
+    ]
+   },
+   "physchem12": {
+    "mean": 0.04108848343366796,
+    "ci": [
+     0.0065610548879334344,
+     0.07445327915881618
+    ]
+   }
+  },
+  "band_auroc_ci": {
+   "<0.4": [
+    0.6120133462085635,
+    0.7115272560081777
+   ],
+   "0.4-0.6": [
+    0.6588900138743536,
+    0.7633509314074385
+   ],
+   "0.6-0.8": [
+    0.4000000000000001,
+    1.0
+   ],
+   ">=0.8": null
+  }
+ },
+ "calibration": {
+  "brier_model": 0.2156,
+  "brier_prevalence": 0.2385,
+  "reliability": [
+   {
+    "n": 218,
+    "mean_p": 0.1463,
+    "observed": 0.1376
+   },
+   {
+    "n": 218,
+    "mean_p": 0.2216,
+    "observed": 0.2523
+   },
+   {
+    "n": 218,
+    "mean_p": 0.2718,
+    "observed": 0.2202
+   },
+   {
+    "n": 218,
+    "mean_p": 0.3179,
+    "observed": 0.3028
+   },
+   {
+    "n": 218,
+    "mean_p": 0.3654,
+    "observed": 0.3945
+   },
+   {
+    "n": 218,
+    "mean_p": 0.4123,
+    "observed": 0.4358
+   },
+   {
+    "n": 218,
+    "mean_p": 0.4549,
+    "observed": 0.4771
+   },
+   {
+    "n": 218,
+    "mean_p": 0.5011,
+    "observed": 0.4908
+   },
+   {
+    "n": 217,
+    "mean_p": 0.5657,
+    "observed": 0.5622
+   },
+   {
+    "n": 217,
+    "mean_p": 0.6702,
+    "observed": 0.6544
+   }
+  ]
+ },
+ "calls": {
+  "t_clear": 0.2487,
+  "t_flag": 0.5553,
+  "share_flag": 0.1621,
+  "share_clear": 0.2006,
+  "flag_precision": 0.6232,
+  "clear_npv": 0.8032,
+  "base_rate": 0.3926,
+  "by_band": {
+   "<0.4": {
+    "share_flag": 0.1622,
+    "flag_precision": 0.6614,
+    "share_clear": 0.1708,
+    "clear_npv": 0.7487
+   },
+   "0.4-0.6": {
+    "share_flag": 0.1602,
+    "flag_precision": 0.5987,
+    "share_clear": 0.2316,
+    "clear_npv": 0.8414
+   },
+   "0.6-0.8": {
+    "share_flag": 0.2121,
+    "flag_precision": 0.1429,
+    "share_clear": 0.3333,
+    "clear_npv": 1.0
+   },
+   ">=0.8": {
+    "share_flag": null,
+    "flag_precision": null,
+    "share_clear": null,
+    "clear_npv": null
+   }
+  }
+ },
+ "random_split_reference": {
+  "family": "lr_0.01",
+  "auroc": 0.6865,
+  "note": "same family as most often chosen, random compounds held out; shown only to size the optimism of a pooled random split"
+ },
+ "decision": {
+  "R1_beats_best_baseline_by_0.05_ci_excludes_0": false,
+  "R1_difference": 0.0401,
+  "R1_ci": [
+   0.0066,
+   0.0745
+  ],
+  "best_baseline": "physchem12",
+  "R2_band_lt_0.4_auroc_at_least_0.60": true,
+  "R2_band_lt_0.4_auroc": 0.6616,
+  "R2_band_evaluable": true,
+  "R3_in_gate_auroc_ge_0.65_and_ge_best_baseline": true,
+  "gate_aurocs": {
+   "model": 0.7131,
+   "nn": 0.6451,
+   "alerts_generic": 0.5579,
+   "mw_logp": 0.6447,
+   "physchem12": 0.6641
+  },
+  "best_baseline_in_gate": "physchem12",
+  "status": "not_served"
+ },
+ "sensitivity_brief_literal_baselines": {
+  "note": "NOT the decision: R1 recomputed against the baselines named in the brief only (no physchem12). The protocol decision above is the binding one.",
+  "best_baseline": "nn",
+  "diff": 0.0647,
+  "ci": [
+   0.0221,
+   0.1074
+  ],
+  "R1": true,
+  "would_be_status": "served"
+ },
+ "versions": {
+  "python": "3.11.18",
+  "rdkit": "2026.09.3",
+  "sklearn": "1.9.1",
+  "lightgbm": "4.7.0",
+  "numpy": "2.4.6"
+ },
+ "seconds": 17
+}

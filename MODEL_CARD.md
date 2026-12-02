@@ -1,4 +1,4 @@
-# BioTox model card
+# BioQ-Hemo model card (called BioTox until 2026-12-02)
 
 Two models are described here and they are **not the same model**:
 

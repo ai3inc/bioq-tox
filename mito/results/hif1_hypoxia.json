@@ -1,0 +1,23 @@
+{
+ "endpoint": "hif1_hypoxia",
+ "table": "hif1_hypoxia.tsv",
+ "data": {
+  "rows_in": 7169,
+  "dropped_standardisation": {
+   "element_not_covered": 22,
+   "no_carbon": 86,
+   "too_small": 5
+  },
+  "unique_compounds": 6607,
+  "label_ties_dropped": 1,
+  "label_conflicts_resolved_by_majority": 2,
+  "n": 6606,
+  "positives": 31,
+  "minority_fraction": 0.004692703602785346
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}

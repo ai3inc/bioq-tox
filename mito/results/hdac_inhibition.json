@@ -1,0 +1,24 @@
+{
+ "endpoint": "hdac_inhibition",
+ "table": "hdac_inhibition.tsv",
+ "data": {
+  "rows_in": 7473,
+  "dropped_standardisation": {
+   "element_not_covered": 38,
+   "no_carbon": 91,
+   "too_small": 6,
+   "too_large": 1
+  },
+  "unique_compounds": 6835,
+  "label_ties_dropped": 4,
+  "label_conflicts_resolved_by_majority": 2,
+  "n": 6831,
+  "positives": 306,
+  "minority_fraction": 0.04479578392621871
+ },
+ "eligible": false,
+ "decision": {
+  "status": "not_built",
+  "why": "needs at least 300 compounds and a minority class of at least 10%"
+ }
+}
