@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "biotox"
-version = "0.5.0"
+version = "0.6.0"
 description = "BioQ-Tox models. BioQ-Hemo: peptide hemolysis and cytotoxicity scoring (composition head + ESM-2 forest) and BioQ-Toxin: protein toxin-likeness (UniProt KW-0800: homology arm + ESM-2 head), with evaluation by novelty (BioQ-Mito lives in mito/)"
 readme = "README.md"
 license = { text = "Apache-2.0" }

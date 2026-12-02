@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stox-own"
-version = "0.1.0"
+version = "0.2.0"
 description = "Own small-molecule toxicity models trained on public data, with evaluation by novelty (cluster split, similarity bands, trivial baselines)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -14,6 +14,7 @@ dependencies = ["numpy>=1.26", "rdkit>=2024.3"]
 [project.optional-dependencies]
 train = ["scikit-learn>=1.4", "lightgbm>=4.0", "joblib", "pandas", "xlrd", "openpyxl"]
 test = ["pytest"]
+serve = ["lightgbm>=4.0"]
 
 [tool.setuptools]
 packages = ["stox_own"]

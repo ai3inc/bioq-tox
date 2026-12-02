@@ -29,8 +29,8 @@ The same models run behind the toxicity check in [BioQ](https://bioq.bio/toxicit
   against 0.961 for the model: the card says so on its first page.
 - **No ranking claims.** None of the three models has been shown to beat another published model. We ran the comparisons we could make
   fairly and [published them](#measured-not-ranked), including the ones where a leak made the comparison unfair to us or in our favour.
-- **Data terms written down.** [DATA_PROVENANCE.md](DATA_PROVENANCE.md) quotes the terms of every source, and weights are released
-  only where those terms allow it. Where a source's terms are unclear, the weights stay private and this page says why.
+- **Data terms written down.** [DATA_PROVENANCE.md](DATA_PROVENANCE.md) quotes the terms of every source. Where a source's terms are
+  unclear, this page says so and what we decided: the BioQ-Hemo service model's weights stay private, the BioQ-Mito weights are released with attribution and without a written confirmation, and `DATA_PROVENANCE.md` has the details.
 - **Small and local.** Scoring needs a CPU and the pinned ESM-2 650M embedding for the sequence models, RDKit for the molecule model. Apache-2.0.
 
 ## The three models
@@ -39,7 +39,7 @@ The same models run behind the toxicity check in [BioQ](https://bioq.bio/toxicit
 |---|---|---|---|---|---|
 | **BioQ-Hemo** | peptide, 5 to 200 residues | hemolysis of human red cells (plus an experimental cytotoxicity head) | Apache-2.0, [HEMO.md](HEMO.md) | the DBAASP-only model is here (`models/biotox-dbaasp-v1`); the larger model behind the BioQ service is **not** released, its training pool has data whose terms are unclear | [MODEL_CARD.md](MODEL_CARD.md): AUROC 0.79 (95% CI 0.72 to 0.87) on 408 held-out clusters, and what it does on peptides unlike its training data |
 | **BioQ-Toxin** | protein, 36 to 1000 residues | does it look like a known natural toxin (UniProt keyword KW-0800)? | Apache-2.0, [TOXIN.md](TOXIN.md) | released, `weights/toxin-0.1` (Apache-2.0; UniProt CC BY 4.0) | [MODEL_CARD_TOXIN.md](MODEL_CARD_TOXIN.md): AUROC 0.961 on toxins new to UniProt, **0.946 for a model that only knows the organism's lineage**; 1,000 public designed proteins scored |
-| **BioQ-Mito** | small molecule (SMILES) | does it disturb mitochondrial membrane potential in the Tox21 HepG2 screen? | Apache-2.0, [mito/](mito/) | **withheld** until the data terms are confirmed in writing ([mito/weights](mito/weights/README.md)); the recipe rebuilds it from public PubChem data | [mito/MODEL_CARD.md](mito/MODEL_CARD.md): AUROC 0.93 (0.92 to 0.94) against 0.86 for a 12-descriptor model, 0.89 where the nearest training compound is less than 0.4 similar |
+| **BioQ-Mito** | small molecule (SMILES) | does it disturb mitochondrial membrane potential in the Tox21 HepG2 screen? | Apache-2.0, [mito/](mito/) | released, `mito/weights/mito_membrane_potential` (Apache-2.0; Tox21 attribution, no written confirmation from NCATS, see [the terms](mito/weights/README.md)); the recipe also rebuilds it from public PubChem data | [mito/MODEL_CARD.md](mito/MODEL_CARD.md): AUROC 0.93 (0.92 to 0.94) against 0.86 for a 12-descriptor model, 0.89 where the nearest training compound is less than 0.4 similar |
 
 These are screening signals. A flag means "looks like", a clear call is not a safety statement, and the cards give the range each model
 was measured in.
@@ -85,7 +85,7 @@ m.score(["GIGAVLKVLTTGLPALISWIKRKRQQ"])                 # score, flag, per-arm s
 A score is a **rank score** for ordering candidates, not a probability, and it is the same alone or in a batch of a thousand. A flag marks
 the clearly risky end of a fixed reference population; no flag does not mean safe.
 
-**Rebuild BioQ-Mito** (the weights are withheld; the recipe is not). The label comes from one public PubChem deposition, the Tox21 HepG2
+**Rebuild BioQ-Mito** (or load the released weights in [`mito/weights`](mito/weights/README.md)). The label comes from one public PubChem deposition, the Tox21 HepG2
 membrane-potential screen (AID 720637). [`mito/scripts/`](mito/scripts) holds the fetch, table, training and evaluation steps in order, and
 [mito/README.md](mito/README.md#rebuild) lists them; the runs are deterministic, and a second full run reproduced every held-out number of the first.
 

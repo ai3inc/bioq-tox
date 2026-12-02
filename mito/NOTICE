@@ -2,8 +2,8 @@ BioQ-Mito (package `stox_own`)
 Copyright 2026 AI3 Discovery
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE). This repository contains code, recipes and evaluation results.
-It contains no third-party data files except the small label tables of the two sources whose terms are quoted below, and (once the hold below is lifted)
-the weights of models fitted on public data.
+It contains no third-party data files except the small label tables of the two sources whose terms are quoted below, and the weights of the BioQ-Mito model
+fitted on public Tox21 data (weights/mito_membrane_potential, released 2026-12-02).
 
 Training data and what its providers ask for (read 2026-12-02; the exact quotes are in DATA_PROVENANCE.md):
 
@@ -12,7 +12,8 @@ Training data and what its providers ask for (read 2026-12-02; the exact quotes 
   anything built on it does not reflect the most current data available from NLM.
 - ToxRefDB (U.S. EPA, CC0 / "free of all copyright restrictions"; v1 public release of October 2014 used), https://www.epa.gov/comptox-tools/downloadable-computational-toxicology-data .
 - Tox21 qHTS depositions in PubChem BioAssay (NCATS and the Tox21 consortium, a U.S. federal collaboration). No licence text was found in the primary sources:
-  see DATA_PROVENANCE.md. Weights fitted on these data are held back from this release until NCATS confirms the terms in writing.
+  see DATA_PROVENANCE.md. Please credit the Tox21 consortium and NCATS (https://tox21.gov) when you use the BioQ-Mito weights or results. The weights contain a LightGBM
+  forest, calibration constants and the packed fingerprints of the 5,828 training compounds (no structures and no labels) for the nearest-neighbour similarity.
 - NTP SARA-ICE database (NIEHS / NTP, public domain unless a copyright is indicated; citation appreciated), read but too small to model (see MODEL_CARD.md).
 
 Third-party software (not included): RDKit (BSD-3-Clause), scikit-learn (BSD-3-Clause), NumPy (BSD-3-Clause), LightGBM (MIT), joblib (BSD-3-Clause), pandas (BSD-3-Clause).

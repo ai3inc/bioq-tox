@@ -4,7 +4,7 @@ _Called `stox-own` in the BioQ service and in the first draft of this folder; th
 
 BioQ-Mito is the first model of a small-molecule toxicity effort: models that we trained ourselves on public data, for questions where no servable public model exists, and a way to measure them honestly. Apache-2.0 (code).
 
-> **Status, read first.** Version 0.1.0. We tried 19 endpoint tables (carcinogenicity, developmental, reproductive, kidney, nervous-system, blood and thyroid findings from animal studies; mitochondrial, thyroid-axis, cytotoxicity, DNA-damage and stress assays from the Tox21 screen). Ten had enough data to model; **one passed the decision rule: mitochondrial membrane potential disruption (Tox21 HepG2)**, held-out AUROC 0.93 (95% CI 0.92-0.94) against 0.86 for a 12-descriptor model, 0.89 where the nearest training compound is less than 0.4 Tanimoto similar. The other nine did not beat the strongest trivial baseline by the required margin (or by anything). Weights fitted on Tox21 data are **not** in this repository until NCATS confirms the data terms in writing; the code and the recipe are. Details: [MODEL_CARD.md](MODEL_CARD.md), [RESULTS.md](RESULTS.md), [PROTOCOL.md](PROTOCOL.md).
+> **Status, read first.** Version 0.2.0. We tried 19 endpoint tables (carcinogenicity, developmental, reproductive, kidney, nervous-system, blood and thyroid findings from animal studies; mitochondrial, thyroid-axis, cytotoxicity, DNA-damage and stress assays from the Tox21 screen). Ten had enough data to model; **one passed the decision rule: mitochondrial membrane potential disruption (Tox21 HepG2)**, held-out AUROC 0.93 (95% CI 0.92-0.94) against 0.86 for a 12-descriptor model, 0.89 where the nearest training compound is less than 0.4 Tanimoto similar. The other nine did not beat the strongest trivial baseline by the required margin (or by anything). **The weights are released** in [`weights/mito_membrane_potential`](weights/README.md) (0.2.0, 2026-12-02), with Tox21 attribution, on the basis described in [DATA_PROVENANCE.md](DATA_PROVENANCE.md): no licence text exists, NCBI places no restrictions on the PubChem data, and NCATS has not been asked to confirm in writing. The code and the recipe are here too. Details: [MODEL_CARD.md](MODEL_CARD.md), [RESULTS.md](RESULTS.md), [PROTOCOL.md](PROTOCOL.md).
 
 ## Why it exists
 
@@ -42,7 +42,7 @@ Everything is deterministic: a second full run reproduced every held-out number 
 
 ```python
 from stox_own import chem, predict
-b = predict.Bundle("weights/mito_membrane_potential")      # present once the data-terms hold is lifted
+b = predict.Bundle("weights/mito_membrane_potential")      # needs RDKit and LightGBM: pip install -e ".[serve]"
 mol, canon, ik = chem.standardise("CC(=O)Oc1ccccc1C(=O)O")
 C, B, D = chem.featurise([mol], b.names)
 p = b.calibrate(b.raw(C, D))[0]                            # calibrated probability of a screening hit

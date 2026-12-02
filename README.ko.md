@@ -28,8 +28,8 @@
   함께 실려 있습니다. BioQ-Toxin은 생물의 분류군만 아는 모델이 AUROC 0.946인데 모델은 0.961입니다. 카드 첫 장에 그렇게 적었습니다.
 - **순위 주장은 하지 않습니다.** 세 모델 모두 다른 공개 모델을 이긴다고 확인된 적이 없습니다. 공정하게 할 수 있는 비교는 해서
   [공개했고](#순위가-아니라-측정), 정보가 새어 들어가 우리에게 불리하거나 유리해진 비교도 그대로 적었습니다.
-- **데이터 이용 조건을 문서로.** [DATA_PROVENANCE.md](DATA_PROVENANCE.md)가 모든 출처의 조건을 원문 그대로 인용합니다. 조건이 허락하는
-  곳에서만 가중치를 공개하고, 조건이 불분명하면 가중치는 비공개로 두고 이 페이지가 이유를 말합니다.
+- **데이터 이용 조건을 문서로.** [DATA_PROVENANCE.md](DATA_PROVENANCE.md)가 모든 출처의 조건을 원문 그대로 인용합니다. 조건이 불분명하면
+  이 페이지가 그렇다고 말하고 우리가 어떻게 정했는지 적습니다. BioQ-Hemo 서비스 모델의 가중치는 비공개로 두고, BioQ-Mito 가중치는 출처를 표기하고 서면 확인 없이 공개했습니다. 자세한 내용은 `DATA_PROVENANCE.md`에 있습니다.
 - **작고 로컬에서 돕니다.** 서열 모델은 CPU와 고정 버전의 ESM-2 650M 임베딩이면, 분자 모델은 RDKit이면 점수를 냅니다. Apache-2.0입니다.
 
 ## 세 가지 모델
@@ -38,7 +38,7 @@
 |---|---|---|---|---|---|
 | **BioQ-Hemo** | 펩타이드, 5~200 잔기 | 사람 적혈구 용혈(실험적 세포독성 헤드 포함) | Apache-2.0, [HEMO.md](HEMO.md) | DBAASP만으로 만든 모델이 여기 있습니다(`models/biotox-dbaasp-v1`). BioQ 서비스 뒤의 더 큰 모델은 학습 풀에 이용 조건이 불분명한 자료가 있어 **공개하지 않았습니다** | [MODEL_CARD.md](MODEL_CARD.md): 시험 군집 408개에서 AUROC 0.79(95% 구간 0.72~0.87), 학습 자료와 다른 펩타이드에서의 성능 |
 | **BioQ-Toxin** | 단백질, 36~1000 잔기 | 알려진 천연 독소(UniProt 키워드 KW-0800)와 닮았는가? | Apache-2.0, [TOXIN.md](TOXIN.md) | 공개, `weights/toxin-0.1`(Apache-2.0, UniProt CC BY 4.0) | [MODEL_CARD_TOXIN.md](MODEL_CARD_TOXIN.md): UniProt에 새로 등록된 독소에서 AUROC 0.961, **분류군만 아는 모델은 0.946**, 공개된 설계 단백질 1,000개 채점 |
-| **BioQ-Mito** | 소분자(SMILES) | Tox21 HepG2 시험에서 미토콘드리아 막전위를 교란하는가? | Apache-2.0, [mito/](mito/) | 데이터 이용 조건이 서면으로 확인될 때까지 **보류**([mito/weights](mito/weights/README.md)). 레시피로 공개 PubChem 자료에서 다시 만들 수 있습니다 | [mito/MODEL_CARD.md](mito/MODEL_CARD.md): AUROC 0.93(0.92~0.94), 12개 물성 모델은 0.86, 가장 가까운 학습 화합물 유사도가 0.4 미만인 곳에서는 0.89 |
+| **BioQ-Mito** | 소분자(SMILES) | Tox21 HepG2 시험에서 미토콘드리아 막전위를 교란하는가? | Apache-2.0, [mito/](mito/) | 공개, `mito/weights/mito_membrane_potential`(Apache-2.0, Tox21 출처 표기, NCATS의 서면 확인은 받지 않음. [이용 조건](mito/weights/README.md)). 레시피로 공개 PubChem 자료에서 다시 만들 수도 있습니다 | [mito/MODEL_CARD.md](mito/MODEL_CARD.md): AUROC 0.93(0.92~0.94), 12개 물성 모델은 0.86, 가장 가까운 학습 화합물 유사도가 0.4 미만인 곳에서는 0.89 |
 
 모두 선별용 신호입니다. 표시(flag)는 "닮았다"는 뜻이고, 표시가 없다는 것은 안전하다는 진술이 아닙니다. 각 모델이 어느 범위에서 측정됐는지는 카드에
 적혀 있습니다.
@@ -83,7 +83,7 @@ m.score(["GIGAVLKVLTTGLPALISWIKRKRQQ"])                 # 점수, 표시, 가지
 점수는 후보를 줄 세우는 **순위 점수**이지 확률이 아니며, 혼자 넣어도 천 개와 함께 넣어도 같은 값이 나옵니다. 표시는 고정된 기준 집단에서
 뚜렷이 위험한 쪽 끝에 붙습니다. 표시가 없다고 안전하다는 뜻은 아닙니다.
 
-**BioQ-Mito 다시 만들기**(가중치는 보류했지만 레시피는 공개합니다). 라벨은 공개된 PubChem 기탁 하나, Tox21 HepG2 막전위 시험(AID 720637)에서
+**BioQ-Mito 다시 만들기**(공개한 [가중치](mito/weights/README.md)를 불러 써도 됩니다). 라벨은 공개된 PubChem 기탁 하나, Tox21 HepG2 막전위 시험(AID 720637)에서
 나옵니다. [`mito/scripts/`](mito/scripts)에 내려받기, 표 만들기, 학습, 평가 단계가 순서대로 있고
 [mito/README.md](mito/README.md#rebuild)에 정리돼 있습니다. 실행은 결정적이어서, 전체를 한 번 더 돌려도 시험 숫자가 모두 같게 나왔습니다.
 
