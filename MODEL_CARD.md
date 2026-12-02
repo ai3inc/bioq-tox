@@ -87,7 +87,7 @@ Measured before this release, on the model that was fitted on a pool that includ
 | QMAP HC50 consensus, 1,374 peptides, \|ρ\| with log10 HC50, by identity to the training pool | ≥ 0.99: **0.72** · 0.60-0.99: **0.56** · < 0.60: **0.33** | The model is a good ranker of peptides like the ones it was trained on and a weak one of peptides unlike them. (Reproduced exactly in the comparison of section 1.1.) |
 | Flag rate on QMAP (1,374 peptides, 55.4% hemolytic) | 19.65% overall against a 19.63% target; **7.6%** among peptides under 60% identity | On new sequences the model flags far fewer peptides than on familiar ones: no flag on a new sequence says little. |
 
-**Not this model.** The PepBench nc-hemolytic ROC-AUC of 99.26 that we have reported elsewhere belongs to a fine-tuned ESM variant that scores near chance on other sources; neither the service model nor the released one is that model. Do not quote 99.26 for either.
+**Not this model.** The PepBench nc-hemolytic ROC-AUC of 99.26 that we have reported elsewhere belongs to a fine-tuned ESM variant that scores near chance on other sources; neither the service model nor the released one is that model. Do not quote 99.26 for either. That model is now published as its own repository, [ai3inc/pepbench-nc-hemolytic](https://github.com/ai3inc/pepbench-nc-hemolytic), with its weights, recipe and a verification script.
 
 **Fidelity of this package to the service.** On 28 peptides this package's embedding, forest, composition head, quantile grids and blend, loaded from the service's own arrays, reproduced the live service's score to within 5e-5 (identical after the service's four-decimal rounding). That check needs the service's weights and is not part of the public tests.
 

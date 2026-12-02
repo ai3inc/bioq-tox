@@ -102,7 +102,8 @@ and applicable range of every row on the page.
   (ToxCast, Tox21, DILIrank, hERG Central, and others), kept apart from the predictions on purpose.
 - **[AI3 Discovery](https://ai3discovery.com/research)** - the research lab's reviews read the same flags for the compounds and designed
   proteins a study names, and the findings are written up on the site.
-- **More open work from AI3 Inc.** - [opentoolsearch](https://github.com/ai3inc/opentoolsearch) (open tool search for agents) and
+- **More open work from AI3 Inc.** - [pepbench-nc-hemolytic](https://github.com/ai3inc/pepbench-nc-hemolytic) (25 open models that score 99.26 ROC-AUC on PepBenchmark's hemolysis task with the paper's recipe reproduced; a benchmark model, not the one BioQ serves),
+  [opentoolsearch](https://github.com/ai3inc/opentoolsearch) (open tool search for agents) and
   [toxgate-tdc](https://github.com/ai3inc/toxgate-tdc) (our small-molecule ADMET runs on the TDC benchmark, with what we did not win).
 
 ## Names, and the names that did not change

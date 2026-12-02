@@ -99,7 +99,8 @@ m.score(["GIGAVLKVLTTGLPALISWIKRKRQQ"])                 # 점수, 표시, 가지
   일부러 분리해서 볼 수 있습니다.
 - **[AI3 Discovery](https://ai3discovery.com/research)** - 연구팀의 검토가 연구에서 이름 붙은 화합물과 설계 단백질에 대해 같은 표시를 읽고,
   결과는 사이트에 글로 정리됩니다.
-- **AI3 Inc.의 다른 공개 작업** - [opentoolsearch](https://github.com/ai3inc/opentoolsearch)(에이전트를 위한 오픈 도구 검색),
+- **AI3 Inc.의 다른 공개 작업** - [pepbench-nc-hemolytic](https://github.com/ai3inc/pepbench-nc-hemolytic)(PepBenchmark 용혈 과제에서 논문 레시피를 재현한 위에 99.26 ROC-AUC를 낸 공개 모델 25개. BioQ가 서비스하는 모델이 아니라 벤치마크용입니다),
+  [opentoolsearch](https://github.com/ai3inc/opentoolsearch)(에이전트를 위한 오픈 도구 검색),
   [toxgate-tdc](https://github.com/ai3inc/toxgate-tdc)(TDC 벤치마크에서 돌린 소분자 ADMET 실험, 이기지 못한 부분 포함).
 
 ## 이름, 그리고 바꾸지 않은 이름
