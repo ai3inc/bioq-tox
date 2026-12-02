@@ -91,6 +91,14 @@ Measured before this release, on the model that was fitted on a pool that includ
 
 **Fidelity of this package to the service.** On 28 peptides this package's embedding, forest, composition head, quantile grids and blend, loaded from the service's own arrays, reproduced the live service's score to within 5e-5 (identical after the service's four-decimal rounding). That check needs the service's weights and is not part of the public tests.
 
+## 3. Measured against other models and recipes (2026-12-02)
+
+Written protocols before any score, paired 95% intervals, aggregate numbers only; pages in [`benchmarks/`](benchmarks/README.md).
+
+* **Against HemoPI 2.0** (the service model on 84 peptides, the released model on 82, both left after a 90%-identity purge against every arm's training data): AUROC 0.741 against 0.636 and 0.687 against 0.597, differences +0.105 (-0.048 to +0.255) and +0.090 (-0.035 to +0.222): no clear difference. The pre-registered clean test set had 0 peptides, because every public hemolysis set overlaps our pool or HemoPI 2's training data; the two reduced sets are post hoc. HLPpred 2.0 could not be run (memory).
+* **The released recipe against the pooled recipe**, same grouped cross-validation, scored on DBAASP labels: 0.760 (released recipe) against 0.721 (pooled recipe); on TIGER's labels of the same 816 peptides: tie, difference -0.001 (-0.029 to +0.028). Each recipe does best on the labeller whose conventions it trained on, so neither label source is neutral.
+* No rank or superiority statement follows from any of this.
+
 ## Intended use and limits (both models)
 
 * Ranking candidate peptides to decide what to synthesise and test first. Read the novelty band: a score for a sequence that is under 60% identical to anything in the training data is a hint, not a result.
